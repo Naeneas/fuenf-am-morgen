@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-28T21:09+00:00",
+  "stand": "2026-11-28T21:27+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
   "zaehler": {
     "baustellen": 9,
@@ -106,9 +106,8 @@
       "info": "ms:ogd-0028_giszhpub_tba_str_baustellen_f"
     },
     "astra": {
-      "ok": null,
-      "anzahl": 0,
-      "info": "übersprungen: OTD_API_KEY fehlt"
+      "ok": false,
+      "fehler": "not well-formed (invalid token): line 1, column 0"
     }
   }
 }
