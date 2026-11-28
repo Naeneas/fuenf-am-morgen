@@ -13,6 +13,7 @@ import json
 import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -28,6 +29,7 @@ MAX_KANDIDATEN = 40
 THEMEN = {
     "wirtschaft_ch": {
         "name": "Wirtschaft Schweiz",
+        "stunden": 30,
         "feeds": {
             "SRF": "https://www.srf.ch/news/bnf/rss/1926",
             "NZZ": "https://www.nzz.ch/wirtschaft.rss",
@@ -42,11 +44,65 @@ THEMEN = {
         ),
         "ton": "sachlich, auch bei schlechten Nachrichten ruhig und ohne Drama",
     },
+    "wirtschaft_global": {
+        "name": "Wirtschaft global",
+        "stunden": 30,
+        "feeds": {
+            "BBC": "https://feeds.bbci.co.uk/news/business/rss.xml",
+            "FT": "https://www.ft.com/rss/home/international",
+            "Handelsblatt": "https://www.handelsblatt.com/contentexport/feed/wirtschaft",
+            "Spiegel": "https://www.spiegel.de/wirtschaft/index.rss",
+            "NZZ": "https://www.nzz.ch/wirtschaft.rss",
+        },
+        "auswahl": (
+            "Thema: Weltwirtschaft. Wähle die wichtigste internationale Wirtschaftsmeldung "
+            "(Notenbanken, Handel, Konjunktur grosser Volkswirtschaften, Energie, grosse Konzerne). "
+            "Meldungen nur über die Schweiz gehören NICHT hierher. Negative Meldungen sind erlaubt, "
+            "aber keine Börsen-Tagesrauschen, keine Skandale, keine reinen Personalien."
+        ),
+        "ton": "sachlich, auch bei schlechten Nachrichten ruhig und ohne Drama",
+    },
+    "tierwelt": {
+        "name": "Tierwelt",
+        "stunden": 96,
+        "positiv": True,
+        "fakten": "tiere",
+        "feeds": {
+            "Mongabay": "https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&topic=wildlife",
+            "BBC": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+            "Spiegel": "https://www.spiegel.de/wissenschaft/index.rss",
+        },
+        "auswahl": (
+            "Thema: Tierwelt. Wähle eine POSITIVE oder faszinierende Meldung über Tiere: "
+            "Entdeckungen, Wiederansiedlung, Bestände, die sich erholen, erstaunliches Verhalten, "
+            "erfolgreicher Artenschutz. KEINE Meldungen über Tierquälerei, Wilderei, Massensterben, "
+            "Seuchen oder Aussterben. Es muss wirklich um Tiere gehen."
+        ),
+        "ton": "warm und neugierig, aber nicht kitschig oder blumig",
+    },
+    "sport": {
+        "name": "Sport",
+        "stunden": 30,
+        "positiv": True,
+        "fakten": "sport",
+        "feeds": {
+            "SRF Sport": "https://www.srf.ch/sport/bnf/rss/718",
+            "NZZ": "https://www.nzz.ch/sport.rss",
+            "BBC Sport": "https://feeds.bbci.co.uk/sport/rss.xml",
+        },
+        "auswahl": (
+            "Thema: Sport. Wähle eine POSITIVE Meldung, am liebsten mit Schweizer Beteiligung: "
+            "Siege, Podestplätze, Rekorde, starke Comebacks, schöne Geschichten. "
+            "KEINE Verletzungen, Doping, Gewalt, Skandale, Transfergerüchte oder Trainerentlassungen."
+        ),
+        "ton": "locker und mit etwas Freude, aber ohne Superlative und ohne Pathos",
+    },
 }
 
 SCHREIBSTIL = (
     "Schreib auf Deutsch in Schweizer Rechtschreibung (ss statt ß), locker aber nicht flapsig, "
-    "kurze klare Sätze, keine Floskeln, keine Ausrufezeichen, kein Clickbait."
+    "kurze klare Sätze, keine Floskeln, keine Ausrufezeichen, kein Clickbait. "
+    "Quellen können englisch sein, du schreibst immer deutsch."
 )
 
 
@@ -136,7 +192,7 @@ class Claude:
 
 
 def thema_bauen(claude, tid, cfg, jetzt):
-    seit = jetzt - timedelta(hours=30)
+    seit = jetzt - timedelta(hours=cfg.get("stunden", 30))
     kandidaten, fehler = [], {}
     for quelle, url in cfg["feeds"].items():
         try:
@@ -153,6 +209,8 @@ def thema_bauen(claude, tid, cfg, jetzt):
             uniq.append(k)
     kandidaten = uniq[:MAX_KANDIDATEN]
     if not kandidaten:
+        if cfg.get("fakten"):
+            return fakt(tid, cfg, jetzt)
         raise RuntimeError(f"keine Artikel gefunden {fehler}")
 
     liste = "\n".join(f"[{i}] {k['quelle']} | {k['titel']} | {k['teaser'][:200]}" for i, k in enumerate(kandidaten))
@@ -162,9 +220,14 @@ def thema_bauen(claude, tid, cfg, jetzt):
         f"{cfg['auswahl']}\n\nBevorzuge Geschichten, über die mindestens zwei verschiedene Quellen berichten. "
         "Gib die Nummer der Hauptmeldung an und alle weiteren Nummern, die über GENAU dasselbe Ereignis berichten.\n\n"
         f"Artikel:\n{liste}\n\n"
-        'Antworte nur mit JSON: {"haupt": 0, "gleiche_geschichte": [3, 7], "grund": "ein Satz"}',
+        + ('Wenn KEIN Artikel die Bedingungen erfüllt, antworte mit "haupt": -1.\n' if cfg.get("positiv") else "")
+        + 'Antworte nur mit JSON: {"haupt": 0, "gleiche_geschichte": [3, 7], "grund": "ein Satz"}',
         max_tokens=1500,
     )
+    if int(wahl.get("haupt", -1)) < 0 or int(wahl["haupt"]) >= len(kandidaten):
+        if cfg.get("fakten"):
+            return fakt(tid, cfg, jetzt)
+        raise RuntimeError("keine passende Meldung")
     idx = [wahl["haupt"]] + [i for i in wahl.get("gleiche_geschichte", []) if i != wahl["haupt"]]
     artikel = [kandidaten[i] for i in idx if 0 <= i < len(kandidaten)]
     quellen_anzahl = len({a["quelle"] for a in artikel})
@@ -195,6 +258,19 @@ def thema_bauen(claude, tid, cfg, jetzt):
         "quellen": [{"name": a["quelle"], "titel": a["titel"], "link": a["link"]} for a in artikel],
         "bestaetigt": quellen_anzahl,
         "feed_fehler": fehler,
+    }
+
+
+def fakt(tid, cfg, jetzt):
+    """Fallback ohne KI: ein geprüfter Fakt aus fakten.json, rotiert nach Tag."""
+    alle = json.loads((Path(__file__).resolve().parent / "fakten.json").read_text(encoding="utf-8"))[cfg["fakten"]]
+    f = alle[jetzt.timetuple().tm_yday % len(alle)]
+    such = "https://de.wikipedia.org/w/index.php?search=" + urllib.parse.quote(f["stichwort"])
+    return {
+        "id": tid, "name": cfg["name"], "fakt": True,
+        "titel": f["titel"], "kurz": f["text"], "punkte": [], "einordnung": "", "zahl": None,
+        "quellen": [{"name": "Wikipedia", "titel": f["stichwort"], "link": such}],
+        "bestaetigt": 0, "feed_fehler": {},
     }
 
 

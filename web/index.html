@@ -55,9 +55,9 @@
   </div>
 
   <article class="card soon" id="t-wirtschaft_ch" data-farbe="#1F6F66"><div class="tag" style="color:#1F6F66"><i style="background:#1F6F66"></i>Wirtschaft Schweiz</div><p>Kommt als Nächstes.</p></article>
-  <article class="card soon"><div class="tag" style="color:#3B5BA9"><i style="background:#3B5BA9"></i>Wirtschaft global</div><p>Kommt bald.</p></article>
-  <article class="card soon"><div class="tag" style="color:#46621F"><i style="background:#5E8231"></i>Tierwelt</div><p>Kommt bald.</p></article>
-  <article class="card soon"><div class="tag" style="color:#9A4516"><i style="background:#B9561F"></i>Sport</div><p>Kommt bald.</p></article>
+  <article class="card soon" id="t-wirtschaft_global" data-farbe="#3B5BA9"><div class="tag" style="color:#3B5BA9"><i style="background:#3B5BA9"></i>Wirtschaft global</div><p>Kommt morgen früh.</p></article>
+  <article class="card soon" id="t-tierwelt" data-farbe="#46621F" data-bg="#EEF3E6"><div class="tag" style="color:#46621F"><i style="background:#5E8231"></i>Tierwelt</div><p>Kommt morgen früh.</p></article>
+  <article class="card soon" id="t-sport" data-farbe="#9A4516"><div class="tag" style="color:#9A4516"><i style="background:#B9561F"></i>Sport</div><p>Kommt morgen früh.</p></article>
 
   <article class="card" id="verkehr">
     <div class="tag" style="color:#5E4289; justify-content:space-between"><span style="display:flex;gap:8px;align-items:center"><i style="background:#7151A0"></i>Verkehr Buttikon – Zürich</span><span id="v-stand" style="text-transform:none;letter-spacing:0;font-weight:500;color:var(--muted)"></span></div>
@@ -119,13 +119,21 @@
     card.replaceChildren();
     const tag = el("div", "tag"); tag.style.color = farbe;
     const dot = el("i"); dot.style.background = farbe; tag.append(dot, t.name);
+    if (t.fakt) {
+      tag.style.justifyContent = "space-between";
+      const b = el("span", "check", "Spannender Fakt"); b.style.textTransform = "none"; b.style.letterSpacing = "0";
+      const left = el("span"); left.style.display = "flex"; left.style.gap = "8px"; left.style.alignItems = "center";
+      left.append(dot, t.name); tag.replaceChildren(left, b);
+      if (card.dataset.bg) card.style.background = card.dataset.bg;
+    }
     card.append(tag, el("h2", "", t.titel), el("p", "", t.kurz));
     if (t.zahl) { const z = el("div", "zahl"); z.append(el("b", "", t.zahl.wert), el("span", "", t.zahl.label)); card.append(z); }
 
     const det = el("div", "detail");
     if (t.punkte && t.punkte.length) { const ul = el("ul"); t.punkte.forEach(p => ul.append(el("li", "", p))); det.append(ul); }
     if (t.einordnung) { const e = el("div", "einord"); e.append(el("span", "lbl", "Was heisst das?"), el("p", "", t.einordnung)); det.append(e); }
-    det.append(el("span", "check" + (t.bestaetigt < 2 ? " einzeln" : ""),
+    if (t.fakt) det.append(el("p", "", "Heute gab es keine passende gute Meldung, darum ein Fakt."));
+    else det.append(el("span", "check" + (t.bestaetigt < 2 ? " einzeln" : ""),
       t.bestaetigt < 2 ? "Nur 1 Quelle" : `${t.bestaetigt} Quellen bestätigen`));
     t.quellen.forEach(q => {
       if (!/^https?:\/\//.test(q.link)) return;
