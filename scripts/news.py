@@ -130,7 +130,8 @@ class Claude:
         text = "".join(b.get("text", "") for b in res.get("content", []) if b.get("type") == "text")
         m = re.search(r"\{.*\}", text, re.S)
         if not m:
-            raise ValueError("Keine JSON-Antwort: " + text[:200])
+            typen = [b.get("type") for b in res.get("content", [])]
+            raise ValueError(f"Keine JSON-Antwort (stop={res.get('stop_reason')}, blocks={typen}): {text[:200]}")
         return json.loads(m.group(0))
 
 
@@ -162,7 +163,7 @@ def thema_bauen(claude, tid, cfg, jetzt):
         "Gib die Nummer der Hauptmeldung an und alle weiteren Nummern, die über GENAU dasselbe Ereignis berichten.\n\n"
         f"Artikel:\n{liste}\n\n"
         'Antworte nur mit JSON: {"haupt": 0, "gleiche_geschichte": [3, 7], "grund": "ein Satz"}',
-        max_tokens=300,
+        max_tokens=1500,
     )
     idx = [wahl["haupt"]] + [i for i in wahl.get("gleiche_geschichte", []) if i != wahl["haupt"]]
     artikel = [kandidaten[i] for i in idx if 0 <= i < len(kandidaten)]
@@ -181,7 +182,7 @@ def thema_bauen(claude, tid, cfg, jetzt):
         '"einordnung": "2-3 Sätze: Was heisst das für Leute in der Schweiz? Leer lassen, wenn die Texte das nicht hergeben", '
         '"zahl": {"wert": "", "label": ""}}\n'
         'Bei "zahl" nur eine Kennzahl, die wörtlich in den Texten steht, sonst beide Felder leer.',
-        max_tokens=700,
+        max_tokens=3000,
     )
     return {
         "id": tid,

@@ -142,7 +142,15 @@ def astra_meldungen(heute):
         "Authorization": f"Bearer {key}",
     })
     with urllib.request.urlopen(req, timeout=60) as r:
-        root = ET.fromstring(r.read())
+        raw = r.read()
+    if raw[:2] == b"\x1f\x8b":
+        import gzip
+        raw = gzip.decompress(raw)
+    raw = raw.lstrip(b"\xef\xbb\xbf \r\n\t")
+    try:
+        root = ET.fromstring(raw)
+    except ET.ParseError as e:
+        raise RuntimeError(f"{e}; Antwort beginnt mit {raw[:120]!r}")
 
     out, total, a3 = [], 0, 0
     for sit in root.iter(f"{DX}situation"):
