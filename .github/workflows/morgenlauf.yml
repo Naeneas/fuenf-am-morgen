@@ -21,7 +21,7 @@ jobs:
           python-version: "3.12"
       - name: Verkehr holen
         env:
-          OTD_API_KEY: ${{ secrets.OTD_API_KEY }}
+          OTD_API_KEY: ${{ secrets.OTD_API_KEY || secrets.ODT_API_KEY }}
           TZ: Europe/Zurich
         continue-on-error: true
         run: python scripts/verkehr.py
