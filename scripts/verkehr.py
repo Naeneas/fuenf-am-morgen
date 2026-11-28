@@ -145,7 +145,9 @@ def astra_text(text):
     fuehr = re.search(r"Verkehrsführung:\s*(.+)$", t)
     was = sach.group(1).replace("Verkehrsbehinderung ", "").replace("Länge [km]", "").strip(" ,") if sach else t[:200]
     was = re.sub(r",\s*([\d.]+)$", r", \1 km", was)
-    return ort, was[:160], (fuehr.group(1)[:200] if fuehr else "")
+    verkehr = re.split(r"\s*Zusatz \d+:", fuehr.group(1))[0] if fuehr else ""
+    verkehr = verkehr.replace("Fahrbahnverengung ", "").replace("veränderte Verkehrsführung ", "").strip()
+    return ort, was[:160], verkehr[:200]
 
 
 def astra_meldungen(heute):
