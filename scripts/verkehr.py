@@ -119,7 +119,7 @@ XSI_TYPE = "{http://www.w3.org/2001/XMLSchema-instance}type"
 
 # Orte entlang A3 / Zuerichsee links, Buttikon bis Zuerich. Ergaenzen nach Bedarf.
 ASTRA_ORTE = [
-    "Reichenburg", "Bilten", "Lachen", "Altendorf", "Pfäffikon SZ", "Pfäffikon",
+    "Reichenburg", "Lachen", "Altendorf", "Pfäffikon SZ", "Pfäffikon",
     "Wollerau", "Richterswil", "Wädenswil", "Horgen", "Thalwil", "Adliswil",
     "Wollishofen", "Brunau", "Zürich-Süd", "Seedamm",
 ]
@@ -128,6 +128,24 @@ ASTRA_TYPEN = {
     "RoadOrCarriagewayOrLaneManagement": "sperrung", "ReroutingManagement": "sperrung",
     "AbnormalTraffic": "stau", "Accident": "unfall",
 }
+
+
+def astra_text(text):
+    """'Freigegeben: A3 Zürich -> Chur zwischen Anschluss X und Anschluss Y Sachlage: ... Verkehrsführung: ...'
+    -> ('A3 X – Y', 'Baustelle, 1.0 km', 'auf einen Fahrstreifen verengt')"""
+    t = re.sub(r"^\w+:\s*", "", text.strip())
+    m = re.search(r"zwischen (.+?) und (.+?)(?= Sachlage:|$)", t)
+    strip = lambda x: re.sub(r"^(Anschluss|Autobahndreieck|Autobahnkreuz|Verzweigung|Verzweigung)\s+", "", x.strip())
+    if m:
+        a, b = strip(strip(m.group(1))), strip(strip(m.group(2)))
+        ort = f"A3 {min(a, b)} – {max(a, b)}"
+    else:
+        ort = "A3"
+    sach = re.search(r"Sachlage:\s*(.+?)(?= Verkehrsführung:|$)", t)
+    fuehr = re.search(r"Verkehrsführung:\s*(.+)$", t)
+    was = sach.group(1).replace("Verkehrsbehinderung ", "").replace("Länge [km]", "").strip(" ,") if sach else t[:200]
+    was = re.sub(r",\s*([\d.]+)$", r", \1 km", was)
+    return ort, was[:160], (fuehr.group(1)[:200] if fuehr else "")
 
 
 def astra_meldungen(heute):
@@ -175,21 +193,27 @@ def astra_meldungen(heute):
             if not relevant(beginn, ende, heute):
                 continue
             typ = ASTRA_TYPEN.get(rec.get(XSI_TYPE, "").split(":")[-1], "meldung")
+            if "baustelle" in text.lower():
+                typ = "baustelle"
+            elif "stau" in text.lower():
+                typ = "stau"
+            ort, was, verkehr = astra_text(text)
             out.append({
                 "typ": typ,
-                "ort": "A3",
-                "was": text[:400],
-                "verkehr": "",
+                "ort": ort,
+                "was": was,
+                "verkehr": verkehr,
                 "von": beginn.isoformat() if beginn else None,
                 "bis": ende.isoformat() if ende else None,
                 "neu": bool(beginn and beginn > heute),
                 "quelle": "ASTRA / Viasuisse",
             })
-    # gleiche Texte nur einmal
+    # gleiche Abschnitte nur einmal (oft je Richtung/Spur eine Meldung)
     seen, uniq = set(), []
     for m in out:
-        if m["was"] not in seen:
-            seen.add(m["was"]); uniq.append(m)
+        key = (m["ort"], m["typ"])
+        if key not in seen:
+            seen.add(key); uniq.append(m)
     return uniq, f"{total} Meldungen CH, {a3} auf der A3, {len(uniq)} auf eurer Strecke"
 
 
