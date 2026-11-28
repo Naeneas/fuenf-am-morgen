@@ -20,6 +20,12 @@ OUT = Path(__file__).resolve().parent.parent / "web" / "data" / "verkehr.json"
 # Grober Korridor in LV95 (EPSG:2056): Zuerich bis Buttikon, linkes Seeufer
 BBOX = (2676000, 1218000, 2716000, 1252000)
 
+# Gemeinden auf eurer Strecke (linkes Seeufer + A3). Einfach ergaenzen/streichen.
+STRECKE_GEMEINDEN = [
+    "Zürich", "Kilchberg", "Rüschlikon", "Adliswil", "Thalwil",
+    "Oberrieden", "Horgen", "Wädenswil", "Richterswil",
+]
+
 ZH_WFS = "https://maps.zh.ch/wfs/OGDZHWFS"
 UA = {"User-Agent": "fuenf-am-morgen/0.1 (privat)"}
 VORSCHAU_TAGE = 7
@@ -80,6 +86,10 @@ def zh_baustellen(heute):
         beginn = parse_date(p.get("datum_baubeginn"))
         ende = parse_date(p.get("datum_bauende"))
         if not relevant(beginn, ende, heute):
+            continue
+        gemeinden = ",".join(str(p.get(k) or "") for k in ("gemeindename", "weiteregemeinden"))
+        namen = [n.strip().lower() for n in re.split(r"[,;/]", gemeinden) if n.strip()]
+        if not any(n.startswith(g.lower()) for n in namen for g in STRECKE_GEMEINDEN):
             continue
         out.append({
             "typ": "baustelle",
