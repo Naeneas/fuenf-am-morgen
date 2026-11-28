@@ -1,0 +1,10 @@
+{
+  "stand": "2026-11-28T04:30+00:00",
+  "strecke": "Buttikon – Lachen – A3 – Zürich",
+  "zaehler": {"baustellen": 1, "sperrungen": 0, "neu": 1},
+  "meldungen": [
+    {"typ": "baustelle", "ort": "Beispiel: Seestrasse, Wädenswil", "was": "Belagsersatz", "verkehr": "einspurig mit Lichtsignal", "von": "2026-11-01", "bis": "2026-12-15", "neu": false, "quelle": "Beispieldaten"},
+    {"typ": "baustelle", "ort": "Beispiel: Zugerstrasse, Horgen", "was": "Werkleitungen", "verkehr": "", "von": "2026-12-02", "bis": "2027-01-20", "neu": true, "quelle": "Beispieldaten"}
+  ],
+  "quellen": {"zh": {"ok": true, "anzahl": 2, "info": "Beispiel bis zum ersten Morgenlauf"}}
+}

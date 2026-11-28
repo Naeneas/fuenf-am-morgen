@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fünf am Morgen</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<meta name="theme-color" content="#F3F5F4">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#1C2321; --muted:#56605D; --body:#3F4946; --bg:#F3F5F4; --line:#EDF0EF; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:Inter, system-ui, sans-serif; -webkit-font-smoothing:antialiased; }
+  main { max-width:480px; margin:0 auto; padding:calc(24px + env(safe-area-inset-top)) 20px 48px; display:flex; flex-direction:column; gap:16px; }
+  .head { padding:8px 4px; display:flex; flex-direction:column; gap:6px; }
+  .date { font-size:13px; font-weight:500; color:var(--muted); }
+  h1 { margin:0; font-family:'Bricolage Grotesque', sans-serif; font-size:34px; line-height:1.1; letter-spacing:-.5px; }
+  .lead { margin:0; font-size:15px; color:var(--body); }
+  .bar { display:flex; gap:6px; margin-top:8px; } .bar span { flex:1; height:4px; border-radius:2px; }
+  .card { background:#fff; border-radius:20px; padding:20px; display:flex; flex-direction:column; gap:12px; }
+  .tag { display:flex; align-items:center; gap:8px; font-size:12px; font-weight:600; letter-spacing:.4px; text-transform:uppercase; }
+  .tag i { width:8px; height:8px; border-radius:4px; display:inline-block; }
+  h2 { margin:0; font-family:'Bricolage Grotesque', sans-serif; font-size:22px; line-height:1.2; }
+  p { margin:0; font-size:15px; line-height:1.45; color:var(--body); }
+  .foot { display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--line); padding-top:4px; font-size:12px; color:var(--muted); }
+  button.more { background:none; border:0; font:600 14px Inter, sans-serif; color:#5E4289; padding:12px 0 12px 12px; cursor:pointer; }
+  .soon { opacity:.55; }
+  .item { border:1px solid #E3E8E6; border-radius:14px; padding:14px; display:flex; flex-direction:column; gap:4px; }
+  .item b { font-size:15px; } .item small { font-size:12px; color:var(--muted); }
+  .neu { font-size:11px; font-weight:600; color:#7A4B08; background:#FDF3E3; padding:2px 8px; border-radius:99px; width:fit-content; }
+  .end { text-align:center; font-size:14px; color:var(--muted); margin-top:12px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="head">
+    <span class="date" id="datum"></span>
+    <h1>Guten Morgen, ihr zwei.</h1>
+    <p class="lead">Fünf Themen, je eine Meldung.</p>
+    <div class="bar" aria-hidden="true"><span style="background:#1F6F66"></span><span style="background:#3B5BA9"></span><span style="background:#5E8231"></span><span style="background:#B9561F"></span><span style="background:#7151A0"></span></div>
+  </div>
+
+  <article class="card soon"><div class="tag" style="color:#1F6F66"><i style="background:#1F6F66"></i>Wirtschaft Schweiz</div><p>Kommt als Nächstes.</p></article>
+  <article class="card soon"><div class="tag" style="color:#3B5BA9"><i style="background:#3B5BA9"></i>Wirtschaft global</div><p>Kommt bald.</p></article>
+  <article class="card soon"><div class="tag" style="color:#46621F"><i style="background:#5E8231"></i>Tierwelt</div><p>Kommt bald.</p></article>
+  <article class="card soon"><div class="tag" style="color:#9A4516"><i style="background:#B9561F"></i>Sport</div><p>Kommt bald.</p></article>
+
+  <article class="card" id="verkehr">
+    <div class="tag" style="color:#5E4289; justify-content:space-between"><span style="display:flex;gap:8px;align-items:center"><i style="background:#7151A0"></i>Verkehr Buttikon – Zürich</span><span id="v-stand" style="text-transform:none;letter-spacing:0;font-weight:500;color:var(--muted)"></span></div>
+    <h2 id="v-titel">Lade Verkehr …</h2>
+    <p id="v-text"></p>
+    <div id="v-liste" style="display:none; flex-direction:column; gap:10px"></div>
+    <div class="foot"><span id="v-quellen">Kanton ZH · ASTRA · TCS</span><button class="more" id="v-mehr" type="button" aria-expanded="false">Alle Meldungen</button></div>
+  </article>
+
+  <p class="end">Das war's für heute.<br>Morgen gibt's die nächsten fünf.</p>
+</main>
+<script>
+  const fmt = new Intl.DateTimeFormat("de-CH", { weekday: "long", day: "numeric", month: "long" });
+  document.getElementById("datum").textContent = fmt.format(new Date());
+  const d = (s) => s ? new Date(s).toLocaleDateString("de-CH", { day: "numeric", month: "short" }) : "";
+
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+
+  fetch("data/verkehr.json", { cache: "no-store" }).then(r => r.json()).then(v => {
+    const z = v.zaehler, aktiv = v.meldungen.filter(m => !m.neu);
+    const t = new Date(v.stand).toLocaleTimeString("de-CH", { hour: "2-digit", minute: "2-digit" });
+    document.getElementById("v-stand").textContent = "Stand " + t;
+    document.getElementById("v-titel").textContent =
+      aktiv.length === 0 ? "Freie Fahrt, nichts gemeldet" :
+      aktiv.length === 1 ? "Eine Baustelle auf der Strecke" : aktiv.length + " Baustellen auf der Strecke";
+    document.getElementById("v-text").textContent = aktiv.slice(0, 2).map(m => m.ort).join(" · ") +
+      (z.neu ? `  ·  ${z.neu} neu in den nächsten Tagen` : "");
+    const liste = document.getElementById("v-liste");
+    v.meldungen.forEach(m => {
+      const it = el("div", "item");
+      if (m.neu) it.append(el("span", "neu", "Ab " + d(m.von)));
+      it.append(el("b", "", m.ort || "Ohne Ortsangabe"));
+      if (m.was) it.append(el("p", "", m.was));
+      if (m.verkehr) it.append(el("p", "", m.verkehr));
+      it.append(el("small", "", [m.bis ? "bis " + d(m.bis) : "", m.quelle].filter(Boolean).join(" · ")));
+      liste.append(it);
+    });
+    const ok = Object.entries(v.quellen).filter(([, q]) => q.ok === false).map(([k]) => k.toUpperCase());
+    if (ok.length) document.getElementById("v-quellen").textContent += "  (aus: " + ok.join(", ") + ")";
+  }).catch(() => {
+    document.getElementById("v-titel").textContent = "Heute keine Verkehrsdaten";
+    document.getElementById("v-text").textContent = "Der Morgenlauf hat nichts geliefert. Morgen wieder.";
+  });
+
+  const btn = document.getElementById("v-mehr");
+  btn.addEventListener("click", () => {
+    const l = document.getElementById("v-liste"), open = l.style.display === "flex";
+    l.style.display = open ? "none" : "flex";
+    btn.setAttribute("aria-expanded", String(!open));
+    btn.textContent = open ? "Alle Meldungen" : "Weniger";
+  });
+
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+</script>
+</body>
+</html>
