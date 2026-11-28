@@ -1,20 +1,20 @@
 {
-  "stand": "2026-11-28T21:31+00:00",
+  "stand": "2026-11-28T21:37+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Schweizer Firmen erhöhen US-Investitionen",
-      "kurz": "Schweizer Unternehmen wollen laut der Schweizerisch-Amerikanischen Handelskammer 280 Milliarden in die USA investieren. Im Zollstreit muss nun die Politik nachziehen, sonst drohen wieder Strafzölle.",
+      "titel": "Schweizer Firmen stocken US-Investitionen auf",
+      "kurz": "Schweizer Unternehmen erhöhen ihr Investitionsversprechen für die USA auf 280 Milliarden. Das zeigen Zahlen der Schweizerisch-Amerikanischen Handelskammer.",
       "punkte": [
-        "Das Investitionsversprechen der Schweizer Wirtschaft ist auf 280 Milliarden gestiegen.",
-        "Die Zahlen stammen von der Schweizerisch-Amerikanischen Handelskammer.",
-        "Die NZZ schreibt, die Politik müsse nun liefern, sonst drohten erneut Strafzölle."
+        "Grundlage sind Zahlen der Schweizerisch-Amerikanischen Handelskammer.",
+        "Die Wirtschaft habe Wort gehalten, schreibt die NZZ.",
+        "Nun sei die Politik gefragt, sonst drohten erneut Strafzölle."
       ],
-      "einordnung": "",
+      "einordnung": "Im Zollstreit hat die Wirtschaft ihren Teil geliefert, so die Darstellung der NZZ. Ob neue Strafzölle kommen, hängt laut der Meldung nun von der Politik ab. Weitere Details zu den Folgen für die Schweiz nennt der Text nicht.",
       "zahl": {
         "wert": "280 Milliarden",
-        "label": "versprochene Investitionen Schweizer Unternehmen in den USA"
+        "label": "Investitionsversprechen Schweizer Unternehmen für die USA"
       },
       "quellen": [
         {
@@ -24,6 +24,80 @@
         }
       ],
       "bestaetigt": 1,
+      "feed_fehler": {}
+    },
+    {
+      "id": "wirtschaft_global",
+      "name": "Wirtschaft global",
+      "titel": "China kritisiert neue US-Zölle",
+      "kurz": "Die USA haben neue Zölle angekündigt, unter anderem für die Schweiz, China, Japan und Südkorea. China kritisiert das scharf und droht mit Gegenmassnahmen.",
+      "punkte": [
+        "Betroffen sind laut Meldung unter anderem die Schweiz, China, Japan und Südkorea.",
+        "China weist die Ankündigung zurück und stellt Gegenmassnahmen in Aussicht.",
+        "Der US-Online-Handel verzeichnete am Black Friday ein kräftiges Umsatzplus."
+      ],
+      "einordnung": "Die Schweiz gehört zu den Ländern, für die die USA neue Zölle angekündigt haben. Zur Höhe der Zölle und zum Zeitpunkt macht die Meldung keine Angaben. Was das konkret für Preise oder Firmen bedeutet, lässt sich daraus noch nicht ablesen.",
+      "zahl": null,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "titel": "+++ US-Zollpolitik +++: China kritisiert US-Zollankündigung scharf – und droht mit Gegenmaßnahmen",
+          "link": "https://www.handelsblatt.com/politik/international/us-zoelle-china-kritisiert-us-zollankuendigungen-scharf/30026990.html"
+        }
+      ],
+      "bestaetigt": 1,
+      "feed_fehler": {}
+    },
+    {
+      "id": "tierwelt",
+      "name": "Tierwelt",
+      "titel": "Wale kehren nach Patagonien zurück",
+      "kurz": "Buckel- und Seiwale sind nach Jahrzehnten des Rückgangs in ihre Nahrungsgebiete in Argentiniens Patagonien und im Beagle-Kanal zurückgekehrt. Neue Bedrohungen werfen allerdings einen Schatten auf diese Erholung.",
+      "punkte": [
+        "Forschende nutzen Satellitenortung, Drohnen und lokale Initiativen, um einzelne Wale zu erkennen und ihre Wege zu verfolgen.",
+        "So lässt sich genauer untersuchen, wie sich die Bestände erholen.",
+        "Bedroht sind die Tiere nun durch Klimawandel, Krillfischerei, Schiffsverkehr und Erdölprojekte vor der Küste."
+      ],
+      "einordnung": "",
+      "zahl": null,
+      "quellen": [
+        {
+          "name": "Mongabay",
+          "titel": "Whales return to Patagonia, but face new threats in Argentina",
+          "link": "https://news.mongabay.com/2026/11/whales-return-to-patagonia-but-face-new-threats-in-argentina/"
+        }
+      ],
+      "bestaetigt": 1,
+      "feed_fehler": {}
+    },
+    {
+      "id": "sport",
+      "name": "Sport",
+      "titel": "GC dreht Partie gegen Basel",
+      "kurz": "Die Grasshoppers liegen gegen den FC Basel 0:1 zurück und gewinnen am Ende 2:1. Muci erzielt das Siegtor in der Nachspielzeit.",
+      "punkte": [
+        "Die Grasshoppers drehen einen 0:1-Rückstand.",
+        "Muci trifft in der Nachspielzeit zum Sieg.",
+        "Basel wartet seit sieben Ligapartien auf einen Sieg."
+      ],
+      "einordnung": "",
+      "zahl": {
+        "wert": "sieben",
+        "label": "Ligapartien in Folge ohne Sieg für den FC Basel"
+      },
+      "quellen": [
+        {
+          "name": "SRF",
+          "titel": "FCB weiter in der Krise – Muci schiesst GC in der Nachspielzeit zum Sieg über Basel",
+          "link": "https://www.srf.ch/sport/fussball/super-league/fcb-weiter-in-der-krise-muci-schiesst-gc-in-der-nachspielzeit-zum-sieg-ueber-basel"
+        },
+        {
+          "name": "NZZ",
+          "titel": "Der FC Basel verliert gegen GC und setzt Negativserie fort",
+          "link": "https://www.nzz.ch/sport/der-fc-basel-verliert-gegen-gc-und-setzt-negativserie-fort-ld.10077424"
+        }
+      ],
+      "bestaetigt": 2,
       "feed_fehler": {}
     }
   ]
