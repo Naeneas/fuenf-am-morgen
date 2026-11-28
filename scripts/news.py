@@ -1,0 +1,238 @@
+"""Themen-Meldungen: pro Thema genau eine Meldung, zusammengefasst von Claude.
+
+Ablauf pro Thema:
+  1. RSS-Feeds der Quellen holen (nur letzte ~30 Stunden), ohne KI vorsortieren
+  2. Haiku waehlt aus Titeln+Anrissen die wichtigste Geschichte und die
+     Artikel anderer Quellen, die dieselbe Geschichte erzaehlen
+  3. Sonnet schreibt die Zusammenfassung, nur aus diesen Texten
+Schreibt web/data/themen.json und haengt den Token-Verbrauch an web/data/tokens.json.
+"""
+import email.utils
+import html
+import json
+import os
+import re
+import sys
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+DATA = Path(__file__).resolve().parent.parent / "web" / "data"
+UA = {"User-Agent": "Mozilla/5.0 (fuenf-am-morgen; privat)"}
+
+MODELL_AUSWAHL = "claude-haiku-5-5"
+MODELL_TEXT = "claude-sonnet-5-5"
+MAX_KANDIDATEN = 40
+
+THEMEN = {
+    "wirtschaft_ch": {
+        "name": "Wirtschaft Schweiz",
+        "feeds": {
+            "SRF": "https://www.srf.ch/news/bnf/rss/1926",
+            "NZZ": "https://www.nzz.ch/wirtschaft.rss",
+            "SRF Schweiz": "https://www.srf.ch/news/bnf/rss/1890",
+            "NZZ Schweiz": "https://www.nzz.ch/schweiz.rss",
+        },
+        "auswahl": (
+            "Thema: Wirtschaft Schweiz. Wähle die Meldung, die für einen Haushalt in der "
+            "Schweiz am relevantesten ist (Konjunktur, Arbeitsmarkt, Preise, Zinsen, Franken, "
+            "grosse Schweizer Firmen, Handel). Negative Meldungen sind erlaubt, aber keine "
+            "Skandal- oder Boulevardgeschichten. Keine Politik ohne klaren Wirtschaftsbezug."
+        ),
+        "ton": "sachlich, auch bei schlechten Nachrichten ruhig und ohne Drama",
+    },
+}
+
+SCHREIBSTIL = (
+    "Schreib auf Deutsch in Schweizer Rechtschreibung (ss statt ß), locker aber nicht flapsig, "
+    "kurze klare Sätze, keine Floskeln, keine Ausrufezeichen, kein Clickbait."
+)
+
+
+# ---------- RSS ----------
+
+def get(url, timeout=30):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
+        return r.read()
+
+
+def clean(text):
+    text = re.sub(r"<[^>]+>", " ", html.unescape(text or ""))
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def parse_time(s):
+    if not s:
+        return None
+    try:
+        return email.utils.parsedate_to_datetime(s)
+    except (TypeError, ValueError):
+        pass
+    try:
+        return datetime.fromisoformat(s.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+
+
+def feed_items(quelle, url, seit):
+    root = ET.fromstring(get(url))
+    items = []
+    for it in root.iter():
+        tag = it.tag.split("}")[-1]
+        if tag not in ("item", "entry"):
+            continue
+        f = {}
+        for c in it:
+            f.setdefault(c.tag.split("}")[-1], c)
+
+        def txt(*names):
+            for n in names:
+                if n in f and f[n].text:
+                    return f[n].text
+            return ""
+
+        titel = clean(txt("title"))
+        link = txt("link").strip() or (f["link"].get("href", "") if "link" in f else "")
+        teaser = clean(txt("description", "summary", "content"))
+        zeit = parse_time(txt("pubDate", "published", "updated"))
+        if not titel or not link:
+            continue
+        if zeit and zeit.tzinfo and zeit < seit:
+            continue
+        items.append({"quelle": quelle.split(" ")[0], "titel": titel, "teaser": teaser[:400], "link": link})
+    return items
+
+
+# ---------- Claude ----------
+
+class Claude:
+    def __init__(self, key):
+        self.key = key
+        self.verbrauch = []
+
+    def ask(self, modell, system, prompt, max_tokens):
+        body = json.dumps({
+            "model": modell,
+            "max_tokens": max_tokens,
+            "system": system,
+            "messages": [{"role": "user", "content": prompt}],
+        }).encode()
+        req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, method="POST", headers={
+            "x-api-key": self.key,
+            "anthropic-version": "2023-06-01",
+            "content-type": "application/json",
+        })
+        with urllib.request.urlopen(req, timeout=120) as r:
+            res = json.loads(r.read())
+        u = res.get("usage", {})
+        self.verbrauch.append({"modell": modell, "in": u.get("input_tokens", 0), "out": u.get("output_tokens", 0)})
+        text = "".join(b.get("text", "") for b in res.get("content", []) if b.get("type") == "text")
+        m = re.search(r"\{.*\}", text, re.S)
+        if not m:
+            raise ValueError("Keine JSON-Antwort: " + text[:200])
+        return json.loads(m.group(0))
+
+
+def thema_bauen(claude, tid, cfg, jetzt):
+    seit = jetzt - timedelta(hours=30)
+    kandidaten, fehler = [], {}
+    for quelle, url in cfg["feeds"].items():
+        try:
+            kandidaten += feed_items(quelle, url, seit)
+        except Exception as e:
+            fehler[quelle] = str(e)[:150]
+
+    # doppelte Links/Titel raus, ohne KI
+    seen, uniq = set(), []
+    for k in kandidaten:
+        key = k["link"].split("?")[0]
+        if key not in seen and k["titel"].lower() not in seen:
+            seen.update([key, k["titel"].lower()])
+            uniq.append(k)
+    kandidaten = uniq[:MAX_KANDIDATEN]
+    if not kandidaten:
+        raise RuntimeError(f"keine Artikel gefunden {fehler}")
+
+    liste = "\n".join(f"[{i}] {k['quelle']} | {k['titel']} | {k['teaser'][:200]}" for i, k in enumerate(kandidaten))
+    wahl = claude.ask(
+        MODELL_AUSWAHL,
+        "Du bist eine sorgfältige Nachrichtenredaktion für eine ruhige Morgen-App mit genau einer Meldung pro Thema.",
+        f"{cfg['auswahl']}\n\nBevorzuge Geschichten, über die mindestens zwei verschiedene Quellen berichten. "
+        "Gib die Nummer der Hauptmeldung an und alle weiteren Nummern, die über GENAU dasselbe Ereignis berichten.\n\n"
+        f"Artikel:\n{liste}\n\n"
+        'Antworte nur mit JSON: {"haupt": 0, "gleiche_geschichte": [3, 7], "grund": "ein Satz"}',
+        max_tokens=300,
+    )
+    idx = [wahl["haupt"]] + [i for i in wahl.get("gleiche_geschichte", []) if i != wahl["haupt"]]
+    artikel = [kandidaten[i] for i in idx if 0 <= i < len(kandidaten)]
+    quellen_anzahl = len({a["quelle"] for a in artikel})
+
+    texte = "\n\n".join(f"Quelle: {a['quelle']}\nTitel: {a['titel']}\nText: {a['teaser']}" for a in artikel)
+    m = claude.ask(
+        MODELL_TEXT,
+        f"Du fasst Nachrichten für zwei Erwachsene zusammen, die genug haben von Negativ-Schlagzeilen. {SCHREIBSTIL} "
+        f"Ton: {cfg['ton']}. Verwende AUSSCHLIESSLICH Fakten aus den gegebenen Texten. Erfinde keine Zahlen, "
+        "Namen oder Zitate. Wenn etwas unklar ist, lass es weg.",
+        f"Fasse diese Meldung zusammen.\n\n{texte}\n\n"
+        "Antworte nur mit JSON:\n"
+        '{"titel": "max. 7 Wörter", "kurz": "1-2 Sätze fürs Lesen auf einen Blick", '
+        '"punkte": ["bis zu 3 kurze Punkte, nur wenn die Texte genug hergeben"], '
+        '"einordnung": "2-3 Sätze: Was heisst das für Leute in der Schweiz? Leer lassen, wenn die Texte das nicht hergeben", '
+        '"zahl": {"wert": "", "label": ""}}\n'
+        'Bei "zahl" nur eine Kennzahl, die wörtlich in den Texten steht, sonst beide Felder leer.',
+        max_tokens=700,
+    )
+    return {
+        "id": tid,
+        "name": cfg["name"],
+        "titel": m.get("titel", ""),
+        "kurz": m.get("kurz", ""),
+        "punkte": [p for p in m.get("punkte", []) if p][:3],
+        "einordnung": m.get("einordnung", ""),
+        "zahl": m.get("zahl") if (m.get("zahl") or {}).get("wert") else None,
+        "quellen": [{"name": a["quelle"], "titel": a["titel"], "link": a["link"]} for a in artikel],
+        "bestaetigt": quellen_anzahl,
+        "feed_fehler": fehler,
+    }
+
+
+def main():
+    key = os.environ.get("ANTHROPIC_API_KEY")
+    if not key:
+        print("ANTHROPIC_API_KEY fehlt, Themen übersprungen")
+        return
+    jetzt = datetime.now(timezone.utc)
+    claude = Claude(key)
+    themen, protokoll = [], {}
+    for tid, cfg in THEMEN.items():
+        try:
+            themen.append(thema_bauen(claude, tid, cfg, jetzt))
+            protokoll[tid] = "ok"
+        except Exception as e:
+            protokoll[tid] = f"fehler: {str(e)[:200]}"
+
+    if themen:
+        (DATA / "themen.json").write_text(json.dumps(
+            {"stand": jetzt.isoformat(timespec="minutes"), "themen": themen},
+            ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # Token-Protokoll: ein Eintrag pro Lauf, letzte 60 Laeufe behalten
+    log_path = DATA / "tokens.json"
+    log = json.loads(log_path.read_text()) if log_path.exists() else []
+    log.append({
+        "zeit": jetzt.isoformat(timespec="minutes"),
+        "aufrufe": len(claude.verbrauch),
+        "input": sum(v["in"] for v in claude.verbrauch),
+        "output": sum(v["out"] for v in claude.verbrauch),
+        "details": claude.verbrauch,
+        "themen": protokoll,
+    })
+    log_path.write_text(json.dumps(log[-60:], ensure_ascii=False, indent=2), encoding="utf-8")
+    print(json.dumps(protokoll, ensure_ascii=False))
+    if not themen:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

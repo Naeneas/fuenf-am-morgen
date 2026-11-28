@@ -1,5 +1,5 @@
 // Einfacher Offline-Cache: App-Huelle cachen, Daten immer frisch versuchen.
-const CACHE = "fuenf-v1";
+const CACHE = "fuenf-v2";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon.svg"];
 
 self.addEventListener("install", (e) => {

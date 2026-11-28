@@ -23,7 +23,13 @@ jobs:
         env:
           OTD_API_KEY: ${{ secrets.OTD_API_KEY }}
           TZ: Europe/Zurich
+        continue-on-error: true
         run: python scripts/verkehr.py
+      - name: Themen zusammenfassen
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/news.py
       - name: Daten speichern
         run: |
           git config user.name "morgenlauf"

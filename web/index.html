@@ -32,6 +32,16 @@
   .item { border:1px solid #E3E8E6; border-radius:14px; padding:14px; display:flex; flex-direction:column; gap:4px; }
   .item b { font-size:15px; } .item small { font-size:12px; color:var(--muted); }
   .neu { font-size:11px; font-weight:600; color:#7A4B08; background:#FDF3E3; padding:2px 8px; border-radius:99px; width:fit-content; }
+  .zahl { background:#F3F5F4; border-radius:12px; padding:10px 12px; display:flex; flex-direction:column; }
+  .zahl b { font-family:'Bricolage Grotesque', sans-serif; font-size:24px; }
+  .zahl span, .lbl { font-size:12px; color:var(--muted); }
+  .detail { display:none; flex-direction:column; gap:10px; }
+  .detail ul { margin:0; padding-left:18px; font-size:15px; line-height:1.45; color:var(--body); }
+  .einord { background:#EAF3F1; border-radius:12px; padding:12px; }
+  .quelle { display:block; border:1px solid #E3E8E6; border-radius:12px; padding:10px 12px; text-decoration:none; color:var(--ink); font-size:14px; }
+  .quelle small { display:block; color:var(--muted); font-size:12px; margin-top:2px; }
+  .check { font-size:12px; font-weight:600; color:#14514A; background:#EAF3F1; padding:3px 10px; border-radius:99px; }
+  .check.einzeln { color:#7A4B08; background:#FDF3E3; }
   .end { text-align:center; font-size:14px; color:var(--muted); margin-top:12px; }
 </style>
 </head>
@@ -44,7 +54,7 @@
     <div class="bar" aria-hidden="true"><span style="background:#1F6F66"></span><span style="background:#3B5BA9"></span><span style="background:#5E8231"></span><span style="background:#B9561F"></span><span style="background:#7151A0"></span></div>
   </div>
 
-  <article class="card soon"><div class="tag" style="color:#1F6F66"><i style="background:#1F6F66"></i>Wirtschaft Schweiz</div><p>Kommt als Nächstes.</p></article>
+  <article class="card soon" id="t-wirtschaft_ch" data-farbe="#1F6F66"><div class="tag" style="color:#1F6F66"><i style="background:#1F6F66"></i>Wirtschaft Schweiz</div><p>Kommt als Nächstes.</p></article>
   <article class="card soon"><div class="tag" style="color:#3B5BA9"><i style="background:#3B5BA9"></i>Wirtschaft global</div><p>Kommt bald.</p></article>
   <article class="card soon"><div class="tag" style="color:#46621F"><i style="background:#5E8231"></i>Tierwelt</div><p>Kommt bald.</p></article>
   <article class="card soon"><div class="tag" style="color:#9A4516"><i style="background:#B9561F"></i>Sport</div><p>Kommt bald.</p></article>
@@ -100,6 +110,42 @@
     btn.setAttribute("aria-expanded", String(!open));
     btn.textContent = open ? "Alle Meldungen" : "Weniger";
   });
+
+  function themaKarte(t) {
+    const card = document.getElementById("t-" + t.id);
+    if (!card) return;
+    const farbe = card.dataset.farbe;
+    card.classList.remove("soon");
+    card.replaceChildren();
+    const tag = el("div", "tag"); tag.style.color = farbe;
+    const dot = el("i"); dot.style.background = farbe; tag.append(dot, t.name);
+    card.append(tag, el("h2", "", t.titel), el("p", "", t.kurz));
+    if (t.zahl) { const z = el("div", "zahl"); z.append(el("b", "", t.zahl.wert), el("span", "", t.zahl.label)); card.append(z); }
+
+    const det = el("div", "detail");
+    if (t.punkte && t.punkte.length) { const ul = el("ul"); t.punkte.forEach(p => ul.append(el("li", "", p))); det.append(ul); }
+    if (t.einordnung) { const e = el("div", "einord"); e.append(el("span", "lbl", "Was heisst das?"), el("p", "", t.einordnung)); det.append(e); }
+    det.append(el("span", "check" + (t.bestaetigt < 2 ? " einzeln" : ""),
+      t.bestaetigt < 2 ? "Nur 1 Quelle" : `${t.bestaetigt} Quellen bestätigen`));
+    t.quellen.forEach(q => {
+      if (!/^https?:\/\//.test(q.link)) return;
+      const a = el("a", "quelle"); a.href = q.link; a.target = "_blank"; a.rel = "noopener";
+      a.append(q.name, el("small", "", q.titel)); det.append(a);
+    });
+    card.append(det);
+
+    const foot = el("div", "foot");
+    const btn = el("button", "more", "Mehr"); btn.type = "button"; btn.style.color = farbe;
+    btn.addEventListener("click", () => {
+      const open = det.style.display === "flex";
+      det.style.display = open ? "none" : "flex"; btn.textContent = open ? "Mehr" : "Weniger";
+    });
+    foot.append(el("span", "", [...new Set(t.quellen.map(q => q.name))].join(" · ")), btn);
+    card.append(foot);
+  }
+
+  fetch("data/themen.json", { cache: "no-store" }).then(r => r.json())
+    .then(d => d.themen.forEach(themaKarte)).catch(() => {});
 
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 </script>
