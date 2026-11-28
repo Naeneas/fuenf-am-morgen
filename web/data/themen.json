@@ -1,0 +1,30 @@
+{
+  "stand": "2026-11-28T21:29+00:00",
+  "themen": [
+    {
+      "id": "wirtschaft_ch",
+      "name": "Wirtschaft Schweiz",
+      "titel": "Schweizer Firmen erhöhen US-Investitionen",
+      "kurz": "Schweizer Unternehmen versprechen im Zollstreit mit den USA nun Investitionen von 280 Milliarden. Das zeigen Zahlen der Schweizerisch-Amerikanischen Handelskammer.",
+      "punkte": [
+        "Die Handelskammer liefert die Zahlen zum erhöhten Investitionsversprechen.",
+        "Laut NZZ muss nun die Politik liefern.",
+        "Sonst drohen erneut Strafzölle."
+      ],
+      "einordnung": "",
+      "zahl": {
+        "wert": "280 Milliarden",
+        "label": "Investitionsversprechen Schweizer Unternehmen in den USA"
+      },
+      "quellen": [
+        {
+          "name": "NZZ",
+          "titel": "Zollstreit mit den USA: Schweizer Unternehmen erhöhen ihr Investitionsversprechen auf 280 Milliarden",
+          "link": "https://www.nzz.ch/wirtschaft/zollstreit-mit-den-usa-schweizer-unternehmen-erhoehen-ihr-investitionsversprechen-auf-280-milliarden-ld.10076597"
+        }
+      ],
+      "bestaetigt": 1,
+      "feed_fehler": {}
+    }
+  ]
+}

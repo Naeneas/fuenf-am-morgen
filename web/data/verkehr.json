@@ -1,10 +1,10 @@
 {
-  "stand": "2026-11-28T21:27+00:00",
+  "stand": "2026-11-28T21:29+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
   "zaehler": {
     "baustellen": 9,
     "sperrungen": 0,
-    "staus": 0,
+    "staus": 18,
     "neu": 0
   },
   "meldungen": [
@@ -89,6 +89,136 @@
       "quelle": "Kanton Zürich"
     },
     {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Chur -> Zürich zwischen Autobahndreieck Verzweigung Niederurnen und Anschluss Bilten Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 3.1 Verkehrsführung: Fahrbahnverengung auf einen Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 4.0 Dauer: tagsüber voraussichtlich 26.10.2026 08:00 bis 06.11.2026 16:00",
+      "verkehr": "",
+      "von": "2026-10-26",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Zürich -> Chur zwischen Autobahndreieck Verzweigung Reichenburg und Anschluss Bilten Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 5.3 Verkehrsführung: Fahrbahnverengung auf einen Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 3.5 Dauer: tagsüber voraussichtlich 09.11.2026 08:00 bis 04.12.2026 16:00",
+      "verkehr": "",
+      "von": "2026-11-05",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Chur -> Zürich zwischen Anschluss Pfäffikon und Anschluss Schindellegi Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 1.5 Verkehrsführung: veränderte Verkehrsführung auf einen Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 3.5 Dauer: tagsüber voraussichtlich 03.12.2026 09:30 bis 03.12.2026 11:00",
+      "verkehr": "",
+      "von": "2026-11-10",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Basel <-> Chur zwischen Autobahndreieck Verzweigung Zürich-Süd und Autobahndreieck Verzweigung Zürich-West Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 4.5 Verkehrsführung: Fahrbahnverengung auf einen Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 3.5 Dauer: nachts voraussichtlich 31.03.2027 20:30 bis 01.04.2027 05:00",
+      "verkehr": "",
+      "von": "2026-11-13",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Basel <-> Chur zwischen Autobahndreieck Verzweigung Zürich-Süd und Anschluss Wollishofen Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 0.7 Verkehrsführung: Fahrbahnverengung auf zwei Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 6.0 Dauer: nachts voraussichtlich 04.04.2027 20:30 bis 05.04.2027 05:00",
+      "verkehr": "",
+      "von": "2026-11-13",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Zürich <-> Chur zwischen Anschluss Pfäffikon und Anschluss Lachen Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 0.8 Verkehrsführung: Fahrbahnverengung auf einen Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 3.5 Dauer: nachts voraussichtlich 04.04.2027 20:30 bis 05.04.2027 05:00",
+      "verkehr": "",
+      "von": "2026-11-13",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Zürich <-> Chur zwischen Anschluss Richterswil und Anschluss Wollerau Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 1.0 Verkehrsführung: Fahrbahnverengung auf einen Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 3.5 Dauer: nachts voraussichtlich 04.04.2027 20:30 bis 05.04.2027 05:00",
+      "verkehr": "",
+      "von": "2026-11-13",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Zürich <-> Chur zwischen Anschluss Wollerau und Anschluss Richterswil Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 1.1 Verkehrsführung: veränderte Verkehrsführung auf einen Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 3.5 Dauer: nachts voraussichtlich 31.08.2027 20:30 bis 01.09.2027 05:00",
+      "verkehr": "",
+      "von": "2026-11-13",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Zürich <-> Chur zwischen Anschluss Lachen und Anschluss Pfäffikon Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 0.8 Verkehrsführung: veränderte Verkehrsführung auf einen Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 3.5 Dauer: nachts voraussichtlich 31.08.2027 20:30 bis 01.09.2027 05:00",
+      "verkehr": "",
+      "von": "2026-11-13",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Basel <-> Chur zwischen Autobahndreieck Verzweigung Zürich-Süd und Anschluss Wollishofen Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 0.8 Verkehrsführung: veränderte Verkehrsführung auf zwei Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 3.5 Dauer: nachts voraussichtlich 02.09.2027 20:30 bis 03.09.2027 05:00",
+      "verkehr": "",
+      "von": "2026-11-13",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Basel <-> Chur zwischen Autobahndreieck Verzweigung Zürich-Süd und Anschluss Wettswil Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 4.5 Verkehrsführung: veränderte Verkehrsführung auf einen Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 3.5 Dauer: nachts voraussichtlich 08.09.2027 20:30 bis 09.09.2027 05:00",
+      "verkehr": "",
+      "von": "2026-11-13",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Basel <-> Chur zwischen Anschluss Wettswil und Autobahndreieck Verzweigung Zürich-Süd Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 4.5 Verkehrsführung: veränderte Verkehrsführung auf einen Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 3.5 Dauer: nachts voraussichtlich 13.09.2027 20:30 bis 14.09.2027 05:00",
+      "verkehr": "",
+      "von": "2026-11-13",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Basel <-> Chur zwischen Autobahndreieck Verzweigung Zürich-Süd und Anschluss Lachen Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 0.5 Verkehrsführung: Fahrbahnverengung auf einen Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 3.5 Dauer: nachts voraussichtlich 15.09.2027 20:30 bis 16.09.2027 05:00",
+      "verkehr": "",
+      "von": "2026-11-17",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
       "typ": "baustelle",
       "ort": "Seestrasse Höhe Rothus, Wädenswil",
       "was": "Kranarbeiten an der Fussgänger Passerelle. Verengung der Fahrspur und Nachtarbeiten mit Einspuriger Verkehrsführung.\nStadt Wädenswil",
@@ -97,6 +227,56 @@
       "bis": "2026-12-11",
       "neu": false,
       "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Zürich -> Chur zwischen Anschluss Thalwil und Anschluss Horgen Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 1.0 Verkehrsführung: Fahrbahnverengung auf einen Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 3.5 Dauer: nachts voraussichtlich 29.11.2026 20:30 bis 30.11.2026 05:00",
+      "verkehr": "",
+      "von": "2026-11-24",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Chur -> Zürich zwischen Autobahndreieck Verzweigung Reichenburg und Anschluss Lachen Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 0.5 Verkehrsführung: Fahrbahnverengung auf einen Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 3.5 Dauer: tagsüber voraussichtlich 01.12.2026 09:00 bis 04.12.2026 14:30",
+      "verkehr": "",
+      "von": "2026-11-25",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Zürich <-> Chur zwischen Anschluss Horgen und Anschluss Wädenswil Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 0.5 Verkehrsführung: veränderte Verkehrsführung auf einen Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 3.5 Dauer: nachts voraussichtlich 10.12.2026 20:30 bis 11.12.2026 05:00",
+      "verkehr": "",
+      "von": "2026-11-27",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Zürich <-> Chur zwischen Anschluss Horgen und Anschluss Wädenswil Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 0.5 Verkehrsführung: veränderte Verkehrsführung auf einen Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 3.5 Dauer: nachts voraussichtlich 09.12.2026 20:30 bis 10.12.2026 05:00",
+      "verkehr": "",
+      "von": "2026-11-27",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3",
+      "was": "Freigegeben: A3 Basel <-> Chur zwischen Autobahndreieck Verzweigung Reichenburg und Autobahnkreuz Verzweigung Limmattal Sachlage: Verkehrsbehinderung Baustelle, Länge [km] 0.5 Verkehrsführung: Fahrbahnverengung auf einen Fahrstreifen verengt Zusatz 1: vorübergehende Begrenzung der Breite Fahrbahnbreite [m] 3.5 Dauer: nachts voraussichtlich 29.11.2026 21:00 bis 04.12.2026 04:30",
+      "verkehr": "",
+      "von": "2026-11-28",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
     }
   ],
   "quellen": {
@@ -106,8 +286,9 @@
       "info": "ms:ogd-0028_giszhpub_tba_str_baustellen_f"
     },
     "astra": {
-      "ok": false,
-      "fehler": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "anzahl": 18,
+      "info": "534 Meldungen CH, 38 auf der A3, 18 auf eurer Strecke"
     }
   }
 }
