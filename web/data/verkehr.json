@@ -1,10 +1,303 @@
 {
-  "stand": "2026-11-28T04:30+00:00",
+  "stand": "2026-11-28T20:51+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
-  "zaehler": {"baustellen": 1, "sperrungen": 0, "neu": 1},
+  "zaehler": {
+    "baustellen": 28,
+    "sperrungen": 0,
+    "neu": 0
+  },
   "meldungen": [
-    {"typ": "baustelle", "ort": "Beispiel: Seestrasse, Wädenswil", "was": "Belagsersatz", "verkehr": "einspurig mit Lichtsignal", "von": "2026-11-01", "bis": "2026-12-15", "neu": false, "quelle": "Beispieldaten"},
-    {"typ": "baustelle", "ort": "Beispiel: Zugerstrasse, Horgen", "was": "Werkleitungen", "verkehr": "", "von": "2026-12-02", "bis": "2027-01-20", "neu": true, "quelle": "Beispieldaten"}
+    {
+      "typ": "baustelle",
+      "ort": "Bucheneggstrasse, Stallikon",
+      "was": "Strassenbauarbeiten (Neubau Kunstbauten), Instandsetzung Fahrbahn.",
+      "verkehr": "Verkehrsregelung etappenweise mit Lichtsignalanlagen.\nFür Lastwagen und Gesellschaftswagen ist die Strecke gesperrt. \nEine Umleitung über den Albispass ist signalisiert.\n\nDie Mountenbikerroute 22 wird bergwärts über den Rebhölzliweg umgeleitet. Für Velofahrende ist die Strecke bergwärts gesperrt. Die Alternativroute führt über den Albispass. Für Fussgänger ist der Baustellenbereich in beide Richtungen gesperrt. Umleitung über den Rebhölzliweg.\n\n",
+      "von": "2024-09-02",
+      "bis": "2027-10-31",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Grütstrasse, Gossau (ZH)",
+      "was": "Sanierung Bachdurchlass, Werkleitungen und Fahrbahn.",
+      "verkehr": "Die Grütstrasse wird ab Einlenker Im Zentrum bis Einlenker Haldenstrasse  für den Durchgangsverkehr gesperrt. Für die Anwohner inkl. Zubringerdienst gilt ein Einbahnregime in Fahrtrichtung Oetwil am See. Die Grütstrasse in Fahrtrichtung Zentrum ist gesperrt. Der Abschnitt  Kreisel Laufenbachstrasse /Grütstrasse bis Im Zentrum wird mittels Lichtsignalanlage geregelt.",
+      "von": "2025-01-13",
+      "bis": "2026-12-18",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Industriestrasse, Volketswil",
+      "was": "Neubau Fernwärmenetz.",
+      "verkehr": "Fussgänger werden örtlich umgeleitet.",
+      "von": "2025-03-03",
+      "bis": "2026-12-18",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Seestrasse, Horgen",
+      "was": "Anpassung der Strasse und Änderung der Verkehrsführung auf der Seestrasse.",
+      "verkehr": "Die Fahrspur wird umgeleitet. (Baustelle Seestrasse 128) mit Verkehrsdienst.",
+      "von": "2025-05-26",
+      "bis": "2027-12-20",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Einsiedlerstrasse zwischen Haus 12 und Rothusweg, Wädenswil",
+      "was": "Tiefbauarbeiten (Bauinstallationsplatz), Dritte.",
+      "verkehr": "Verkehrsführung mit Lichtsignalanlage.",
+      "von": "2025-09-01",
+      "bis": "2027-03-26",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Seestrasse, Küsnacht (ZH)",
+      "was": "Sanierung Fahrbahn, Gehweg und Werkleitungen",
+      "verkehr": "Der Verkehr wird mit einer Lichtsignalanlage durch den jeweiligen Baustellenbereich geführt. Fussgängerinnen und Fussgänger werden örtlich umgeleitet.",
+      "von": "2026-03-09",
+      "bis": "2027-10-29",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Kindhauser-/Landenbergstrasse, Volketswil",
+      "was": "Neubau der Fernwärmeleitung von Energie 360.",
+      "verkehr": "Der Verkehr wird mit einer Lichtsignalanlage durch die Baustelle geführt.\nDer Rad und Gehweg wird gesperrt und umgeleitet.\nEine Umleitung wird eingerichtet.",
+      "von": "2026-03-16",
+      "bis": "2027-05-31",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Bahnhofstrasse, Wetzikon (ZH)",
+      "was": "Neubau Fernwärmeleitung durch Fernwärme AG Wetzikon.",
+      "verkehr": "Der Verkehr wird teilweise mit einem Lichtsignal durch die Baustelle geführt und wo möglich werden die Fahrbahnen verschwenkt.\nDer Fussverkehr wird örtlich umgeleitet.",
+      "von": "2026-03-16",
+      "bis": "2026-12-18",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Forchstrasse, Zollikon",
+      "was": "Forchbahn, Ausbau Haltestelle Waldburg.",
+      "verkehr": "Der Verkehr wird verschwenkt im Gegenverkehr durch die Baustelle geführt.\nFussgängerinnen und Fussgänger werden örtlich umgeleitet.",
+      "von": "2026-03-30",
+      "bis": "2027-07-31",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Fällandenstrasse / Dübendorfstrasse, Dübendorf",
+      "was": "Strasseninstandsetzung und Neubau Busspur.",
+      "verkehr": "Während der gesamten Bauzeit wird der Verkehr zweispurig geführt, ausserorts wird der Rad-/Gehweg teilweise als Fahrspur genutzt. Der Rad-/Gehweg wird umgeleitet und ist signalisiert. Die Bauarbeiten werden in Etappen ausgeführt. Kurzfristige, örtliche Behinderungen sind nicht auszuschliessen.",
+      "von": "2026-04-27",
+      "bis": "2027-04-30",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Seestrasse, Uster",
+      "was": "Die Bauarbeiten an der Seestrasse im Bereich Aabachbrücke bis Seeweg sind bald abgeschlossen und wir können mit den Arbeiten im Abschnitt Seeweg bis Doppelkreisel\nbeginnen. Der Verkehr auf der Seestrasse wird weiterhin im Einbahnregime durch den Baubereich geführt (Fahrtrichtung Greifensee nach Niederuster).",
+      "verkehr": "Die Haltestelle « Schlyffi » wird aufgehoben. Die betroffenen Kurse der Linie 817 verkehren ab der Haltestelle Seeweg. Der Kurs 816 um 0:47 Uhr und der Nachtbus N 81 verkehren ab der Haltestelle Niederuster direkt zur Haltestelle Sonnenberg. Die Haltestellen « Schlyffi », « Turicum », «Jungholz» und «Wildbergstrasse» werden nicht bedient.  Als Alternative wird eine Ausstiegshaltestelle für das Quartier Jungholz und Wildberg eingerichtet. Diese befindet sich auf der Sonnenbergstrasse auf Höhe Hohle Gasse.\nDer Veloverkehr wird sowohl durch die Baustelle wie auch über den Uferweg umgeleitet. \nDer Fussverkehr wird durch den Baustellenbereich geführt. Bitte beachten Sie die örtliche Signalisation. Die Zufahrt zu den Liegenschaften im Bauabschnitt ist bis auf wenige Einschränkungen immer möglich.",
+      "von": "2026-05-04",
+      "bis": "2026-12-18",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Seestrasse zwischen SOB Bahnübergang bis Bahnhof Kreisel, Wädenswil",
+      "was": "Werkleitungsarbeiten (Wasser, Fernwärme, EKZ) Stadt Wädenswil.",
+      "verkehr": "Verkehrsführung mit Einbahnverkehr und Lichtsignalanlage. Teilweise Verkehrsdienst. Bauweise in Etappen.",
+      "von": "2026-06-01",
+      "bis": "2026-12-18",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Schönenberg, Hirzelstrasse, Wädenswil",
+      "was": "Neubau Bushaltestelle, Neubad, TBA Zürich, ",
+      "verkehr": "Verkehrsführung mit Lichtsignalanlage.",
+      "von": "2026-09-21",
+      "bis": "2026-12-18",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Schönenberg, Hirzelstrasse BHST Aesch, Wädenswil",
+      "was": "Neubau Bushaltestelle Aesch, TBA Zürich",
+      "verkehr": "Verkehrsführung mit Lichtsignalanlage.",
+      "von": "2026-09-21",
+      "bis": "2026-12-18",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Schönenberg, Hirzelstrasse, BHST Müsli, Wädenswil",
+      "was": "Neubau Bushaltestelle Müsli, TBA Zürich",
+      "verkehr": "Verkehrsführung mit Lichtsignalanlage.",
+      "von": "2026-09-21",
+      "bis": "2026-12-18",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Thalwil, Seestrasse 6, Thalwil",
+      "was": "Tiefbauarbeiten Wasser. Dritte. / Installations und Abladeplatz. Dritte",
+      "verkehr": "Verkehrsführung mit Lichtsignalanlage",
+      "von": "2026-09-28",
+      "bis": "2027-08-31",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Albisstrasse, Langnau am Albis",
+      "was": "Lichtsignalanlage für Baustellenzufahrt",
+      "verkehr": "Verkehrsführung mit Lichtsignalanlage",
+      "von": "2026-09-28",
+      "bis": "2027-04-30",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Thalwil - Horgen Seestrasse, Oberrieden",
+      "was": "Leitungsbau: Neu Abwasserleitung Thalwil - Horgen. Gemeinden Thalwil / Oberrieden / Horgen",
+      "verkehr": "Verkehrsführung mit Lichtsignalanlagen. Etappenweise verschoben in 2 Baugruppen.",
+      "von": "2026-10-05",
+      "bis": "2028-11-17",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Seestrasse, Männedorf",
+      "was": "Privat: Kabelüberführung. Höhe 5 Meter",
+      "verkehr": "",
+      "von": "2026-10-08",
+      "bis": "2027-12-31",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Ringwilerstrasse, Hinwil",
+      "was": "Ersatz Bachdurchlass",
+      "verkehr": "Der Verkehr wird mit einer Lichtsignalanlage durch den jeweiligen Baustellenbereich geführt. Fussgängerinnen und Fussgänger werden örtlich umgeleitet.",
+      "von": "2026-10-12",
+      "bis": "2026-12-31",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Bergstrasse, Meilen",
+      "was": "Sanierung Fahrbahn, Gehweg und Werkleitungen,\nHindernisfreier Ausbau der Bushaltestelle Aebleten",
+      "verkehr": "Der Verkehr wird mit einer Lichtsignalanlage durch den jeweiligen Baustellenbereich geführt. Fussgängerinnen und Fussgänger werden örtlich umgeleitet.",
+      "von": "2026-10-19",
+      "bis": "2027-09-30",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Seestrasse / Bergstrasse, Meilen",
+      "was": "Werkleitungsbau, diverse Werke",
+      "verkehr": "Der Verkehr wird mit einer Lichtsignalanlage durch den jeweiligen Baustellenbereich geführt. Fussgängerinnen und Fussgänger werden örtlich umgeleitet.",
+      "von": "2026-10-19",
+      "bis": "2027-07-16",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Uerzlikon, Baarerstrasse, Kappel am Albis",
+      "was": "Werkleitungsbauarbeiten.",
+      "verkehr": "Verkehrsregelung mit Lichtsignalanlagen.",
+      "von": "2026-10-28",
+      "bis": "2026-12-31",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Jonenbachstrasse, Rifferswil",
+      "was": "Instandstellung Gehweg und ÖBL.",
+      "verkehr": "Verkehrsregelung mit Lichtsignalanlagen.",
+      "von": "2026-11-16",
+      "bis": "2026-12-04",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Zürichstrasse, Hinwil",
+      "was": "Kabelbrücke: Tiefste Höhe = 5.1 m. \nEs sind keine Reserven mit eingerechnet!",
+      "verkehr": "",
+      "von": "2026-11-18",
+      "bis": "2028-05-01",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Seestrasse Höhe Rothus, Wädenswil",
+      "was": "Kranarbeiten an der Fussgänger Passerelle. Verengung der Fahrspur und Nachtarbeiten mit Einspuriger Verkehrsführung.\nStadt Wädenswil",
+      "verkehr": "Verkehrsführung mit Verkehrsdienst.",
+      "von": "2026-11-23",
+      "bis": "2026-12-11",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Kemptnerstrasse, Hinwil",
+      "was": "Gemeindewerke: Erneuerung Randabschlüsse und Trottoir",
+      "verkehr": "Der Verkehr wird mit einer Lichtsignalanlage durch den Baustellenbereich geführt. Fussgängerinnen und Fussgänger werden örtlich umgeleitet.",
+      "von": "2026-11-23",
+      "bis": "2026-12-04",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Zwillikerstrasse, Hedingen",
+      "was": "Strassenbauarbeiten, Tiefbauamt, (Instandsetzung Fahrbahn)",
+      "verkehr": "Verkehrsregelung mit Lichtsignalanlagen.\n",
+      "von": "2026-11-25",
+      "bis": "2027-03-15",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    }
   ],
-  "quellen": {"zh": {"ok": true, "anzahl": 2, "info": "Beispiel bis zum ersten Morgenlauf"}}
+  "quellen": {
+    "zh": {
+      "ok": true,
+      "anzahl": 28,
+      "info": "ms:ogd-0028_giszhpub_tba_str_baustellen_f"
+    },
+    "astra": {
+      "ok": null,
+      "anzahl": 0,
+      "info": "übersprungen: OTD_API_KEY fehlt"
+    }
+  }
 }
