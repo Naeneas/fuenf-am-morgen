@@ -104,11 +104,85 @@ def zh_baustellen(heute):
     return out, layer
 
 
+ASTRA_URL = "https://api.opentransportdata.swiss/TDP/Soap_Datex2/TrafficSituations/Pull"
+ASTRA_ACTION = "http://opentransportdata.swiss/TDP/Soap_Datex2/Pull/v1/pullTrafficMessages"
+ASTRA_BODY = """<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"><soap:Body>
+<d2LogicalModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" modelBaseVersion="2" xmlns="http://datex2.eu/schema/2/2_0">
+<exchange><supplierIdentification><country>ch</country><nationalIdentifier>fuenf-am-morgen</nationalIdentifier></supplierIdentification>
+<subscription><operatingMode>operatingMode1</operatingMode><subscriptionStartTime>2026-01-01T00:00:00+00:00</subscriptionStartTime>
+<subscriptionState>active</subscriptionState><updateMethod>singleElementUpdate</updateMethod>
+<target><address></address><protocol>http</protocol></target></subscription></exchange>
+</d2LogicalModel></soap:Body></soap:Envelope>"""
+DX = "{http://datex2.eu/schema/2/2_0}"
+XSI_TYPE = "{http://www.w3.org/2001/XMLSchema-instance}type"
+
+# Orte entlang A3 / Zuerichsee links, Buttikon bis Zuerich. Ergaenzen nach Bedarf.
+ASTRA_ORTE = [
+    "Reichenburg", "Bilten", "Lachen", "Altendorf", "Pfäffikon SZ", "Pfäffikon",
+    "Wollerau", "Richterswil", "Wädenswil", "Horgen", "Thalwil", "Adliswil",
+    "Wollishofen", "Brunau", "Zürich-Süd", "Seedamm",
+]
+ASTRA_TYPEN = {
+    "Roadworks": "baustelle", "ConstructionWorks": "baustelle", "MaintenanceWorks": "baustelle",
+    "RoadOrCarriagewayOrLaneManagement": "sperrung", "ReroutingManagement": "sperrung",
+    "AbnormalTraffic": "stau", "Accident": "unfall",
+}
+
+
 def astra_meldungen(heute):
-    if not os.environ.get("OTD_API_KEY"):
+    key = os.environ.get("OTD_API_KEY")
+    if not key:
         return [], "übersprungen: OTD_API_KEY fehlt"
-    # TODO: DATEX II Verkehrsmeldungen von opentransportdata.swiss abfragen
-    return [], "noch nicht umgesetzt"
+    import xml.etree.ElementTree as ET
+    req = urllib.request.Request(ASTRA_URL, data=ASTRA_BODY.encode("utf-8"), method="POST", headers={
+        **UA,
+        "Content-Type": "text/xml; charset=utf-8",
+        "SOAPAction": ASTRA_ACTION,
+        "Authorization": f"Bearer {key}",
+    })
+    with urllib.request.urlopen(req, timeout=60) as r:
+        root = ET.fromstring(r.read())
+
+    out, total, a3 = [], 0, 0
+    for sit in root.iter(f"{DX}situation"):
+        total += 1
+        for rec in sit.findall(f"{DX}situationRecord"):
+            status = (rec.findtext(f"{DX}validity/{DX}validityStatus") or "").lower()
+            if status in ("revoked", "cancelled", "archived"):
+                continue
+            texte = {}
+            for v in rec.iter(f"{DX}value"):
+                if v.text and v.text.strip():
+                    texte.setdefault(v.get("lang", "xx")[:2], v.text.strip())
+            text = texte.get("de") or next(iter(texte.values()), "")
+            if "A3" not in text:
+                continue
+            a3 += 1
+            if not any(o.lower() in text.lower() for o in ASTRA_ORTE):
+                continue
+            spec = f"{DX}validity/{DX}validityTimeSpecification/"
+            beginn = parse_date(rec.findtext(spec + f"{DX}overallStartTime"))
+            ende = parse_date(rec.findtext(spec + f"{DX}overallEndTime"))
+            if not relevant(beginn, ende, heute):
+                continue
+            typ = ASTRA_TYPEN.get(rec.get(XSI_TYPE, "").split(":")[-1], "meldung")
+            out.append({
+                "typ": typ,
+                "ort": "A3",
+                "was": text[:400],
+                "verkehr": "",
+                "von": beginn.isoformat() if beginn else None,
+                "bis": ende.isoformat() if ende else None,
+                "neu": bool(beginn and beginn > heute),
+                "quelle": "ASTRA / Viasuisse",
+            })
+    # gleiche Texte nur einmal
+    seen, uniq = set(), []
+    for m in out:
+        if m["was"] not in seen:
+            seen.add(m["was"]); uniq.append(m)
+    return uniq, f"{total} Meldungen CH, {a3} auf der A3, {len(uniq)} auf eurer Strecke"
 
 
 def main():
@@ -131,6 +205,7 @@ def main():
         "zaehler": {
             "baustellen": sum(1 for m in meldungen if m["typ"] == "baustelle" and not m["neu"]),
             "sperrungen": sum(1 for m in meldungen if m["typ"] == "sperrung" and not m["neu"]),
+            "staus": sum(1 for m in meldungen if m["typ"] in ("stau", "unfall")),
             "neu": sum(1 for m in meldungen if m["neu"]),
         },
         "meldungen": meldungen,

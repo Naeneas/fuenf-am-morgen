@@ -71,8 +71,9 @@
     const t = new Date(v.stand).toLocaleTimeString("de-CH", { hour: "2-digit", minute: "2-digit" });
     document.getElementById("v-stand").textContent = "Stand " + t;
     document.getElementById("v-titel").textContent =
-      aktiv.length === 0 ? "Freie Fahrt, nichts gemeldet" :
-      aktiv.length === 1 ? "Eine Baustelle auf der Strecke" : aktiv.length + " Baustellen auf der Strecke";
+      (z.staus ? (z.staus === 1 ? "Achtung: 1 Stau/Unfall · " : `Achtung: ${z.staus} Staus/Unfälle · `) : "") +
+      (aktiv.length === 0 ? "Freie Fahrt, nichts gemeldet" :
+       aktiv.length === 1 ? "Eine Meldung auf der Strecke" : aktiv.length + " Meldungen auf der Strecke");
     document.getElementById("v-text").textContent = aktiv.slice(0, 2).map(m => m.ort).join(" · ") +
       (z.neu ? `  ·  ${z.neu} neu in den nächsten Tagen` : "");
     const liste = document.getElementById("v-liste");
