@@ -1,0 +1,14 @@
+{
+  "name": "Fünf am Morgen",
+  "short_name": "Fünf",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1E1B18",
+  "theme_color": "#F3F5F4",
+  "icons": [
+    { "src": "hand-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "hand-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "hand-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

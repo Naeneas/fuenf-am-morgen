@@ -1,5 +1,5 @@
 // Netz zuerst, Cache nur als Notfall (offline). Alte Caches werden geloescht.
-const CACHE = "fuenf-v5";
+const CACHE = "fuenf-v6";
 
 self.addEventListener("install", () => self.skipWaiting());
 
