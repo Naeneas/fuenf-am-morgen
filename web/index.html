@@ -164,7 +164,8 @@
       lead.textContent = "Fünf Themen, je eine Meldung · " + txt;
     }).catch(() => {});
 
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+  if ("serviceWorker" in navigator) navigator.serviceWorker.getRegistrations()
+    .then(rs => rs.forEach(r => r.unregister())).catch(() => {});
 </script>
 </body>
 </html>
