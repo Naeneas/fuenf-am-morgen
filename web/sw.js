@@ -1,5 +1,5 @@
 // Netz zuerst, Cache nur als Notfall (offline). Alte Caches werden geloescht.
-const CACHE = "fuenf-v4";
+const CACHE = "fuenf-v5";
 
 self.addEventListener("install", () => self.skipWaiting());
 
@@ -13,6 +13,7 @@ self.addEventListener("activate", (e) => {
 
 self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET") return;
+  if (/\.(png|webmanifest)(\?|$)/.test(new URL(e.request.url).pathname + new URL(e.request.url).search)) return;
   e.respondWith(
     fetch(e.request, { cache: "no-store" })
       .then((r) => {
