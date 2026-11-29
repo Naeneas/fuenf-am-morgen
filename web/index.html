@@ -8,85 +8,209 @@
 <link rel="icon" href="favicon-32.png" type="image/png">
 <link rel="apple-touch-icon" href="hand-180.png">
 <meta name="apple-mobile-web-app-title" content="Fünf">
-<meta name="theme-color" content="#F3F5F4">
+<meta name="theme-color" content="#F3ECE1">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root { --ink:#1C2321; --muted:#56605D; --body:#3F4946; --bg:#F3F5F4; --line:#EDF0EF; }
+  /* Warmes Papier, dunkle Tinte, ein Akzent (Ochsenblut). Kontraste >= 4.5:1 */
+  :root {
+    --papier: #F3ECE1;
+    --papier-hell: #F9F5EE;
+    --tinte: #1F1A16;
+    --text: #3A322B;
+    --leise: #6B5F53;
+    --linie: #D9CCBA;
+    --akzent: #8C2B22;
+    --serif-display: "Libre Caslon Display", Georgia, serif;
+    --serif: "Libre Caslon Text", Georgia, serif;
+    --sans: "Libre Franklin", system-ui, sans-serif;
+  }
   * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--ink); font-family:Inter, system-ui, sans-serif; -webkit-font-smoothing:antialiased; }
-  main { max-width:480px; margin:0 auto; padding:calc(24px + env(safe-area-inset-top)) 20px 48px; display:flex; flex-direction:column; gap:16px; }
-  .head { padding:8px 4px; display:flex; flex-direction:column; gap:6px; }
-  .date { font-size:13px; font-weight:500; color:var(--muted); }
-  h1 { margin:0; font-family:'Bricolage Grotesque', sans-serif; font-size:34px; line-height:1.1; letter-spacing:-.5px; }
-  .lead { margin:0; font-size:15px; color:var(--body); }
-  .bar { display:flex; gap:6px; margin-top:8px; } .bar span { flex:1; height:4px; border-radius:2px; }
-  .card { background:#fff; border-radius:20px; padding:20px; display:flex; flex-direction:column; gap:12px; }
-  .tag { display:flex; align-items:center; gap:8px; font-size:12px; font-weight:600; letter-spacing:.4px; text-transform:uppercase; }
-  .tag i { width:8px; height:8px; border-radius:4px; display:inline-block; }
-  h2 { margin:0; font-family:'Bricolage Grotesque', sans-serif; font-size:22px; line-height:1.2; }
-  p { margin:0; font-size:15px; line-height:1.45; color:var(--body); }
-  .foot { display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--line); padding-top:4px; font-size:12px; color:var(--muted); }
-  button.more { background:none; border:0; font:600 14px Inter, sans-serif; color:#5E4289; padding:12px 0 12px 12px; cursor:pointer; }
-  .soon { opacity:.55; }
-  .item { border:1px solid #E3E8E6; border-radius:14px; padding:14px; display:flex; flex-direction:column; gap:4px; }
-  .item b { font-size:15px; } .item small { font-size:12px; color:var(--muted); }
-  .neu { font-size:11px; font-weight:600; color:#7A4B08; background:#FDF3E3; padding:2px 8px; border-radius:99px; width:fit-content; }
-  .zahl { background:#F3F5F4; border-radius:12px; padding:10px 12px; display:flex; flex-direction:column; }
-  .zahl b { font-family:'Bricolage Grotesque', sans-serif; font-size:24px; }
-  .zahl span, .lbl { font-size:12px; color:var(--muted); }
-  .detail { display:none; flex-direction:column; gap:10px; }
-  .detail ul { margin:0; padding-left:18px; font-size:15px; line-height:1.45; color:var(--body); }
-  .einord { background:#EAF3F1; border-radius:12px; padding:12px; }
-  .quelle { display:block; border:1px solid #E3E8E6; border-radius:12px; padding:10px 12px; text-decoration:none; color:var(--ink); font-size:14px; }
-  .quelle small { display:block; color:var(--muted); font-size:12px; margin-top:2px; }
-  .check { font-size:12px; font-weight:600; color:#14514A; background:#EAF3F1; padding:3px 10px; border-radius:99px; }
-  .check.einzeln { color:#7A4B08; background:#FDF3E3; }
-  .end { text-align:center; font-size:14px; color:var(--muted); margin-top:12px; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--papier); color: var(--tinte); font-family: var(--serif); -webkit-font-smoothing: antialiased; }
+  main { max-width: 560px; margin: 0 auto; padding: calc(28px + env(safe-area-inset-top)) 24px 64px; }
+
+  /* Kopf */
+  .kopf { text-align: center; padding-bottom: 18px; border-bottom: 1px solid var(--tinte); }
+  .kopf .datum { font: 500 11px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--leise); }
+  .kopf h1 { margin: 14px 0 10px; font: 400 44px/1.02 var(--serif-display); letter-spacing: -.01em; }
+  .kopf .gruss { margin: 0; font: italic 16px/1.4 var(--serif); color: var(--text); }
+  .wetter { margin-top: 16px; display: flex; justify-content: center; align-items: center; gap: 10px;
+            font: 500 13px/1.3 var(--sans); color: var(--text); }
+  .wetter svg { width: 22px; height: 22px; stroke: var(--akzent); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .wetter .temp { font: 400 22px/1 var(--serif-display); color: var(--tinte); }
+  .wetter .sep { color: var(--linie); }
+  .doppel { height: 3px; border-bottom: 1px solid var(--tinte); margin-bottom: 8px; }
+
+  /* Meldung */
+  .meldung { padding: 28px 0 26px; border-bottom: 1px solid var(--linie); }
+  .rubrik { display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+            font: 600 11px/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--akzent); }
+  .rubrik .neben { font-weight: 500; letter-spacing: .08em; color: var(--leise); }
+  .meldung h2 { margin: 12px 0 10px; font: 400 29px/1.12 var(--serif-display); letter-spacing: -.005em; color: var(--tinte); }
+  .meldung .dek { margin: 0; font: 400 17px/1.5 var(--serif); color: var(--text); }
+  .meldung.leer h2, .meldung.leer .dek { color: var(--leise); }
+
+  .zahl { margin: 18px 0 2px; display: flex; align-items: baseline; gap: 12px; }
+  .zahl b { font: 400 34px/1 var(--serif-display); color: var(--tinte); }
+  .zahl span { font: 500 12px/1.35 var(--sans); color: var(--leise); }
+
+  .zeile { margin-top: 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+           font: 500 12px/1.3 var(--sans); color: var(--leise); }
+  .zeile .quellen { letter-spacing: .02em; }
+  .mehr { background: none; border: 0; padding: 12px 0 12px 16px; margin: -12px 0; cursor: pointer;
+          font: 600 12px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--akzent); }
+
+  .detail { display: none; margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--linie); }
+  .detail.offen { display: block; }
+  .detail ul { list-style: none; margin: 0 0 18px; padding: 0; }
+  .detail li { position: relative; padding-left: 20px; margin-bottom: 8px; font: 400 16px/1.5 var(--serif); color: var(--text); }
+  .detail li::before { content: "—"; position: absolute; left: 0; color: var(--akzent); }
+  .einord { margin: 0 0 20px; padding: 16px 0 0; border-top: 2px solid var(--akzent); }
+  .einord .lbl { display: block; margin-bottom: 6px; font: 600 11px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--akzent); }
+  .einord p { margin: 0; font: italic 18px/1.45 var(--serif); color: var(--tinte); }
+  .check { display: block; margin-bottom: 10px; font: 600 11px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--leise); }
+  .quelle { display: block; padding: 12px 0; border-top: 1px solid var(--linie); text-decoration: none; color: var(--tinte); }
+  .quelle b { font: 600 13px/1.3 var(--sans); }
+  .quelle small { display: block; margin-top: 3px; font: 400 15px/1.4 var(--serif); color: var(--text); }
+  .quelle:hover b { color: var(--akzent); }
+
+  /* Wetter Buttikon, live von Open-Meteo (gratis, ohne Key) */
+  const ICON = {
+    sonne: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+    wolke: '<path d="M7 18h10a4 4 0 0 0 0-8 6 6 0 0 0-11.6 1.5A3.3 3.3 0 0 0 7 18z"/>',
+    regen: '<path d="M7 15h10a4 4 0 0 0 0-8 6 6 0 0 0-11.6 1.5A3.3 3.3 0 0 0 7 15z"/><path d="M9 18l-1 3M13 18l-1 3M17 18l-1 3"/>',
+    schnee: '<path d="M7 15h10a4 4 0 0 0 0-8 6 6 0 0 0-11.6 1.5A3.3 3.3 0 0 0 7 15z"/><path d="M9 19h.01M13 20h.01M17 19h.01M11 22h.01M15 22h.01"/>',
+    nebel: '<path d="M4 9h16M3 13h18M5 17h14"/>',
+    gewitter: '<path d="M7 14h10a4 4 0 0 0 0-8 6 6 0 0 0-11.6 1.5A3.3 3.3 0 0 0 7 14z"/><path d="M12 15l-2 4h3l-2 4"/>',
+  };
+  function wmo(c) {
+    if (c === 0) return ["sonne", "Klar"];
+    if (c <= 2) return ["sonne", "Leicht bewölkt"];
+    if (c === 3) return ["wolke", "Bedeckt"];
+    if (c === 45 || c === 48) return ["nebel", "Nebel"];
+    if (c >= 51 && c <= 57) return ["regen", "Nieselregen"];
+    if ((c >= 61 && c <= 67) || (c >= 80 && c <= 82)) return ["regen", "Regen"];
+    if ((c >= 71 && c <= 77) || c === 85 || c === 86) return ["schnee", "Schnee"];
+    if (c >= 95) return ["gewitter", "Gewitter"];
+    return ["wolke", "Bewölkt"];
+  }
+  fetch("https://api.open-meteo.com/v1/forecast?latitude=47.19&longitude=8.98" +
+        "&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code" +
+        "&timezone=Europe%2FZurich&forecast_days=1")
+    .then(r => r.json()).then(w => {
+      const [ic, txt] = wmo(w.current.weather_code);
+      const box = document.getElementById("wetter");
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("aria-hidden", "true"); svg.innerHTML = ICON[ic];
+      const regen = w.daily.precipitation_probability_max[0];
+      box.append(svg, el("span", "temp", Math.round(w.current.temperature_2m) + "°"), el("span", "", txt),
+        el("span", "sep", "|"),
+        el("span", "", `${Math.round(w.daily.temperature_2m_min[0])}° bis ${Math.round(w.daily.temperature_2m_max[0])}°` +
+          (regen != null ? `, Regen ${regen}%` : "")));
+      box.setAttribute("aria-label", `Wetter Buttikon: ${Math.round(w.current.temperature_2m)} Grad, ${txt}`);
+    }).catch(() => {});
+
+  /* Verkehr */
+  .item { padding: 14px 0; border-top: 1px solid var(--linie); }
+  .item b { display: block; font: 400 18px/1.3 var(--serif-display); }
+  .item p { margin: 4px 0 0; font: 400 15px/1.45 var(--serif); color: var(--text); }
+  .item small { display: block; margin-top: 6px; font: 500 11px/1.3 var(--sans); letter-spacing: .04em; color: var(--leise); }
+  .neu { display: inline-block; margin-bottom: 6px; font: 600 10px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--akzent); }
+
+  .ende { margin: 36px 0 0; text-align: center; font: italic 16px/1.5 var(--serif); color: var(--leise); }
+  .ende::before { content: "❧"; display: block; margin-bottom: 10px; font-style: normal; color: var(--akzent); }
 </style>
 </head>
 <body>
 <main>
-  <div class="head">
-    <span class="date" id="datum"></span>
-    <h1>Guten Morgen, ihr zwei.</h1>
-    <p class="lead">Fünf Themen, je eine Meldung.</p>
-    <div class="bar" aria-hidden="true"><span style="background:#1F6F66"></span><span style="background:#3B5BA9"></span><span style="background:#5E8231"></span><span style="background:#B9561F"></span><span style="background:#7151A0"></span></div>
-  </div>
+  <header class="kopf">
+    <div class="datum" id="datum"></div>
+    <h1>Fünf am Morgen</h1>
+    <p class="gruss" id="gruss">Guten Morgen, ihr zwei.</p>
+    <div class="wetter" id="wetter" aria-live="polite"></div>
+  </header>
+  <div class="doppel" aria-hidden="true"></div>
 
-  <article class="card soon" id="t-wirtschaft_ch" data-farbe="#1F6F66"><div class="tag" style="color:#1F6F66"><i style="background:#1F6F66"></i>Wirtschaft Schweiz</div><p>Kommt als Nächstes.</p></article>
-  <article class="card soon" id="t-wirtschaft_global" data-farbe="#3B5BA9"><div class="tag" style="color:#3B5BA9"><i style="background:#3B5BA9"></i>Wirtschaft global</div><p>Kommt morgen früh.</p></article>
-  <article class="card soon" id="t-tierwelt" data-farbe="#46621F" data-bg="#EEF3E6"><div class="tag" style="color:#46621F"><i style="background:#5E8231"></i>Tierwelt</div><p>Kommt morgen früh.</p></article>
-  <article class="card soon" id="t-sport" data-farbe="#9A4516"><div class="tag" style="color:#9A4516"><i style="background:#B9561F"></i>Sport</div><p>Kommt morgen früh.</p></article>
+  <article class="meldung leer" id="t-wirtschaft_ch" data-rubrik="Wirtschaft Schweiz"><div class="rubrik">Wirtschaft Schweiz</div><h2>Noch keine Meldung</h2></article>
+  <article class="meldung leer" id="t-wirtschaft_global" data-rubrik="Wirtschaft global"><div class="rubrik">Wirtschaft global</div><h2>Noch keine Meldung</h2></article>
+  <article class="meldung leer" id="t-tierwelt" data-rubrik="Tierwelt"><div class="rubrik">Tierwelt</div><h2>Noch keine Meldung</h2></article>
+  <article class="meldung leer" id="t-sport" data-rubrik="Sport"><div class="rubrik">Sport</div><h2>Noch keine Meldung</h2></article>
 
-  <article class="card" id="verkehr">
-    <div class="tag" style="color:#5E4289; justify-content:space-between"><span style="display:flex;gap:8px;align-items:center"><i style="background:#7151A0"></i>Verkehr Buttikon – Zürich</span><span id="v-stand" style="text-transform:none;letter-spacing:0;font-weight:500;color:var(--muted)"></span></div>
+  <article class="meldung" id="verkehr">
+    <div class="rubrik"><span>Verkehr · Buttikon – Zürich</span><span class="neben" id="v-stand"></span></div>
     <h2 id="v-titel">Lade Verkehr …</h2>
-    <p id="v-text"></p>
-    <div id="v-liste" style="display:none; flex-direction:column; gap:10px"></div>
-    <div class="foot"><span id="v-quellen">Kanton ZH · ASTRA · TCS</span><button class="more" id="v-mehr" type="button" aria-expanded="false">Alle Meldungen</button></div>
+    <p class="dek" id="v-text"></p>
+    <div class="zeile"><span class="quellen" id="v-quellen">ASTRA · Kanton Zürich</span><button class="mehr" id="v-mehr" type="button" aria-expanded="false">Alle Meldungen</button></div>
+    <div class="detail" id="v-liste"></div>
   </article>
 
-  <p class="end">Das war's für heute.<br>Morgen gibt's die nächsten fünf.</p>
+  <p class="ende">Das war's für heute.<br>Morgen früh gibt's die nächsten fünf.</p>
 </main>
 <script>
   const fmt = new Intl.DateTimeFormat("de-CH", { weekday: "long", day: "numeric", month: "long" });
   document.getElementById("datum").textContent = fmt.format(new Date());
   const d = (s) => s ? new Date(s).toLocaleDateString("de-CH", { day: "numeric", month: "short" }) : "";
+  const zeit = (s) => new Date(s).toLocaleTimeString("de-CH", { hour: "2-digit", minute: "2-digit" });
 
   function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
 
+  function aufklappen(btn, det, zu, auf) {
+    btn.addEventListener("click", () => {
+      const offen = det.classList.toggle("offen");
+      btn.setAttribute("aria-expanded", String(offen));
+      btn.textContent = offen ? auf : zu;
+    });
+  }
+
+  /* Wetter Buttikon, live von Open-Meteo (gratis, ohne Key) */
+  const ICON = {
+    sonne: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+    wolke: '<path d="M7 18h10a4 4 0 0 0 0-8 6 6 0 0 0-11.6 1.5A3.3 3.3 0 0 0 7 18z"/>',
+    regen: '<path d="M7 15h10a4 4 0 0 0 0-8 6 6 0 0 0-11.6 1.5A3.3 3.3 0 0 0 7 15z"/><path d="M9 18l-1 3M13 18l-1 3M17 18l-1 3"/>',
+    schnee: '<path d="M7 15h10a4 4 0 0 0 0-8 6 6 0 0 0-11.6 1.5A3.3 3.3 0 0 0 7 15z"/><path d="M9 19h.01M13 20h.01M17 19h.01M11 22h.01M15 22h.01"/>',
+    nebel: '<path d="M4 9h16M3 13h18M5 17h14"/>',
+    gewitter: '<path d="M7 14h10a4 4 0 0 0 0-8 6 6 0 0 0-11.6 1.5A3.3 3.3 0 0 0 7 14z"/><path d="M12 15l-2 4h3l-2 4"/>',
+  };
+  function wmo(c) {
+    if (c === 0) return ["sonne", "Klar"];
+    if (c <= 2) return ["sonne", "Leicht bewölkt"];
+    if (c === 3) return ["wolke", "Bedeckt"];
+    if (c === 45 || c === 48) return ["nebel", "Nebel"];
+    if (c >= 51 && c <= 57) return ["regen", "Nieselregen"];
+    if ((c >= 61 && c <= 67) || (c >= 80 && c <= 82)) return ["regen", "Regen"];
+    if ((c >= 71 && c <= 77) || c === 85 || c === 86) return ["schnee", "Schnee"];
+    if (c >= 95) return ["gewitter", "Gewitter"];
+    return ["wolke", "Bewölkt"];
+  }
+  fetch("https://api.open-meteo.com/v1/forecast?latitude=47.19&longitude=8.98" +
+        "&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code" +
+        "&timezone=Europe%2FZurich&forecast_days=1")
+    .then(r => r.json()).then(w => {
+      const [ic, txt] = wmo(w.current.weather_code);
+      const box = document.getElementById("wetter");
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("aria-hidden", "true"); svg.innerHTML = ICON[ic];
+      const regen = w.daily.precipitation_probability_max[0];
+      box.append(svg, el("span", "temp", Math.round(w.current.temperature_2m) + "°"), el("span", "", txt),
+        el("span", "sep", "|"),
+        el("span", "", `${Math.round(w.daily.temperature_2m_min[0])}° bis ${Math.round(w.daily.temperature_2m_max[0])}°` +
+          (regen != null ? `, Regen ${regen}%` : "")));
+      box.setAttribute("aria-label", `Wetter Buttikon: ${Math.round(w.current.temperature_2m)} Grad, ${txt}`);
+    }).catch(() => {});
+
+  /* Verkehr */
   fetch("data/verkehr.json", { cache: "no-store" }).then(r => r.json()).then(v => {
     const z = v.zaehler, aktiv = v.meldungen.filter(m => !m.neu);
-    const t = new Date(v.stand).toLocaleTimeString("de-CH", { hour: "2-digit", minute: "2-digit" });
-    document.getElementById("v-stand").textContent = "Stand " + t;
+    document.getElementById("v-stand").textContent = "Stand " + zeit(v.stand);
     document.getElementById("v-titel").textContent =
-      (z.staus ? (z.staus === 1 ? "Achtung: 1 Stau/Unfall · " : `Achtung: ${z.staus} Staus/Unfälle · `) : "") +
-      (aktiv.length === 0 ? "Freie Fahrt, nichts gemeldet" :
-       aktiv.length === 1 ? "Eine Meldung auf der Strecke" : aktiv.length + " Meldungen auf der Strecke");
-    document.getElementById("v-text").textContent = aktiv.slice(0, 2).map(m => m.ort).join(" · ") +
-      (z.neu ? `  ·  ${z.neu} neu in den nächsten Tagen` : "");
+      (z.staus ? (z.staus === 1 ? "Achtung, ein Stau. " : `Achtung, ${z.staus} Staus. `) : "") +
+      (aktiv.length === 0 ? "Freie Fahrt" :
+       aktiv.length === 1 ? "Eine Baustelle auf der Strecke" : aktiv.length + " Baustellen auf der Strecke");
+    document.getElementById("v-text").textContent = aktiv.slice(0, 2).map(m => m.ort).join(", ") +
+      (z.neu ? `. ${z.neu} neu in den nächsten Tagen.` : "");
     const liste = document.getElementById("v-liste");
     v.meldungen.forEach(m => {
       const it = el("div", "item");
@@ -97,72 +221,53 @@
       it.append(el("small", "", [m.bis ? "bis " + d(m.bis) : "", m.quelle].filter(Boolean).join(" · ")));
       liste.append(it);
     });
-    const ok = Object.entries(v.quellen).filter(([, q]) => q.ok === false).map(([k]) => k.toUpperCase());
-    if (ok.length) document.getElementById("v-quellen").textContent += "  (aus: " + ok.join(", ") + ")";
+    const aus = Object.entries(v.quellen).filter(([, q]) => q.ok === false).map(([k]) => k.toUpperCase());
+    if (aus.length) document.getElementById("v-quellen").textContent += " (ausgefallen: " + aus.join(", ") + ")";
   }).catch(() => {
     document.getElementById("v-titel").textContent = "Heute keine Verkehrsdaten";
-    document.getElementById("v-text").textContent = "Der Morgenlauf hat nichts geliefert. Morgen wieder.";
+    document.getElementById("v-text").textContent = "Der Morgenlauf hat nichts geliefert.";
   });
+  aufklappen(document.getElementById("v-mehr"), document.getElementById("v-liste"), "Alle Meldungen", "Weniger");
 
-  const btn = document.getElementById("v-mehr");
-  btn.addEventListener("click", () => {
-    const l = document.getElementById("v-liste"), open = l.style.display === "flex";
-    l.style.display = open ? "none" : "flex";
-    btn.setAttribute("aria-expanded", String(!open));
-    btn.textContent = open ? "Alle Meldungen" : "Weniger";
-  });
+  /* Themen */
+  function meldung(t) {
+    const art = document.getElementById("t-" + t.id);
+    if (!art) return;
+    art.classList.toggle("leer", !!t.leer);
+    art.replaceChildren();
 
-  function themaKarte(t) {
-    const card = document.getElementById("t-" + t.id);
-    if (!card) return;
-    const farbe = card.dataset.farbe;
-    card.classList.remove("soon");
-    card.replaceChildren();
-    const tag = el("div", "tag"); tag.style.color = farbe;
-    const dot = el("i"); dot.style.background = farbe; tag.append(dot, t.name);
-    if (t.fakt) {
-      tag.style.justifyContent = "space-between";
-      const b = el("span", "check", "Spannender Fakt"); b.style.textTransform = "none"; b.style.letterSpacing = "0";
-      const left = el("span"); left.style.display = "flex"; left.style.gap = "8px"; left.style.alignItems = "center";
-      left.append(dot, t.name); tag.replaceChildren(left, b);
-      if (card.dataset.bg) card.style.background = card.dataset.bg;
-    }
-    card.append(tag, el("h2", "", t.titel), el("p", "", t.kurz));
-    if (t.leer) { card.classList.add("soon"); return; }
-    if (t.zahl) { const z = el("div", "zahl"); z.append(el("b", "", t.zahl.wert), el("span", "", t.zahl.label)); card.append(z); }
+    const rub = el("div", "rubrik");
+    rub.append(el("span", "", art.dataset.rubrik));
+    if (t.fakt) rub.append(el("span", "neben", "Fakt des Tages"));
+    art.append(rub, el("h2", "", t.titel), el("p", "dek", t.kurz));
+    if (t.leer) return;
+
+    if (t.zahl) { const z = el("div", "zahl"); z.append(el("b", "", t.zahl.wert), el("span", "", t.zahl.label)); art.append(z); }
 
     const det = el("div", "detail");
     if (t.punkte && t.punkte.length) { const ul = el("ul"); t.punkte.forEach(p => ul.append(el("li", "", p))); det.append(ul); }
     if (t.einordnung) { const e = el("div", "einord"); e.append(el("span", "lbl", "Was heisst das?"), el("p", "", t.einordnung)); det.append(e); }
-    if (t.fakt) det.append(el("p", "", "Heute gab es keine passende gute Meldung, darum ein Fakt."));
-    else det.append(el("span", "check" + (t.bestaetigt < 2 ? " einzeln" : ""),
-      t.bestaetigt < 2 ? "Nur 1 Quelle" : `${t.bestaetigt} Quellen bestätigen`));
+    det.append(el("span", "check", t.fakt ? "Heute keine passende gute Meldung, darum ein Fakt"
+      : (t.bestaetigt >= 2 ? `Von ${t.bestaetigt} Quellen bestätigt` : "Nur 1 Quelle")));
     t.quellen.forEach(q => {
       if (!/^https?:\/\//.test(q.link)) return;
       const a = el("a", "quelle"); a.href = q.link; a.target = "_blank"; a.rel = "noopener";
-      a.append(q.name, el("small", "", q.titel)); det.append(a);
+      a.append(el("b", "", q.name), el("small", "", q.titel)); det.append(a);
     });
-    card.append(det);
 
-    const foot = el("div", "foot");
-    const btn = el("button", "more", "Mehr"); btn.type = "button"; btn.style.color = farbe;
-    btn.addEventListener("click", () => {
-      const open = det.style.display === "flex";
-      det.style.display = open ? "none" : "flex"; btn.textContent = open ? "Mehr" : "Weniger";
-    });
-    foot.append(el("span", "", [...new Set(t.quellen.map(q => q.name))].join(" · ")), btn);
-    card.append(foot);
+    const zeile = el("div", "zeile");
+    const btn = el("button", "mehr", "Mehr"); btn.type = "button"; btn.setAttribute("aria-expanded", "false");
+    zeile.append(el("span", "quellen", [...new Set(t.quellen.map(q => q.name))].join(" · ")), btn);
+    art.append(zeile, det);
+    aufklappen(btn, det, "Mehr", "Weniger");
   }
 
-  fetch("data/themen.json", { cache: "no-store" }).then(r => r.json())
-    .then(d => {
-      d.themen.forEach(themaKarte);
-      const st = new Date(d.stand), heute = new Date().toDateString() === st.toDateString();
-      const txt = "Stand " + (heute ? "" : st.toLocaleDateString("de-CH", { weekday: "short", day: "numeric", month: "short" }) + ", ") +
-        st.toLocaleTimeString("de-CH", { hour: "2-digit", minute: "2-digit" });
-      const lead = document.querySelector(".lead");
-      lead.textContent = "Fünf Themen, je eine Meldung · " + txt;
-    }).catch(() => {});
+  fetch("data/themen.json", { cache: "no-store" }).then(r => r.json()).then(data => {
+    data.themen.forEach(meldung);
+    const st = new Date(data.stand), heute = new Date().toDateString() === st.toDateString();
+    document.getElementById("gruss").textContent = "Guten Morgen, ihr zwei. Stand " +
+      (heute ? "" : st.toLocaleDateString("de-CH", { weekday: "short", day: "numeric", month: "short" }) + ", ") + zeit(data.stand) + ".";
+  }).catch(() => {});
 
   if ("serviceWorker" in navigator) navigator.serviceWorker.getRegistrations()
     .then(rs => rs.forEach(r => r.unregister())).catch(() => {});
