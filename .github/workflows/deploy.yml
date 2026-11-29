@@ -1,0 +1,28 @@
+name: App ausliefern
+
+# Laeuft bei jeder Aenderung an der App (web/) oder am Code.
+# Holt keine neuen Daten und kostet keine Tokens, liefert nur die App neu aus.
+on:
+  push:
+    branches: [main]
+    paths: ["web/**", "scripts/**", ".github/workflows/deploy.yml"]
+  workflow_dispatch: {}
+
+concurrency:
+  group: morgenlauf
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+      - uses: actions/deploy-pages@v4
