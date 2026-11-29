@@ -1,26 +1,23 @@
 {
-  "stand": "2026-11-28T21:37+00:00",
+  "stand": "2026-11-29T05:16+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Schweizer Firmen stocken US-Investitionen auf",
-      "kurz": "Schweizer Unternehmen erhöhen ihr Investitionsversprechen für die USA auf 280 Milliarden. Das zeigen Zahlen der Schweizerisch-Amerikanischen Handelskammer.",
+      "titel": "UBS muss wohl mehr Kapital halten",
+      "kurz": "Der Nationalrat übernimmt bei der Kapitalfrage die strenge Vorgabe des Ständerats. Die UBS muss sich daher darauf einstellen, mehr Kapital vorzuhalten.",
       "punkte": [
-        "Grundlage sind Zahlen der Schweizerisch-Amerikanischen Handelskammer.",
-        "Die Wirtschaft habe Wort gehalten, schreibt die NZZ.",
-        "Nun sei die Politik gefragt, sonst drohten erneut Strafzölle."
+        "Der Nationalrat folgt dem Ständerat bei den strengen Kapitalvorgaben.",
+        "Ein Wegzug aus der Schweiz könnte für die UBS eine realistische Option sein.",
+        "Laut NZZ würde sie damit aber ihre besten Kunden verprellen."
       ],
-      "einordnung": "Im Zollstreit hat die Wirtschaft ihren Teil geliefert, so die Darstellung der NZZ. Ob neue Strafzölle kommen, hängt laut der Meldung nun von der Politik ab. Weitere Details zu den Folgen für die Schweiz nennt der Text nicht.",
-      "zahl": {
-        "wert": "280 Milliarden",
-        "label": "Investitionsversprechen Schweizer Unternehmen für die USA"
-      },
+      "einordnung": "",
+      "zahl": null,
       "quellen": [
         {
           "name": "NZZ",
-          "titel": "Zollstreit mit den USA: Schweizer Unternehmen erhöhen ihr Investitionsversprechen auf 280 Milliarden",
-          "link": "https://www.nzz.ch/wirtschaft/zollstreit-mit-den-usa-schweizer-unternehmen-erhoehen-ihr-investitionsversprechen-auf-280-milliarden-ld.10076597"
+          "titel": "Die UBS muss sich darauf einstellen, mehr Kapital vorzuhalten: Provoziert die Politik dadurch ihren Wegzug aus der Schweiz?",
+          "link": "https://www.nzz.ch/wirtschaft/die-ubs-muss-sich-darauf-einstellen-mehr-kapital-vorzuhalten-provoziert-die-politik-dadurch-ihren-wegzug-aus-der-schweiz-ld.10074806"
         }
       ],
       "bestaetigt": 1,
@@ -29,14 +26,14 @@
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "China kritisiert neue US-Zölle",
-      "kurz": "Die USA haben neue Zölle angekündigt, unter anderem für die Schweiz, China, Japan und Südkorea. China kritisiert das scharf und droht mit Gegenmassnahmen.",
+      "titel": "China kritisiert neue US-Zölle scharf",
+      "kurz": "Die USA haben neue Zölle angekündigt. China kritisiert das scharf und droht mit Gegenmassnahmen.",
       "punkte": [
-        "Betroffen sind laut Meldung unter anderem die Schweiz, China, Japan und Südkorea.",
-        "China weist die Ankündigung zurück und stellt Gegenmassnahmen in Aussicht.",
-        "Der US-Online-Handel verzeichnete am Black Friday ein kräftiges Umsatzplus."
+        "Betroffen von den neuen US-Zöllen sind unter anderem die Schweiz, China, Japan und Südkorea.",
+        "China droht mit Gegenmassnahmen.",
+        "Der US-Online-Handel verzeichnet am Black Friday ein kräftiges Umsatzplus."
       ],
-      "einordnung": "Die Schweiz gehört zu den Ländern, für die die USA neue Zölle angekündigt haben. Zur Höhe der Zölle und zum Zeitpunkt macht die Meldung keine Angaben. Was das konkret für Preise oder Firmen bedeutet, lässt sich daraus noch nicht ablesen.",
+      "einordnung": "Die Schweiz gehört zu den Ländern, die von den angekündigten Zöllen betroffen sind. Zu Höhe und Zeitpunkt der Zölle nennt die Meldung keine Angaben.",
       "zahl": null,
       "quellen": [
         {
@@ -52,11 +49,11 @@
       "id": "tierwelt",
       "name": "Tierwelt",
       "titel": "Wale kehren nach Patagonien zurück",
-      "kurz": "Buckel- und Seiwale sind nach Jahrzehnten des Rückgangs in ihre Nahrungsgebiete in Argentiniens Patagonien und im Beagle-Kanal zurückgekehrt. Neue Bedrohungen werfen allerdings einen Schatten auf diese Erholung.",
+      "kurz": "Buckel- und Seiwale sind nach Jahrzehnten des Rückgangs wieder in ihre Nahrungsgebiete in Patagonien und im Beagle-Kanal gekommen. Neue Gefahren wie Klimawandel, Krillfischerei, Schiffsverkehr und Ölprojekte auf See bedrohen sie aber weiterhin.",
       "punkte": [
-        "Forschende nutzen Satellitenortung, Drohnen und lokale Initiativen, um einzelne Wale zu erkennen und ihre Wege zu verfolgen.",
-        "So lässt sich genauer untersuchen, wie sich die Bestände erholen.",
-        "Bedroht sind die Tiere nun durch Klimawandel, Krillfischerei, Schiffsverkehr und Erdölprojekte vor der Küste."
+        "Satellitenortung, Drohnen und lokale Initiativen helfen, einzelne Wale zu erkennen und ihre Wege zu verfolgen.",
+        "So untersuchen Forschende, wie sich die Bestände erholen.",
+        "Bedroht sind die Tiere heute durch Klimawandel, Krillfischerei, Schiffsverkehr und Offshore-Öl."
       ],
       "einordnung": "",
       "zahl": null,
@@ -73,31 +70,23 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "GC dreht Partie gegen Basel",
-      "kurz": "Die Grasshoppers liegen gegen den FC Basel 0:1 zurück und gewinnen am Ende 2:1. Muci erzielt das Siegtor in der Nachspielzeit.",
+      "titel": "Caviezel gewinnt Saisonauftakt in China",
+      "kurz": "Der Bündner Alpin-Snowboarder Caviezel hat den Parallel-Riesenslalom zum Saisonstart im chinesischen Snow Ruyi gewonnen. Damit startet er mit einem Sieg in den Weltcup.",
       "punkte": [
-        "Die Grasshoppers drehen einen 0:1-Rückstand.",
-        "Muci trifft in der Nachspielzeit zum Sieg.",
-        "Basel wartet seit sieben Ligapartien auf einen Sieg."
+        "Der Sieg gelang im Parallel-Riesenslalom",
+        "Austragungsort war Snow Ruyi in China",
+        "Es war der Saisonauftakt im Weltcup"
       ],
       "einordnung": "",
-      "zahl": {
-        "wert": "sieben",
-        "label": "Ligapartien in Folge ohne Sieg für den FC Basel"
-      },
+      "zahl": null,
       "quellen": [
         {
           "name": "SRF",
-          "titel": "FCB weiter in der Krise – Muci schiesst GC in der Nachspielzeit zum Sieg über Basel",
-          "link": "https://www.srf.ch/sport/fussball/super-league/fcb-weiter-in-der-krise-muci-schiesst-gc-in-der-nachspielzeit-zum-sieg-ueber-basel"
-        },
-        {
-          "name": "NZZ",
-          "titel": "Der FC Basel verliert gegen GC und setzt Negativserie fort",
-          "link": "https://www.nzz.ch/sport/der-fc-basel-verliert-gegen-gc-und-setzt-negativserie-fort-ld.10077424"
+          "titel": "Weltcup Snowboard Alpin – Sieg in China: Caviezel lanciert Saison mit Paukenschlag",
+          "link": "https://www.srf.ch/sport/mehr-sport/snowboard/weltcup-snowboard-alpin-sieg-in-china-caviezel-lanciert-saison-mit-paukenschlag"
         }
       ],
-      "bestaetigt": 2,
+      "bestaetigt": 1,
       "feed_fehler": {}
     }
   ]
