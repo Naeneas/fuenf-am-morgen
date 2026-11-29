@@ -6,7 +6,7 @@
 <title>Fünf am Morgen</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#F3F5F4">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -127,6 +127,7 @@
       if (card.dataset.bg) card.style.background = card.dataset.bg;
     }
     card.append(tag, el("h2", "", t.titel), el("p", "", t.kurz));
+    if (t.leer) { card.classList.add("soon"); return; }
     if (t.zahl) { const z = el("div", "zahl"); z.append(el("b", "", t.zahl.wert), el("span", "", t.zahl.label)); card.append(z); }
 
     const det = el("div", "detail");

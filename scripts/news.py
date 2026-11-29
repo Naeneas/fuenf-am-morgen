@@ -24,7 +24,7 @@ UA = {"User-Agent": "Mozilla/5.0 (fuenf-am-morgen; privat)"}
 
 MODELL_AUSWAHL = "claude-haiku-5-5"
 MODELL_TEXT = "claude-sonnet-5-5"
-MAX_KANDIDATEN = 40
+MAX_KANDIDATEN = 60
 
 THEMEN = {
     "wirtschaft_ch": {
@@ -35,6 +35,7 @@ THEMEN = {
             "NZZ": "https://www.nzz.ch/wirtschaft.rss",
             "SRF Schweiz": "https://www.srf.ch/news/bnf/rss/1890",
             "NZZ Schweiz": "https://www.nzz.ch/schweiz.rss",
+            "Tages-Anzeiger": "https://www.tagesanzeiger.ch/rss.html",
         },
         "auswahl": (
             "Thema: Wirtschaft Schweiz. Wähle die Meldung, die für einen Haushalt in der "
@@ -89,6 +90,7 @@ THEMEN = {
             "SRF Sport": "https://www.srf.ch/sport/bnf/rss/718",
             "NZZ": "https://www.nzz.ch/sport.rss",
             "BBC Sport": "https://feeds.bbci.co.uk/sport/rss.xml",
+            "Tages-Anzeiger": "https://www.tagesanzeiger.ch/rss.html",
         },
         "auswahl": (
             "Thema: Sport. Wähle eine POSITIVE Meldung, am liebsten mit Schweizer Beteiligung: "
@@ -98,6 +100,9 @@ THEMEN = {
         "ton": "locker und mit etwas Freude, aber ohne Superlative und ohne Pathos",
     },
 }
+
+# Teil-Feeds desselben Mediums zaehlen als EINE Quelle
+QUELLE_NAME = {"SRF Schweiz": "SRF", "SRF Sport": "SRF", "NZZ Schweiz": "NZZ", "BBC Sport": "BBC"}
 
 SCHREIBSTIL = (
     "Schreib auf Deutsch in Schweizer Rechtschreibung (ss statt ß), locker aber nicht flapsig, "
@@ -156,7 +161,7 @@ def feed_items(quelle, url, seit):
             continue
         if zeit and zeit.tzinfo and zeit < seit:
             continue
-        items.append({"quelle": quelle.split(" ")[0], "titel": titel, "teaser": teaser[:400], "link": link})
+        items.append({"quelle": QUELLE_NAME.get(quelle, quelle), "titel": titel, "teaser": teaser[:400], "link": link})
     return items
 
 
@@ -207,7 +212,16 @@ def thema_bauen(claude, tid, cfg, jetzt):
         if key not in seen and k["titel"].lower() not in seen:
             seen.update([key, k["titel"].lower()])
             uniq.append(k)
-    kandidaten = uniq[:MAX_KANDIDATEN]
+    # abwechselnd aus jeder Quelle nehmen, damit keine Quelle beim Kuerzen rausfaellt
+    nach_quelle = {}
+    for k in uniq:
+        nach_quelle.setdefault(k["quelle"], []).append(k)
+    gemischt = []
+    while any(nach_quelle.values()):
+        for q in list(nach_quelle):
+            if nach_quelle[q]:
+                gemischt.append(nach_quelle[q].pop(0))
+    kandidaten = gemischt[:MAX_KANDIDATEN]
     if not kandidaten:
         if cfg.get("fakten"):
             return fakt(tid, cfg, jetzt)
@@ -217,20 +231,54 @@ def thema_bauen(claude, tid, cfg, jetzt):
     wahl = claude.ask(
         MODELL_AUSWAHL,
         "Du bist eine sorgfältige Nachrichtenredaktion für eine ruhige Morgen-App mit genau einer Meldung pro Thema.",
-        f"{cfg['auswahl']}\n\nBevorzuge Geschichten, über die mindestens zwei verschiedene Quellen berichten. "
-        "Gib die Nummer der Hauptmeldung an und alle weiteren Nummern, die über GENAU dasselbe Ereignis berichten.\n\n"
+        f"{cfg['auswahl']}\n\n"
+        "Bilde Gruppen von Artikeln, die über GENAU dasselbe Ereignis berichten (nicht nur dasselbe Thema). "
+        "Gib die bis zu 6 besten Gruppen zurück, die die Bedingungen erfüllen, sortiert nach Relevanz, die beste zuerst. "
+        "Eine Gruppe darf auch nur einen Artikel haben.\n\n"
         f"Artikel:\n{liste}\n\n"
-        + ('Wenn KEIN Artikel die Bedingungen erfüllt, antworte mit "haupt": -1.\n' if cfg.get("positiv") else "")
-        + 'Antworte nur mit JSON: {"haupt": 0, "gleiche_geschichte": [3, 7], "grund": "ein Satz"}',
+        'Antworte nur mit JSON: {"gruppen": [[4, 9, 12], [2], [7, 15]]}'
+        + (' Wenn KEIN Artikel passt: {"gruppen": []}' if cfg.get("positiv") else ""),
         max_tokens=1500,
     )
-    if int(wahl.get("haupt", -1)) < 0 or int(wahl["haupt"]) >= len(kandidaten):
+    gruppen = []
+    for g in wahl.get("gruppen", []):
+        arts = [kandidaten[i] for i in g if isinstance(i, int) and 0 <= i < len(kandidaten)]
+        # pro Medium nur ein Artikel
+        eindeutig, medien = [], set()
+        for a in arts:
+            if a["quelle"] not in medien:
+                medien.add(a["quelle"]); eindeutig.append(a)
+        if eindeutig:
+            gruppen.append(eindeutig)
+
+    # Regel: mindestens zwei unabhaengige Medien
+    bestaetigt = [g for g in gruppen if len(g) >= 2]
+    if not bestaetigt:
         if cfg.get("fakten"):
             return fakt(tid, cfg, jetzt)
-        raise RuntimeError("keine passende Meldung")
-    idx = [wahl["haupt"]] + [i for i in wahl.get("gleiche_geschichte", []) if i != wahl["haupt"]]
-    artikel = [kandidaten[i] for i in idx if 0 <= i < len(kandidaten)]
-    quellen_anzahl = len({a["quelle"] for a in artikel})
+        return {
+            "id": tid, "name": cfg["name"], "leer": True,
+            "titel": "Heute nichts doppelt Bestätigtes",
+            "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
+            "punkte": [], "einordnung": "", "zahl": None, "quellen": [], "bestaetigt": 0, "feed_fehler": fehler,
+        }
+    return schreiben(claude, tid, cfg, bestaetigt, fehler, jetzt)
+
+
+def schreiben(claude, tid, cfg, gruppen, fehler, jetzt):
+    """Schreibt die Zusammenfassung. Sagt das Modell, die Artikel meinen nicht
+    dasselbe Ereignis, wird die naechste Gruppe probiert."""
+    for artikel in gruppen[:3]:
+        ergebnis = zusammenfassen(claude, tid, cfg, artikel, fehler)
+        if ergebnis:
+            return ergebnis
+    if cfg.get("fakten"):
+        return fakt(tid, cfg, jetzt)
+    raise RuntimeError("keine Gruppe mit bestätigtem gleichem Ereignis")
+
+
+def zusammenfassen(claude, tid, cfg, artikel, fehler):
+    quellen_anzahl = len(artikel)
 
     texte = "\n\n".join(f"Quelle: {a['quelle']}\nTitel: {a['titel']}\nText: {a['teaser']}" for a in artikel)
     m = claude.ask(
@@ -243,10 +291,14 @@ def thema_bauen(claude, tid, cfg, jetzt):
         '{"titel": "max. 7 Wörter", "kurz": "1-2 Sätze fürs Lesen auf einen Blick", '
         '"punkte": ["bis zu 3 kurze Punkte, nur wenn die Texte genug hergeben"], '
         '"einordnung": "2-3 Sätze: Was heisst das für Leute in der Schweiz? Leer lassen, wenn die Texte das nicht hergeben", '
-        '"zahl": {"wert": "", "label": ""}}\n'
+        '"zahl": {"wert": "", "label": ""}, '
+        '"gleiches_ereignis": true}\n'
+        '"gleiches_ereignis": false, wenn die Artikel NICHT über dasselbe konkrete Ereignis berichten.\n'
         'Bei "zahl" nur eine Kennzahl, die wörtlich in den Texten steht, sonst beide Felder leer.',
         max_tokens=3000,
     )
+    if m.get("gleiches_ereignis") is False:
+        return None
     return {
         "id": tid,
         "name": cfg["name"],
