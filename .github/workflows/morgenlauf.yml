@@ -2,8 +2,11 @@ name: Morgenlauf
 
 on:
   schedule:
-    # 04:30 UTC = 05:30 Schweizer Winterzeit (im Sommer 06:30)
-    - cron: "30 4 * * *"
+    # GitHub startet geplante Laeufe oft verspaetet oder laesst sie aus,
+    # darum zwei Termine. Der zweite tut nichts, wenn der erste geklappt hat.
+    # 04:07 / 04:41 UTC = 05:07 / 05:41 Schweizer Winterzeit
+    - cron: "7 4 * * *"
+    - cron: "41 4 * * *"
   workflow_dispatch: {}
 
 concurrency:
@@ -23,18 +26,28 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Schon gelaufen heute?
+        id: frisch
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f web/data/themen.json ] && \
+             grep -q "\"stand\": \"$(date -u +%F)T0[4-9]" web/data/themen.json; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"; echo "Heute schon gelaufen."
+          fi
       - name: Verkehr holen
+        if: steps.frisch.outputs.skip != 'true'
         env:
           OTD_API_KEY: ${{ secrets.OTD_API_KEY || secrets.ODT_API_KEY }}
           TZ: Europe/Zurich
         continue-on-error: true
         run: python scripts/verkehr.py
       - name: Themen zusammenfassen
+        if: steps.frisch.outputs.skip != 'true'
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python scripts/news.py
       - name: Daten speichern
+        if: steps.frisch.outputs.skip != 'true'
         run: |
           git config user.name "morgenlauf"
           git config user.email "morgenlauf@users.noreply.github.com"
@@ -43,6 +56,8 @@ jobs:
           git pull --rebase origin main
           git push
       - uses: actions/upload-pages-artifact@v3
+        if: steps.frisch.outputs.skip != 'true'
         with:
           path: web
       - uses: actions/deploy-pages@v4
+        if: steps.frisch.outputs.skip != 'true'

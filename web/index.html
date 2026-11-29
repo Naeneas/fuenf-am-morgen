@@ -153,7 +153,14 @@
   }
 
   fetch("data/themen.json", { cache: "no-store" }).then(r => r.json())
-    .then(d => d.themen.forEach(themaKarte)).catch(() => {});
+    .then(d => {
+      d.themen.forEach(themaKarte);
+      const st = new Date(d.stand), heute = new Date().toDateString() === st.toDateString();
+      const txt = "Stand " + (heute ? "" : st.toLocaleDateString("de-CH", { weekday: "short", day: "numeric", month: "short" }) + ", ") +
+        st.toLocaleTimeString("de-CH", { hour: "2-digit", minute: "2-digit" });
+      const lead = document.querySelector(".lead");
+      lead.textContent = "Fünf Themen, je eine Meldung · " + txt;
+    }).catch(() => {});
 
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 </script>
