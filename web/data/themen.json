@@ -1,92 +1,66 @@
 {
-  "stand": "2026-11-29T05:16+00:00",
+  "stand": "2026-11-30T06:43+00:00",
   "themen": [
-    {
-      "id": "wirtschaft_ch",
-      "name": "Wirtschaft Schweiz",
-      "titel": "UBS muss wohl mehr Kapital halten",
-      "kurz": "Der Nationalrat übernimmt bei der Kapitalfrage die strenge Vorgabe des Ständerats. Die UBS muss sich daher darauf einstellen, mehr Kapital vorzuhalten.",
-      "punkte": [
-        "Der Nationalrat folgt dem Ständerat bei den strengen Kapitalvorgaben.",
-        "Ein Wegzug aus der Schweiz könnte für die UBS eine realistische Option sein.",
-        "Laut NZZ würde sie damit aber ihre besten Kunden verprellen."
-      ],
-      "einordnung": "",
-      "zahl": null,
-      "quellen": [
-        {
-          "name": "NZZ",
-          "titel": "Die UBS muss sich darauf einstellen, mehr Kapital vorzuhalten: Provoziert die Politik dadurch ihren Wegzug aus der Schweiz?",
-          "link": "https://www.nzz.ch/wirtschaft/die-ubs-muss-sich-darauf-einstellen-mehr-kapital-vorzuhalten-provoziert-die-politik-dadurch-ihren-wegzug-aus-der-schweiz-ld.10074806"
-        }
-      ],
-      "bestaetigt": 1,
-      "feed_fehler": {}
-    },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "China kritisiert neue US-Zölle scharf",
-      "kurz": "Die USA haben neue Zölle angekündigt. China kritisiert das scharf und droht mit Gegenmassnahmen.",
-      "punkte": [
-        "Betroffen von den neuen US-Zöllen sind unter anderem die Schweiz, China, Japan und Südkorea.",
-        "China droht mit Gegenmassnahmen.",
-        "Der US-Online-Handel verzeichnet am Black Friday ein kräftiges Umsatzplus."
-      ],
-      "einordnung": "Die Schweiz gehört zu den Ländern, die von den angekündigten Zöllen betroffen sind. Zu Höhe und Zeitpunkt der Zölle nennt die Meldung keine Angaben.",
+      "leer": true,
+      "titel": "Heute nichts doppelt Bestätigtes",
+      "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
+      "punkte": [],
+      "einordnung": "",
       "zahl": null,
-      "quellen": [
-        {
-          "name": "Handelsblatt",
-          "titel": "+++ US-Zollpolitik +++: China kritisiert US-Zollankündigung scharf – und droht mit Gegenmaßnahmen",
-          "link": "https://www.handelsblatt.com/politik/international/us-zoelle-china-kritisiert-us-zollankuendigungen-scharf/30026990.html"
-        }
-      ],
-      "bestaetigt": 1,
+      "quellen": [],
+      "bestaetigt": 0,
       "feed_fehler": {}
     },
     {
       "id": "tierwelt",
       "name": "Tierwelt",
-      "titel": "Wale kehren nach Patagonien zurück",
-      "kurz": "Buckel- und Seiwale sind nach Jahrzehnten des Rückgangs wieder in ihre Nahrungsgebiete in Patagonien und im Beagle-Kanal gekommen. Neue Gefahren wie Klimawandel, Krillfischerei, Schiffsverkehr und Ölprojekte auf See bedrohen sie aber weiterhin.",
-      "punkte": [
-        "Satellitenortung, Drohnen und lokale Initiativen helfen, einzelne Wale zu erkennen und ihre Wege zu verfolgen.",
-        "So untersuchen Forschende, wie sich die Bestände erholen.",
-        "Bedroht sind die Tiere heute durch Klimawandel, Krillfischerei, Schiffsverkehr und Offshore-Öl."
-      ],
+      "fakt": true,
+      "titel": "Wombats machen würfelförmigen Kot",
+      "kurz": "Der australische Wombat ist das einzige bekannte Tier mit würfelförmigem Kot. Die Würfel bleiben auf Steinen liegen und markieren so das Revier.",
+      "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
-          "name": "Mongabay",
-          "titel": "Whales return to Patagonia, but face new threats in Argentina",
-          "link": "https://news.mongabay.com/2026/11/whales-return-to-patagonia-but-face-new-threats-in-argentina/"
+          "name": "Wikipedia",
+          "titel": "Wombats",
+          "link": "https://de.wikipedia.org/w/index.php?search=Wombats"
         }
       ],
-      "bestaetigt": 1,
+      "bestaetigt": 0,
       "feed_fehler": {}
     },
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Caviezel gewinnt Saisonauftakt in China",
-      "kurz": "Der Bündner Alpin-Snowboarder Caviezel hat den Parallel-Riesenslalom zum Saisonstart im chinesischen Snow Ruyi gewonnen. Damit startet er mit einem Sieg in den Weltcup.",
+      "titel": "Camille Rast gewinnt Slalom in Killington",
+      "kurz": "Camille Rast gewinnt den Slalom in Killington und wiederholt damit ihren Sieg von 2024. Die Walliserin macht im Final zwei Ränge gut.",
       "punkte": [
-        "Der Sieg gelang im Parallel-Riesenslalom",
-        "Austragungsort war Snow Ruyi in China",
-        "Es war der Saisonauftakt im Weltcup"
+        "Zweiter Sieg in Killington nach 2024",
+        "Im Final zwei Ränge gutgemacht",
+        "Fünfter Weltcup-Sieg in ihrer Karriere"
       ],
-      "einordnung": "",
-      "zahl": null,
+      "einordnung": "Mit Camille Rast gewinnt eine Walliserin den Slalom in den USA. Für die Schweizerin ist es der fünfte Weltcup-Sieg.",
+      "zahl": {
+        "wert": "5",
+        "label": "Weltcup-Siege für Camille Rast"
+      },
       "quellen": [
         {
           "name": "SRF",
-          "titel": "Weltcup Snowboard Alpin – Sieg in China: Caviezel lanciert Saison mit Paukenschlag",
-          "link": "https://www.srf.ch/sport/mehr-sport/snowboard/weltcup-snowboard-alpin-sieg-in-china-caviezel-lanciert-saison-mit-paukenschlag"
+          "titel": "Frauen-Slalom in Killington – Rast wiederholt Sieg von 2024 – Shiffrin macht die 100 voll",
+          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/frauen-slalom-in-killington-rast-wiederholt-sieg-von-2024-shiffrin-macht-die-100-voll"
+        },
+        {
+          "name": "NZZ",
+          "titel": "Camille Rast gewinnt zum zweiten Mal den Slalom von Killington",
+          "link": "https://www.nzz.ch/sport/ski/camille-rast-gewinnt-zum-zweiten-mal-den-slalom-von-killington-ld.10078055"
         }
       ],
-      "bestaetigt": 1,
+      "bestaetigt": 2,
       "feed_fehler": {}
     }
   ]
