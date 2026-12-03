@@ -1,95 +1,46 @@
 {
-  "stand": "2026-12-01T23:07+00:00",
+  "stand": "2026-12-03T03:37+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Nationalrat stimmt höherer Mehrwertsteuer zu",
-      "kurz": "Nach dem Ständerat hat auch der Nationalrat einer Erhöhung der Mehrwertsteuer um 0,2 Prozentpunkte zugunsten der Armee zugestimmt. Eine Allianz aus Mitte, GLP und Linken trägt den Entscheid.",
-      "punkte": [
-        "Die Armee soll insgesamt 24 Milliarden zusätzlich erhalten, auch über die Mehrwertsteuer.",
-        "Bei SVP und FDP gibt es Ärger über den Entscheid, der laut Tages-Anzeiger taktisch geprägt ist.",
-        "Offen ist, ob die Linke auch in der Schlussabstimmung zustimmt. Das Finanzierungsmodell bleibt deshalb unsicher."
-      ],
-      "einordnung": "Die Erhöhung ist noch nicht endgültig beschlossen. Erst die Schlussabstimmung zeigt, ob die Mehrwertsteuer tatsächlich steigt. Bis dahin lässt sich nicht sagen, ob und wie die Finanzierung zustande kommt.",
-      "zahl": {
-        "wert": "24 Milliarden",
-        "label": "zusätzlich für die Armee"
-      },
-      "quellen": [
-        {
-          "name": "Tages-Anzeiger",
-          "titel": "Machtpoker um Armeefinanzierung: Ärger bei SVP und FDP: Mitte-links einigt sich auf Mehrwertsteuererhöhung",
-          "link": "https://www.tagesanzeiger.ch/nationalrat-mehrwertsteuer-fuer-armee-soll-um-0-2-punkte-steigen-638155144980"
-        },
-        {
-          "name": "SRF",
-          "titel": "Ringen um Armeefinanzierung – Linke will plötzlich mehr Geld fürs Militär – die Hintergründe",
-          "link": "https://www.srf.ch/news/schweiz/ringen-um-armeefinanzierung-linke-will-ploetzlich-mehr-geld-fuers-militaer-die-hintergruende"
-        },
-        {
-          "name": "NZZ",
-          "titel": "Die Armee soll 24 Milliarden zusätzlich erhalten – auch über die Mehrwertsteuer",
-          "link": "https://www.nzz.ch/schweiz/die-armee-soll-24-milliarden-zusaetzlich-erhalten-auch-ueber-die-mehrwertsteuer-ld.10079428"
-        }
-      ],
-      "bestaetigt": 3,
-      "feed_fehler": {}
-    },
-    {
-      "id": "wirtschaft_global",
-      "name": "Wirtschaft global",
-      "titel": "Ford beendet Autoproduktion in Köln",
-      "kurz": "Ford stellt in seinem Stammwerk in Köln die Autoproduktion ein. Der Konzern sieht keine Möglichkeit, den Standort profitabel zu betreiben.",
-      "punkte": [
-        "Betroffen sind laut Spiegel 2300 Jobs.",
-        "Das Werk in Köln ist defizitär und gilt als Stammwerk des Unternehmens.",
-        "SPD und Grüne kritisieren zu geringe Investitionen in Elektroautos und fordern, die Entscheidung zurückzunehmen. Wüst verlangt ein anständiges Vorgehen ohne betriebsbedingte Kündigungen."
-      ],
+      "titel": "Teuerung sinkt im November auf 1.4 Prozent",
+      "kurz": "Die Teuerung in der Schweiz hat sich im November leicht zurückgebildet. Laut Bundesamt für Statistik liegt sie jetzt bei 1.4 Prozent.",
+      "punkte": [],
       "einordnung": "",
       "zahl": {
-        "wert": "2300",
-        "label": "Menschen verlieren ihre Jobs"
+        "wert": "1.4 Prozent",
+        "label": "Teuerung im November"
       },
       "quellen": [
         {
-          "name": "BBC",
-          "titel": "Ford to end car production in Germany after more than 100 years",
-          "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
+          "name": "SRF",
+          "titel": "Teuerung 2026 – Inflation geht im November leicht auf 1.4 Prozent zurück",
+          "link": "https://www.srf.ch/news/schweiz/teuerung-2026-inflation-geht-im-november-leicht-auf-1-4-prozent-zurueck"
         },
         {
           "name": "NZZ",
-          "titel": "MELDUNGEN WIRTSCHAFT - Ford stellt Kölner Autoproduktion nach fast 100 Jahren ein",
-          "link": "https://www.nzz.ch/wirtschaft/wirtschaft-die-neuesten-meldungen-ld.10075772"
-        },
-        {
-          "name": "Spiegel",
-          "titel": "Ford: Autobauer beendet Autoproduktion in Köln – 2300 Jobs betroffen",
-          "link": "https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570#ref=rss"
-        },
-        {
-          "name": "Handelsblatt",
-          "titel": "Ford-Aus in Köln: Wüst verlangt von Ford „anständiges“ Vorgehen ohne betriebsbedingte Kündigungen",
-          "link": "https://www.handelsblatt.com/unternehmen/industrie/koeln-wuest-verlangt-von-ford-anstaendiges-vorgehen/100274051.html"
+          "titel": "MELDUNGEN WIRTSCHAFT - Jahresteuerung erreicht 1,4 Prozent",
+          "link": "https://www.nzz.ch/wirtschaft/jahresteuerung-erreicht-14-prozent-ld.10053841"
         }
       ],
-      "bestaetigt": 4,
+      "bestaetigt": 2,
       "feed_fehler": {}
     },
     {
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Bienen tanzen sich den Weg",
-      "kurz": "Honigbienen zeigen einander mit dem Schwänzeltanz, in welcher Richtung und wie weit entfernt Futter liegt.",
+      "titel": "Murmeltiere schlafen ein halbes Jahr",
+      "kurz": "Alpenmurmeltiere halten bis zu sechs Monate Winterschlaf. Dabei sinken Herzschlag und Körpertemperatur stark ab, so sparen sie Energie.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Schwänzeltanz",
-          "link": "https://de.wikipedia.org/w/index.php?search=Schw%C3%A4nzeltanz"
+          "titel": "Alpenmurmeltier",
+          "link": "https://de.wikipedia.org/w/index.php?search=Alpenmurmeltier"
         }
       ],
       "bestaetigt": 0,
@@ -98,28 +49,28 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Lausanne schlägt GC im Cup 5:1",
-      "kurz": "Lausanne-Sport gewinnt den Cup-Achtelfinal gegen die Grasshoppers mit 5:1. Die Lausanner Offensive war gut aufgelegt, GC hatte kaum Chancen.",
+      "titel": "YB schlägt Basel im Cup 4:0",
+      "kurz": "YB gewinnt den Cup-Achtelfinal gegen Basel mit 4:0 und steht im Viertelfinal. Entscheidend war eine frühe Rote Karte.",
       "punkte": [
-        "Lausanne-Sport steht nach dem 5:1 im Cup-Viertelfinal.",
-        "Die Lausanner Offensive machte GC das Leben schwer.",
-        "Zuvor hatte GC gegen Basel einen grossen Sieg gefeiert."
+        "Olaigbe sah früh Rot, Omlin verletzte sich.",
+        "Cup-Sieger St. Gallen scheitert an Lugano.",
+        "Luzern und Sitten scheiden gegen Teams aus der Challenge League aus."
       ],
       "einordnung": "",
       "zahl": {
-        "wert": "5:1",
-        "label": "Endstand im Cup-Achtelfinal"
+        "wert": "4:0",
+        "label": "Endstand YB gegen Basel im Achtelfinal"
       },
       "quellen": [
         {
           "name": "SRF",
-          "titel": "5:1 im Cup-Achtelfinal – Lausanne hat gegen schwaches GC leichtes Spiel",
-          "link": "https://www.srf.ch/sport/fussball/schweizer-cup/5-1-im-cup-achtelfinal-lausanne-hat-gegen-schwaches-gc-leichtes-spiel"
+          "titel": "Achtelfinal im Schweizer Cup – Olaigbe sieht Rot, Omlin verletzt sich: FCB-Tief nimmt kein Ende",
+          "link": "https://www.srf.ch/sport/fussball/schweizer-cup/achtelfinal-im-schweizer-cup-olaigbe-sieht-rot-omlin-verletzt-sich-fcb-tief-nimmt-kein-ende"
         },
         {
-          "name": "Tages-Anzeiger",
-          "titel": "In Lausanne: Nach dem grossen Sieg gegen Basel komplett chancenlos: GC geht im Cup unter",
-          "link": "https://www.tagesanzeiger.ch/schweizer-cup-gc-geht-in-lausanne-1-4-unter-604682393926"
+          "name": "NZZ",
+          "titel": "YB demontiert den FC Basel im Cup-Klassiker",
+          "link": "https://www.nzz.ch/sport/yb-demontiert-den-fc-basel-im-cup-klassiker-ld.10081432"
         }
       ],
       "bestaetigt": 2,
