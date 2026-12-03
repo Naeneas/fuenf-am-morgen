@@ -1,16 +1,19 @@
 {
-  "stand": "2026-12-03T03:37+00:00",
+  "stand": "2026-12-03T04:16+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Teuerung sinkt im November auf 1.4 Prozent",
-      "kurz": "Die Teuerung in der Schweiz hat sich im November leicht zurückgebildet. Laut Bundesamt für Statistik liegt sie jetzt bei 1.4 Prozent.",
-      "punkte": [],
+      "titel": "Teuerung sinkt im November leicht",
+      "kurz": "Die Teuerung in der Schweiz ist im November leicht zurückgegangen. Die Jahresteuerung liegt bei 1.4 Prozent.",
+      "punkte": [
+        "Das Bundesamt für Statistik hat die Zahlen mitgeteilt.",
+        "Der Rückgang im November fiel leicht aus."
+      ],
       "einordnung": "",
       "zahl": {
         "wert": "1.4 Prozent",
-        "label": "Teuerung im November"
+        "label": "Jahresteuerung im November"
       },
       "quellen": [
         {
@@ -44,36 +47,6 @@
         }
       ],
       "bestaetigt": 0,
-      "feed_fehler": {}
-    },
-    {
-      "id": "sport",
-      "name": "Sport",
-      "titel": "YB schlägt Basel im Cup 4:0",
-      "kurz": "YB gewinnt den Cup-Achtelfinal gegen Basel mit 4:0 und steht im Viertelfinal. Entscheidend war eine frühe Rote Karte.",
-      "punkte": [
-        "Olaigbe sah früh Rot, Omlin verletzte sich.",
-        "Cup-Sieger St. Gallen scheitert an Lugano.",
-        "Luzern und Sitten scheiden gegen Teams aus der Challenge League aus."
-      ],
-      "einordnung": "",
-      "zahl": {
-        "wert": "4:0",
-        "label": "Endstand YB gegen Basel im Achtelfinal"
-      },
-      "quellen": [
-        {
-          "name": "SRF",
-          "titel": "Achtelfinal im Schweizer Cup – Olaigbe sieht Rot, Omlin verletzt sich: FCB-Tief nimmt kein Ende",
-          "link": "https://www.srf.ch/sport/fussball/schweizer-cup/achtelfinal-im-schweizer-cup-olaigbe-sieht-rot-omlin-verletzt-sich-fcb-tief-nimmt-kein-ende"
-        },
-        {
-          "name": "NZZ",
-          "titel": "YB demontiert den FC Basel im Cup-Klassiker",
-          "link": "https://www.nzz.ch/sport/yb-demontiert-den-fc-basel-im-cup-klassiker-ld.10081432"
-        }
-      ],
-      "bestaetigt": 2,
       "feed_fehler": {}
     }
   ]
