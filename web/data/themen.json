@@ -1,49 +1,85 @@
 {
-  "stand": "2026-12-03T04:16+00:00",
+  "stand": "2026-12-04T05:05+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Teuerung sinkt im November leicht",
-      "kurz": "Die Teuerung in der Schweiz ist im November leicht zurückgegangen. Die Jahresteuerung liegt bei 1.4 Prozent.",
+      "titel": "Nationalrat lehnt Budget 2027 ab",
+      "kurz": "Der Nationalrat hat das Bundesbudget 2027 abgelehnt. SVP, SP und Grüne haben es nach einer dreitägigen Debatte zusammen zu Fall gebracht.",
       "punkte": [
-        "Das Bundesamt für Statistik hat die Zahlen mitgeteilt.",
-        "Der Rückgang im November fiel leicht aus."
+        "Das Nein kam am Donnerstag, nach drei Tagen Debatte.",
+        "Dass der Nationalrat ein Budget ablehnt, ist in gut 50 Jahren erst zum zweiten Mal passiert.",
+        "Nun ist der Ständerat am Zug."
       ],
-      "einordnung": "",
+      "einordnung": "Der Bund könnte ohne ordentlichen Haushalt ins neue Jahr starten. Wie es konkret weitergeht und was das für den Alltag bedeutet, geht aus den Texten nicht hervor. Als Nächstes entscheidet der Ständerat.",
       "zahl": {
-        "wert": "1.4 Prozent",
-        "label": "Jahresteuerung im November"
+        "wert": "50 Jahre",
+        "label": "So lange ist es her, dass der Nationalrat ein Budget zuletzt abgelehnt hat (erst das zweite Mal)"
       },
       "quellen": [
         {
-          "name": "SRF",
-          "titel": "Teuerung 2026 – Inflation geht im November leicht auf 1.4 Prozent zurück",
-          "link": "https://www.srf.ch/news/schweiz/teuerung-2026-inflation-geht-im-november-leicht-auf-1-4-prozent-zurueck"
+          "name": "Tages-Anzeiger",
+          "titel": "Eskalation im Bundeshaus: Eine unheilige Allianz lehnt das Budget 2027 ab",
+          "link": "https://www.tagesanzeiger.ch/nationalrat-svp-sp-und-gruene-lehnen-budget-2027-ab-511421028673"
         },
         {
           "name": "NZZ",
-          "titel": "MELDUNGEN WIRTSCHAFT - Jahresteuerung erreicht 1,4 Prozent",
-          "link": "https://www.nzz.ch/wirtschaft/jahresteuerung-erreicht-14-prozent-ld.10053841"
+          "titel": "Der Nationalrat bleibt auf Crashkurs – er lehnt das Budget ab",
+          "link": "https://www.nzz.ch/wirtschaft/der-nationalrat-bleibt-auf-crashkurs-er-lehnt-das-budget-ab-ld.10082124"
+        },
+        {
+          "name": "SRF",
+          "titel": "Nein zum Voranschlag 2027 – Nationalrat kippt Bundesbudget 2027 – Ständerat am Zug",
+          "link": "https://www.srf.ch/news/schweiz/nein-zum-voranschlag-2027-nationalrat-kippt-bundesbudget-2027-staenderat-am-zug"
+        }
+      ],
+      "bestaetigt": 3,
+      "feed_fehler": {}
+    },
+    {
+      "id": "tierwelt",
+      "name": "Tierwelt",
+      "titel": "Weltgrösste Wildtierbrücke in Kalifornien eröffnet",
+      "kurz": "Bei Los Angeles ist die weltgrösste Brücke für Wildtiere eingeweiht worden. Der Bau kostete 114 Millionen Dollar und dauerte mehr als vier Jahre.",
+      "punkte": [
+        "Die Brücke heisst Wallis Annenberg Wildlife Crossing und liegt nahe Los Angeles.",
+        "Das Geld kam unter anderem von der Stiftung von Leonardo DiCaprio.",
+        "Der Spiegel nennt Pumas als Tiere, für die die Brücke gedacht ist."
+      ],
+      "einordnung": "",
+      "zahl": {
+        "wert": "114 Millionen Dollar",
+        "label": "kostete der Bau der Wildtierbrücke"
+      },
+      "quellen": [
+        {
+          "name": "BBC",
+          "titel": "Watch: World's largest wildlife crossing opens in California",
+          "link": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Spiegel",
+          "titel": "Kalifornien: Weltgrößte Wildbrücke für Pumas in Los Angeles eröffnet",
+          "link": "https://www.spiegel.de/wissenschaft/natur/kalifornien-weltgroesste-wildbruecke-fuer-pumas-in-los-angeles-eroeffnet-a-88031f1c-44ad-47bb-bea4-3ab2eadfe288#ref=rss"
         }
       ],
       "bestaetigt": 2,
       "feed_fehler": {}
     },
     {
-      "id": "tierwelt",
-      "name": "Tierwelt",
+      "id": "sport",
+      "name": "Sport",
       "fakt": true,
-      "titel": "Murmeltiere schlafen ein halbes Jahr",
-      "kurz": "Alpenmurmeltiere halten bis zu sechs Monate Winterschlaf. Dabei sinken Herzschlag und Körpertemperatur stark ab, so sparen sie Energie.",
+      "titel": "Das Matterhorn wurde 1865 erstbestiegen",
+      "kurz": "Edward Whymper erreichte 1865 als Erster den Gipfel des Matterhorns. Der Tag endete tragisch, die Erstbesteigung prägt den Alpinismus bis heute.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Alpenmurmeltier",
-          "link": "https://de.wikipedia.org/w/index.php?search=Alpenmurmeltier"
+          "titel": "Erstbesteigung des Matterhorns",
+          "link": "https://de.wikipedia.org/w/index.php?search=Erstbesteigung%20des%20Matterhorns"
         }
       ],
       "bestaetigt": 0,

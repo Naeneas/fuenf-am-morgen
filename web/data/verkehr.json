@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-03T04:16+00:00",
+  "stand": "2026-12-04T05:05+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
   "zaehler": {
-    "baustellen": 21,
+    "baustellen": 19,
     "sperrungen": 0,
     "staus": 0,
     "neu": 0
@@ -100,16 +100,6 @@
     },
     {
       "typ": "baustelle",
-      "ort": "A3 Pfäffikon – Schindellegi",
-      "was": "Baustelle, 1.5 km",
-      "verkehr": "auf einen Fahrstreifen verengt",
-      "von": "2026-11-10",
-      "bis": null,
-      "neu": false,
-      "quelle": "ASTRA / Viasuisse"
-    },
-    {
-      "typ": "baustelle",
       "ort": "A3 Zürich-Süd – Zürich-West",
       "was": "Baustelle, 4.5 km",
       "verkehr": "auf einen Fahrstreifen verengt",
@@ -200,16 +190,6 @@
     },
     {
       "typ": "baustelle",
-      "ort": "A3 Limmattal – Reichenburg",
-      "was": "Baustelle, 0.5 km",
-      "verkehr": "auf einen Fahrstreifen verengt",
-      "von": "2026-11-28",
-      "bis": null,
-      "neu": false,
-      "quelle": "ASTRA / Viasuisse"
-    },
-    {
-      "typ": "baustelle",
       "ort": "A3 Parkplatz Aspholz – Zürich-Süd",
       "was": "Baustelle, 1.6 km",
       "verkehr": "auf einen Fahrstreifen verengt",
@@ -227,8 +207,8 @@
     },
     "astra": {
       "ok": true,
-      "anzahl": 12,
-      "info": "527 Meldungen CH, 37 auf der A3, 12 auf eurer Strecke"
+      "anzahl": 10,
+      "info": "503 Meldungen CH, 33 auf der A3, 10 auf eurer Strecke"
     }
   }
 }
