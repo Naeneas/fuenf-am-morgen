@@ -1,42 +1,28 @@
 {
-  "stand": "2026-12-05T13:10+00:00",
+  "stand": "2026-12-05T13:42+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Christine Lagarde führt künftig das WEF",
-      "kurz": "Der Stiftungsrat des World Economic Forum hat Christine Lagarde zur neuen Präsidentin bestimmt. Sie folgt auf Gründer Klaus Schwab, nach einer unruhigen Übergangszeit.",
-      "punkte": [
-        "Lagarde ist die abtretende EZB-Präsidentin.",
-        "Sie übernimmt nach dem Rücktritt von Klaus Schwab.",
-        "Zuerst muss sie den Zweck der Organisation klären."
-      ],
+      "leer": true,
+      "titel": "Heute nichts doppelt Bestätigtes",
+      "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
+      "punkte": [],
       "einordnung": "",
       "zahl": null,
-      "quellen": [
-        {
-          "name": "SRF",
-          "titel": "Neue Spitze fürs WEF – Christine Lagarde wird neue Präsidentin des WEF",
-          "link": "https://www.srf.ch/news/wirtschaft/neue-spitze-fuers-wef-christine-lagarde-wird-neue-praesidentin-des-wef"
-        },
-        {
-          "name": "NZZ",
-          "titel": "WEF-Stiftungsrat nominiert Christine Lagarde zur neuen Vorsitzenden",
-          "link": "https://www.nzz.ch/wirtschaft/wef-stiftungsrat-nominiert-christine-lagarde-zur-neuen-vorsitzenden-ld.10083020"
-        }
-      ],
-      "bestaetigt": 2,
+      "quellen": [],
+      "bestaetigt": 0,
       "feed_fehler": {}
     },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Nvidia verschiebt Quartalsbericht wegen Prüfung",
-      "kurz": "Nvidia legt den Bericht zum vergangenen Quartal später vor als geplant. Laut FT hat der Konzern Schwächen in den Kontrollen der Finanzberichterstattung festgestellt, und die Untersuchung des Verwaltungsrats zu CEO Jensen Huang wird ausgeweitet.",
+      "titel": "Nvidia verschiebt Quartalsbericht",
+      "kurz": "Nvidia legt den Bericht zum vergangenen Quartal später vor als geplant. Der Konzern hat laut FT Schwächen bei den Kontrollen der Finanzberichterstattung festgestellt, und die Untersuchung des Verwaltungsrats zu Chef Jensen Huang wird ausgeweitet.",
       "punkte": [
-        "Nvidia kann den Quartalsbericht laut FT derzeit nicht einreichen und nennt wesentliche Schwächen bei den Kontrollen der Finanzberichterstattung.",
-        "Geprüft werden laut Spiegel auch die Wirksamkeit der internen Kontrollen und die Einhaltung von US-Regeln bei Lieferungen nach Taiwan.",
-        "Die NZZ schreibt, Huang habe mutmasslich eine Affäre mit einer chinesischen Spionin gehabt. Er trat zurück und kehrte dann als CEO zurück."
+        "Nvidia spricht von «material weaknesses» bei den Kontrollen über die Finanzberichterstattung und kann den Quartalsbericht vorerst nicht einreichen.",
+        "Geprüft werden die Wirksamkeit der internen Kontrollen und die Einhaltung von US-Regeln bei Lieferungen nach Taiwan.",
+        "Laut NZZ hatte Huang mutmasslich eine Affäre mit einer chinesischen Spionin. Er trat zurück und kehrte danach als CEO zurück."
       ],
       "einordnung": "",
       "zahl": null,
@@ -48,8 +34,8 @@
         },
         {
           "name": "Spiegel",
-          "titel": "Nvidia verzögert Quartalsbericht nach Affären des Konzernchefs",
-          "link": "https://www.spiegel.de/wirtschaft/nvidia-verzoegert-quartalsbericht-nach-affaeren-des-konzernchefs-a-3622e7dd-39b4-4e29-baf4-da284387e435#ref=rss"
+          "titel": "Nvidia verzögert Quartalsbericht nach Affären von Jensen Huang",
+          "link": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-verzoegert-quartalsbericht-nach-affaeren-des-konzernchefs-a-3622e7dd-39b4-4e29-baf4-da284387e435#ref=rss"
         },
         {
           "name": "NZZ",
@@ -63,47 +49,36 @@
     {
       "id": "tierwelt",
       "name": "Tierwelt",
-      "titel": "Weltgrösste Wildtierbrücke in Kalifornien eröffnet",
-      "kurz": "Bei Los Angeles ist die weltgrösste Brücke für Wildtiere eingeweiht worden. Der Bau kostete 114 Millionen Dollar und dauerte mehr als vier Jahre.",
-      "punkte": [
-        "Die Brücke heisst Wallis Annenberg Wildlife Crossing und liegt bei Los Angeles.",
-        "Das Geld kam unter anderem von der Stiftung von Leonardo DiCaprio.",
-        "Der Spiegel nennt sie eine Brücke für Pumas."
-      ],
+      "fakt": true,
+      "titel": "Kaiserpinguin-Väter brüten auf den Füssen",
+      "kurz": "Das Männchen trägt das Ei rund zwei Monate auf den Füssen, mitten im antarktischen Winter, und frisst in dieser Zeit nichts.",
+      "punkte": [],
       "einordnung": "",
-      "zahl": {
-        "wert": "114 Millionen Dollar",
-        "label": "Baukosten der Wildtierbrücke"
-      },
+      "zahl": null,
       "quellen": [
         {
-          "name": "BBC",
-          "titel": "Watch: World's largest wildlife crossing opens in California",
-          "link": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Spiegel",
-          "titel": "Kalifornien: Weltgrößte Wildbrücke für Pumas in Los Angeles eröffnet",
-          "link": "https://www.spiegel.de/wissenschaft/natur/kalifornien-weltgroesste-wildbruecke-fuer-pumas-in-los-angeles-eroeffnet-a-88031f1c-44ad-47bb-bea4-3ab2eadfe288#ref=rss"
+          "name": "Wikipedia",
+          "titel": "Kaiserpinguin",
+          "link": "https://de.wikipedia.org/w/index.php?search=Kaiserpinguin"
         }
       ],
-      "bestaetigt": 2,
+      "bestaetigt": 0,
       "feed_fehler": {}
     },
     {
       "id": "sport",
       "name": "Sport",
       "titel": "Odermatt gewinnt Abfahrt in Beaver Creek",
-      "kurz": "Marco Odermatt hat die Abfahrt in Beaver Creek gewonnen, den ersten Speedwettbewerb der Saison. Die Schweizer Podest-Serie hält an: Rogentin wurde Dritter.",
+      "kurz": "Marco Odermatt hat die Abfahrt von Beaver Creek gewonnen. Es war die erste Abfahrt der Saison, Stefan Rogentin wurde Dritter.",
       "punkte": [
-        "Odermatt holt seinen 55. Sieg und zieht damit mit Vreni Schneider gleich.",
-        "Stefan Rogentin fährt auf Rang drei.",
+        "Es ist Odermatts 55. Sieg im Weltcup, damit zieht er mit Vreni Schneider gleich.",
+        "Die Schweizer Podest-Serie hält an, die Speedsaison startet ganz nach Schweizer Gusto.",
         "Cyprien Sarrazins Comeback misslingt."
       ],
-      "einordnung": "Die Speedsaison beginnt für die Schweiz so, wie man es sich wünscht: ein Sieg und ein weiterer Podestplatz. Mit dem 55. Sieg steht Odermatt auf einer Stufe mit Vreni Schneider.",
+      "einordnung": "Der Saisonstart im Speedbereich verläuft für die Schweiz erfreulich: Der Favorit gewinnt, ein zweiter Schweizer steht auf dem Podest. Odermatt hat mit Vreni Schneider gleichgezogen, einige Rekorde wird er laut Tages-Anzeiger aber nie brechen.",
       "zahl": {
         "wert": "55",
-        "label": "Siege für Marco Odermatt"
+        "label": "Weltcup-Siege von Marco Odermatt"
       },
       "quellen": [
         {
