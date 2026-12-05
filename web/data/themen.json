@@ -1,36 +1,60 @@
 {
-  "stand": "2026-12-04T05:05+00:00",
+  "stand": "2026-12-05T13:10+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Nationalrat lehnt Budget 2027 ab",
-      "kurz": "Der Nationalrat hat das Bundesbudget 2027 abgelehnt. SVP, SP und Grüne haben es nach einer dreitägigen Debatte zusammen zu Fall gebracht.",
+      "titel": "Christine Lagarde führt künftig das WEF",
+      "kurz": "Der Stiftungsrat des World Economic Forum hat Christine Lagarde zur neuen Präsidentin bestimmt. Sie folgt auf Gründer Klaus Schwab, nach einer unruhigen Übergangszeit.",
       "punkte": [
-        "Das Nein kam am Donnerstag, nach drei Tagen Debatte.",
-        "Dass der Nationalrat ein Budget ablehnt, ist in gut 50 Jahren erst zum zweiten Mal passiert.",
-        "Nun ist der Ständerat am Zug."
+        "Lagarde ist die abtretende EZB-Präsidentin.",
+        "Sie übernimmt nach dem Rücktritt von Klaus Schwab.",
+        "Zuerst muss sie den Zweck der Organisation klären."
       ],
-      "einordnung": "Der Bund könnte ohne ordentlichen Haushalt ins neue Jahr starten. Wie es konkret weitergeht und was das für den Alltag bedeutet, geht aus den Texten nicht hervor. Als Nächstes entscheidet der Ständerat.",
-      "zahl": {
-        "wert": "50 Jahre",
-        "label": "So lange ist es her, dass der Nationalrat ein Budget zuletzt abgelehnt hat (erst das zweite Mal)"
-      },
+      "einordnung": "",
+      "zahl": null,
       "quellen": [
         {
-          "name": "Tages-Anzeiger",
-          "titel": "Eskalation im Bundeshaus: Eine unheilige Allianz lehnt das Budget 2027 ab",
-          "link": "https://www.tagesanzeiger.ch/nationalrat-svp-sp-und-gruene-lehnen-budget-2027-ab-511421028673"
+          "name": "SRF",
+          "titel": "Neue Spitze fürs WEF – Christine Lagarde wird neue Präsidentin des WEF",
+          "link": "https://www.srf.ch/news/wirtschaft/neue-spitze-fuers-wef-christine-lagarde-wird-neue-praesidentin-des-wef"
         },
         {
           "name": "NZZ",
-          "titel": "Der Nationalrat bleibt auf Crashkurs – er lehnt das Budget ab",
-          "link": "https://www.nzz.ch/wirtschaft/der-nationalrat-bleibt-auf-crashkurs-er-lehnt-das-budget-ab-ld.10082124"
+          "titel": "WEF-Stiftungsrat nominiert Christine Lagarde zur neuen Vorsitzenden",
+          "link": "https://www.nzz.ch/wirtschaft/wef-stiftungsrat-nominiert-christine-lagarde-zur-neuen-vorsitzenden-ld.10083020"
+        }
+      ],
+      "bestaetigt": 2,
+      "feed_fehler": {}
+    },
+    {
+      "id": "wirtschaft_global",
+      "name": "Wirtschaft global",
+      "titel": "Nvidia verschiebt Quartalsbericht wegen Prüfung",
+      "kurz": "Nvidia legt den Bericht zum vergangenen Quartal später vor als geplant. Laut FT hat der Konzern Schwächen in den Kontrollen der Finanzberichterstattung festgestellt, und die Untersuchung des Verwaltungsrats zu CEO Jensen Huang wird ausgeweitet.",
+      "punkte": [
+        "Nvidia kann den Quartalsbericht laut FT derzeit nicht einreichen und nennt wesentliche Schwächen bei den Kontrollen der Finanzberichterstattung.",
+        "Geprüft werden laut Spiegel auch die Wirksamkeit der internen Kontrollen und die Einhaltung von US-Regeln bei Lieferungen nach Taiwan.",
+        "Die NZZ schreibt, Huang habe mutmasslich eine Affäre mit einer chinesischen Spionin gehabt. Er trat zurück und kehrte dann als CEO zurück."
+      ],
+      "einordnung": "",
+      "zahl": null,
+      "quellen": [
+        {
+          "name": "FT",
+          "titel": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+          "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1"
         },
         {
-          "name": "SRF",
-          "titel": "Nein zum Voranschlag 2027 – Nationalrat kippt Bundesbudget 2027 – Ständerat am Zug",
-          "link": "https://www.srf.ch/news/schweiz/nein-zum-voranschlag-2027-nationalrat-kippt-bundesbudget-2027-staenderat-am-zug"
+          "name": "Spiegel",
+          "titel": "Nvidia verzögert Quartalsbericht nach Affären des Konzernchefs",
+          "link": "https://www.spiegel.de/wirtschaft/nvidia-verzoegert-quartalsbericht-nach-affaeren-des-konzernchefs-a-3622e7dd-39b4-4e29-baf4-da284387e435#ref=rss"
+        },
+        {
+          "name": "NZZ",
+          "titel": "DIE NEUESTEN ENTWICKLUNGEN - Nvidia-Affäre: Nvidia verschiebt nach Huangs Affären die Veröffentlichung des Quartalsberichts",
+          "link": "https://www.nzz.ch/wirtschaft/nvidia-affaere-nvidia-chefjurist-bringt-jensen-huang-im-kongress-unter-druck-ld.10058640"
         }
       ],
       "bestaetigt": 3,
@@ -42,14 +66,14 @@
       "titel": "Weltgrösste Wildtierbrücke in Kalifornien eröffnet",
       "kurz": "Bei Los Angeles ist die weltgrösste Brücke für Wildtiere eingeweiht worden. Der Bau kostete 114 Millionen Dollar und dauerte mehr als vier Jahre.",
       "punkte": [
-        "Die Brücke heisst Wallis Annenberg Wildlife Crossing und liegt nahe Los Angeles.",
+        "Die Brücke heisst Wallis Annenberg Wildlife Crossing und liegt bei Los Angeles.",
         "Das Geld kam unter anderem von der Stiftung von Leonardo DiCaprio.",
-        "Der Spiegel nennt Pumas als Tiere, für die die Brücke gedacht ist."
+        "Der Spiegel nennt sie eine Brücke für Pumas."
       ],
       "einordnung": "",
       "zahl": {
         "wert": "114 Millionen Dollar",
-        "label": "kostete der Bau der Wildtierbrücke"
+        "label": "Baukosten der Wildtierbrücke"
       },
       "quellen": [
         {
@@ -69,20 +93,36 @@
     {
       "id": "sport",
       "name": "Sport",
-      "fakt": true,
-      "titel": "Das Matterhorn wurde 1865 erstbestiegen",
-      "kurz": "Edward Whymper erreichte 1865 als Erster den Gipfel des Matterhorns. Der Tag endete tragisch, die Erstbesteigung prägt den Alpinismus bis heute.",
-      "punkte": [],
-      "einordnung": "",
-      "zahl": null,
+      "titel": "Odermatt gewinnt Abfahrt in Beaver Creek",
+      "kurz": "Marco Odermatt hat die Abfahrt in Beaver Creek gewonnen, den ersten Speedwettbewerb der Saison. Die Schweizer Podest-Serie hält an: Rogentin wurde Dritter.",
+      "punkte": [
+        "Odermatt holt seinen 55. Sieg und zieht damit mit Vreni Schneider gleich.",
+        "Stefan Rogentin fährt auf Rang drei.",
+        "Cyprien Sarrazins Comeback misslingt."
+      ],
+      "einordnung": "Die Speedsaison beginnt für die Schweiz so, wie man es sich wünscht: ein Sieg und ein weiterer Podestplatz. Mit dem 55. Sieg steht Odermatt auf einer Stufe mit Vreni Schneider.",
+      "zahl": {
+        "wert": "55",
+        "label": "Siege für Marco Odermatt"
+      },
       "quellen": [
         {
-          "name": "Wikipedia",
-          "titel": "Erstbesteigung des Matterhorns",
-          "link": "https://de.wikipedia.org/w/index.php?search=Erstbesteigung%20des%20Matterhorns"
+          "name": "NZZ",
+          "titel": "Marco Odermatt gewinnt die Abfahrt von Beaver Creek",
+          "link": "https://www.nzz.ch/sport/ski-star-odermatt-gewinnt-abfahrt-von-beaver-creek-ld.10083614"
+        },
+        {
+          "name": "Tages-Anzeiger",
+          "titel": "Triumph in Beaver Creek: Marco Odermatt zieht mit Vreni Schneider gleich – doch einige Rekorde wird er nie brechen",
+          "link": "https://www.tagesanzeiger.ch/marco-odermatt-mit-55-sieg-gleich-gut-wie-vreni-schneider-843962645095"
+        },
+        {
+          "name": "SRF",
+          "titel": "Abfahrt in Beaver Creek – Odermatt siegt, Rogentin Dritter: Schweizer Podest-Serie hält an",
+          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/abfahrt-in-beaver-creek-odermatt-siegt-rogentin-dritter-schweizer-podest-serie-haelt-an"
         }
       ],
-      "bestaetigt": 0,
+      "bestaetigt": 3,
       "feed_fehler": {}
     }
   ]

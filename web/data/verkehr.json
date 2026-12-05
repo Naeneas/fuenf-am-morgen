@@ -1,10 +1,10 @@
 {
-  "stand": "2026-12-04T05:05+00:00",
+  "stand": "2026-12-05T13:10+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
   "zaehler": {
-    "baustellen": 19,
+    "baustellen": 18,
     "sperrungen": 0,
-    "staus": 0,
+    "staus": 1,
     "neu": 0
   },
   "meldungen": [
@@ -90,16 +90,6 @@
     },
     {
       "typ": "baustelle",
-      "ort": "A3 Bilten – Reichenburg",
-      "was": "Baustelle, 5.3 km",
-      "verkehr": "auf einen Fahrstreifen verengt",
-      "von": "2026-11-05",
-      "bis": null,
-      "neu": false,
-      "quelle": "ASTRA / Viasuisse"
-    },
-    {
-      "typ": "baustelle",
       "ort": "A3 Zürich-Süd – Zürich-West",
       "was": "Baustelle, 4.5 km",
       "verkehr": "auf einen Fahrstreifen verengt",
@@ -170,16 +160,6 @@
     },
     {
       "typ": "baustelle",
-      "ort": "A3 Lachen – Reichenburg",
-      "was": "Baustelle, 0.5 km",
-      "verkehr": "auf einen Fahrstreifen verengt",
-      "von": "2026-11-25",
-      "bis": null,
-      "neu": false,
-      "quelle": "ASTRA / Viasuisse"
-    },
-    {
-      "typ": "baustelle",
       "ort": "A3 Horgen – Wädenswil",
       "was": "Baustelle, 0.5 km",
       "verkehr": "auf einen Fahrstreifen verengt",
@@ -197,6 +177,26 @@
       "bis": null,
       "neu": false,
       "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "A3 Raststätte Herrlisberg – Wädenswil",
+      "was": "Baustelle, 0.6 km",
+      "verkehr": "auf einen Fahrstreifen verengt",
+      "von": "2026-12-04",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3 Brunau – Wiedikon",
+      "was": "Stau Ursache: Verkehrsüberlastung",
+      "verkehr": "",
+      "von": "2026-12-05",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
     }
   ],
   "quellen": {
@@ -208,7 +208,7 @@
     "astra": {
       "ok": true,
       "anzahl": 10,
-      "info": "503 Meldungen CH, 33 auf der A3, 10 auf eurer Strecke"
+      "info": "510 Meldungen CH, 34 auf der A3, 10 auf eurer Strecke"
     }
   }
 }
