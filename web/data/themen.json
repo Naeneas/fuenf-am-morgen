@@ -1,46 +1,63 @@
 {
-  "stand": "2026-12-05T13:42+00:00",
+  "stand": "2026-12-06T13:10+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "leer": true,
-      "titel": "Heute nichts doppelt Bestätigtes",
-      "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
-      "punkte": [],
-      "einordnung": "",
+      "titel": "Erste 13. AHV-Rente wird ausbezahlt",
+      "kurz": "Pensionierte erhalten in diesen Tagen erstmals die 13. AHV-Rente. Gleichzeitig wird die Suche nach Geld für die AHV dringlicher.",
+      "punkte": [
+        "SRF hat Pensionierte gefragt, was sie mit dem zusätzlichen Geld machen.",
+        "Die NZZ fragt, ob es etwas bringen würde, wenn reichere Rentner freiwillig auf die Auszahlung verzichten könnten.",
+        "FDP-Co-Präsidentin Susanne Vincenz-Stauffacher zeigt sich offen für diese Idee."
+      ],
+      "einordnung": "Für Pensionierte in der Schweiz beginnt die Auszahlung der 13. AHV-Rente. Zugleich läuft die Debatte darüber, wie die AHV finanziert werden soll. Ob ein freiwilliger Verzicht dabei eine Rolle spielen könnte, ist offen.",
       "zahl": null,
-      "quellen": [],
-      "bestaetigt": 0,
+      "quellen": [
+        {
+          "name": "SRF",
+          "titel": "Erstmalige Auszahlung – 13. AHV: Was tun mit dem unverhofften Geldsegen?",
+          "link": "https://www.srf.ch/news/schweiz/erstmalige-auszahlung-13-ahv-was-tun-mit-dem-unverhofften-geldsegen"
+        },
+        {
+          "name": "NZZ",
+          "titel": "Trotz Finanzloch: Jetzt erhalten die ersten Pensionierten die 13. AHV-Rente. Was, wenn sie freiwillig darauf verzichten würden?",
+          "link": "https://www.nzz.ch/schweiz/trotz-finanzloch-nun-erhalten-die-ersten-pensionierten-die-13-ahv-rente-was-wenn-sie-freiwillig-darauf-verzichten-wuerden-ld.10082281"
+        }
+      ],
+      "bestaetigt": 2,
       "feed_fehler": {}
     },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Nvidia verschiebt Quartalsbericht",
-      "kurz": "Nvidia legt den Bericht zum vergangenen Quartal später vor als geplant. Der Konzern hat laut FT Schwächen bei den Kontrollen der Finanzberichterstattung festgestellt, und die Untersuchung des Verwaltungsrats zu Chef Jensen Huang wird ausgeweitet.",
+      "titel": "Mercedes: Mehr Arbeit, dafür Werke gesichert",
+      "kurz": "Mercedes, Betriebsrat und IG Metall haben sich geeinigt. Die 35-Stunden-Woche entfällt vorübergehend, im Gegenzug bleiben die deutschen Werke erhalten.",
       "punkte": [
-        "Nvidia spricht von «material weaknesses» bei den Kontrollen über die Finanzberichterstattung und kann den Quartalsbericht vorerst nicht einreichen.",
-        "Geprüft werden die Wirksamkeit der internen Kontrollen und die Einhaltung von US-Regeln bei Lieferungen nach Taiwan.",
-        "Laut NZZ hatte Huang mutmasslich eine Affäre mit einer chinesischen Spionin. Er trat zurück und kehrte danach als CEO zurück."
+        "Statt der 35-Stunden-Woche gilt befristet die 37,5-Stunden-Woche, laut Handelsblatt ohne Lohnausgleich.",
+        "Mercedes sichert den Erhalt aller Werke in Deutschland zu.",
+        "Die Einigung ist befristet. Der Frieden gilt also nur für eine bestimmte Zeit."
       ],
       "einordnung": "",
-      "zahl": null,
+      "zahl": {
+        "wert": "37,5 Stunden",
+        "label": "Wochenarbeitszeit bei Mercedes, befristet und ohne Lohnausgleich"
+      },
       "quellen": [
         {
-          "name": "FT",
-          "titel": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
-          "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1"
+          "name": "Spiegel",
+          "titel": "Mercedes schafft 35-Stunden-Woche befristet ab und schließt dafür keine deutschen Werke",
+          "link": "https://www.spiegel.de/wirtschaft/unternehmen/mercedes-schafft-die-35-stunden-woche-befristet-ab-und-schliesst-dafuer-keine-deutschen-werke-a-2f3c5300-7e8d-43ed-a409-51c042c1a8ae#ref=rss"
         },
         {
-          "name": "Spiegel",
-          "titel": "Nvidia verzögert Quartalsbericht nach Affären von Jensen Huang",
-          "link": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-verzoegert-quartalsbericht-nach-affaeren-des-konzernchefs-a-3622e7dd-39b4-4e29-baf4-da284387e435#ref=rss"
+          "name": "Handelsblatt",
+          "titel": "Autoindustrie: Tarifeinigung bei Mercedes: 37,5-Stunden-Woche kommt – ohne Lohnausgleich",
+          "link": "https://www.handelsblatt.com/unternehmen/industrie/tarifeinigung-bei-mercedes-kommt-375-stunden-woche-ohne-lohnausgleich/100275302.html"
         },
         {
           "name": "NZZ",
-          "titel": "DIE NEUESTEN ENTWICKLUNGEN - Nvidia-Affäre: Nvidia verschiebt nach Huangs Affären die Veröffentlichung des Quartalsberichts",
-          "link": "https://www.nzz.ch/wirtschaft/nvidia-affaere-nvidia-chefjurist-bringt-jensen-huang-im-kongress-unter-druck-ld.10058640"
+          "titel": "MELDUNGEN WIRTSCHAFT - Mercedes-Benz will alle Werke in Deutschland erhalten",
+          "link": "https://www.nzz.ch/wirtschaft/wirtschaft-die-neuesten-meldungen-ld.10075772"
         }
       ],
       "bestaetigt": 3,
@@ -49,55 +66,31 @@
     {
       "id": "tierwelt",
       "name": "Tierwelt",
-      "fakt": true,
-      "titel": "Kaiserpinguin-Väter brüten auf den Füssen",
-      "kurz": "Das Männchen trägt das Ei rund zwei Monate auf den Füssen, mitten im antarktischen Winter, und frisst in dieser Zeit nichts.",
-      "punkte": [],
-      "einordnung": "",
-      "zahl": null,
-      "quellen": [
-        {
-          "name": "Wikipedia",
-          "titel": "Kaiserpinguin",
-          "link": "https://de.wikipedia.org/w/index.php?search=Kaiserpinguin"
-        }
-      ],
-      "bestaetigt": 0,
-      "feed_fehler": {}
-    },
-    {
-      "id": "sport",
-      "name": "Sport",
-      "titel": "Odermatt gewinnt Abfahrt in Beaver Creek",
-      "kurz": "Marco Odermatt hat die Abfahrt von Beaver Creek gewonnen. Es war die erste Abfahrt der Saison, Stefan Rogentin wurde Dritter.",
+      "titel": "Weltgrösste Wildtierbrücke in Kalifornien eröffnet",
+      "kurz": "Bei Los Angeles ist die weltgrösste Brücke für Wildtiere eingeweiht worden. Der Wallis Annenberg Wildlife Crossing kostete 114 Millionen Dollar.",
       "punkte": [
-        "Es ist Odermatts 55. Sieg im Weltcup, damit zieht er mit Vreni Schneider gleich.",
-        "Die Schweizer Podest-Serie hält an, die Speedsaison startet ganz nach Schweizer Gusto.",
-        "Cyprien Sarrazins Comeback misslingt."
+        "Der Bau dauerte mehr als vier Jahre.",
+        "Das Geld kam unter anderem von Leonardo DiCaprios Stiftung.",
+        "Der Spiegel nennt die Brücke eine Wildbrücke für Pumas."
       ],
-      "einordnung": "Der Saisonstart im Speedbereich verläuft für die Schweiz erfreulich: Der Favorit gewinnt, ein zweiter Schweizer steht auf dem Podest. Odermatt hat mit Vreni Schneider gleichgezogen, einige Rekorde wird er laut Tages-Anzeiger aber nie brechen.",
+      "einordnung": "",
       "zahl": {
-        "wert": "55",
-        "label": "Weltcup-Siege von Marco Odermatt"
+        "wert": "114 Millionen Dollar",
+        "label": "Kosten der Wildtierbrücke"
       },
       "quellen": [
         {
-          "name": "NZZ",
-          "titel": "Marco Odermatt gewinnt die Abfahrt von Beaver Creek",
-          "link": "https://www.nzz.ch/sport/ski-star-odermatt-gewinnt-abfahrt-von-beaver-creek-ld.10083614"
+          "name": "BBC",
+          "titel": "Watch: World's largest wildlife crossing opens in California",
+          "link": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Tages-Anzeiger",
-          "titel": "Triumph in Beaver Creek: Marco Odermatt zieht mit Vreni Schneider gleich – doch einige Rekorde wird er nie brechen",
-          "link": "https://www.tagesanzeiger.ch/marco-odermatt-mit-55-sieg-gleich-gut-wie-vreni-schneider-843962645095"
-        },
-        {
-          "name": "SRF",
-          "titel": "Abfahrt in Beaver Creek – Odermatt siegt, Rogentin Dritter: Schweizer Podest-Serie hält an",
-          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/abfahrt-in-beaver-creek-odermatt-siegt-rogentin-dritter-schweizer-podest-serie-haelt-an"
+          "name": "Spiegel",
+          "titel": "Kalifornien: Weltgrößte Wildbrücke für Pumas in Los Angeles eröffnet",
+          "link": "https://www.spiegel.de/wissenschaft/natur/kalifornien-weltgroesste-wildbruecke-fuer-pumas-in-los-angeles-eroeffnet-a-88031f1c-44ad-47bb-bea4-3ab2eadfe288#ref=rss"
         }
       ],
-      "bestaetigt": 3,
+      "bestaetigt": 2,
       "feed_fehler": {}
     }
   ]
