@@ -1,18 +1,21 @@
 {
-  "stand": "2026-12-06T13:10+00:00",
+  "stand": "2026-12-06T13:55+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
       "titel": "Erste 13. AHV-Rente wird ausbezahlt",
-      "kurz": "Pensionierte erhalten in diesen Tagen erstmals die 13. AHV-Rente. Gleichzeitig wird die Suche nach Geld für die AHV dringlicher.",
+      "kurz": "Pensionierte in der Schweiz erhalten dieser Tage erstmals die 13. AHV-Rente. Gleichzeitig wird die Suche nach Geld für die AHV dringlicher.",
       "punkte": [
-        "SRF hat Pensionierte gefragt, was sie mit dem zusätzlichen Geld machen.",
-        "Die NZZ fragt, ob es etwas bringen würde, wenn reichere Rentner freiwillig auf die Auszahlung verzichten könnten.",
-        "FDP-Co-Präsidentin Susanne Vincenz-Stauffacher zeigt sich offen für diese Idee."
+        "SRF hat nachgefragt, was Pensionierte mit dem zusätzlichen Geld machen.",
+        "Die NZZ fragt, ob es etwas bringen würde, wenn reichere Rentner freiwillig auf die 13. Rente verzichten könnten.",
+        "FDP-Co-Präsidentin Susanne Vincenz-Stauffacher zeigt sich für einen solchen Verzicht offen."
       ],
-      "einordnung": "Für Pensionierte in der Schweiz beginnt die Auszahlung der 13. AHV-Rente. Zugleich läuft die Debatte darüber, wie die AHV finanziert werden soll. Ob ein freiwilliger Verzicht dabei eine Rolle spielen könnte, ist offen.",
-      "zahl": null,
+      "einordnung": "Für viele Pensionierte bedeutet die 13. Rente erstmals eine zusätzliche Auszahlung. Die Finanzierung der AHV bleibt dabei ein offenes Thema. Ob ein freiwilliger Verzicht kommt, lässt sich aus den Texten nicht sagen.",
+      "zahl": {
+        "wert": "13.",
+        "label": "AHV-Rente wird erstmals ausbezahlt"
+      },
       "quellen": [
         {
           "name": "SRF",
@@ -31,17 +34,17 @@
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Mercedes: Mehr Arbeit, dafür Werke gesichert",
-      "kurz": "Mercedes, Betriebsrat und IG Metall haben sich geeinigt. Die 35-Stunden-Woche entfällt vorübergehend, im Gegenzug bleiben die deutschen Werke erhalten.",
+      "titel": "Mercedes einigt sich mit Gewerkschaft",
+      "kurz": "Konzern, Betriebsrat und IG Metall haben sich nach monatelangem Konflikt geeinigt. Die 35-Stunden-Woche gilt befristet nicht mehr, dafür bleiben alle deutschen Werke erhalten.",
       "punkte": [
-        "Statt der 35-Stunden-Woche gilt befristet die 37,5-Stunden-Woche, laut Handelsblatt ohne Lohnausgleich.",
-        "Mercedes sichert den Erhalt aller Werke in Deutschland zu.",
-        "Die Einigung ist befristet. Der Frieden gilt also nur für eine bestimmte Zeit."
+        "Die 35-Stunden-Woche wird zumindest vorübergehend abgeschafft.",
+        "Mercedes-Benz will alle Werke in Deutschland erhalten.",
+        "Die IG Metall gibt damit einen ihrer grössten Erfolge vorübergehend auf."
       ],
       "einordnung": "",
       "zahl": {
-        "wert": "37,5 Stunden",
-        "label": "Wochenarbeitszeit bei Mercedes, befristet und ohne Lohnausgleich"
+        "wert": "35",
+        "label": "Stunden-Woche, befristet abgeschafft"
       },
       "quellen": [
         {
@@ -50,33 +53,28 @@
           "link": "https://www.spiegel.de/wirtschaft/unternehmen/mercedes-schafft-die-35-stunden-woche-befristet-ab-und-schliesst-dafuer-keine-deutschen-werke-a-2f3c5300-7e8d-43ed-a409-51c042c1a8ae#ref=rss"
         },
         {
-          "name": "Handelsblatt",
-          "titel": "Autoindustrie: Tarifeinigung bei Mercedes: 37,5-Stunden-Woche kommt – ohne Lohnausgleich",
-          "link": "https://www.handelsblatt.com/unternehmen/industrie/tarifeinigung-bei-mercedes-kommt-375-stunden-woche-ohne-lohnausgleich/100275302.html"
-        },
-        {
           "name": "NZZ",
           "titel": "MELDUNGEN WIRTSCHAFT - Mercedes-Benz will alle Werke in Deutschland erhalten",
           "link": "https://www.nzz.ch/wirtschaft/wirtschaft-die-neuesten-meldungen-ld.10075772"
         }
       ],
-      "bestaetigt": 3,
+      "bestaetigt": 2,
       "feed_fehler": {}
     },
     {
       "id": "tierwelt",
       "name": "Tierwelt",
-      "titel": "Weltgrösste Wildtierbrücke in Kalifornien eröffnet",
-      "kurz": "Bei Los Angeles ist die weltgrösste Brücke für Wildtiere eingeweiht worden. Der Wallis Annenberg Wildlife Crossing kostete 114 Millionen Dollar.",
+      "titel": "Grösste Wildtierbrücke der Welt eröffnet",
+      "kurz": "Bei Los Angeles ist die weltweit grösste Brücke für Wildtiere eingeweiht worden. Der Bau kostete 114 Millionen Dollar und dauerte mehr als vier Jahre.",
       "punkte": [
-        "Der Bau dauerte mehr als vier Jahre.",
-        "Das Geld kam unter anderem von Leonardo DiCaprios Stiftung.",
-        "Der Spiegel nennt die Brücke eine Wildbrücke für Pumas."
+        "Die Brücke heisst Wallis Annenberg Wildlife Crossing und liegt in der Nähe von Los Angeles.",
+        "Das Geld kam unter anderem von der Stiftung von Leonardo DiCaprio.",
+        "Der Spiegel nennt Pumas als Tiere, für die die Brücke gedacht ist."
       ],
       "einordnung": "",
       "zahl": {
         "wert": "114 Millionen Dollar",
-        "label": "Kosten der Wildtierbrücke"
+        "label": "Baukosten der Wildtierbrücke"
       },
       "quellen": [
         {
@@ -88,6 +86,33 @@
           "name": "Spiegel",
           "titel": "Kalifornien: Weltgrößte Wildbrücke für Pumas in Los Angeles eröffnet",
           "link": "https://www.spiegel.de/wissenschaft/natur/kalifornien-weltgroesste-wildbruecke-fuer-pumas-in-los-angeles-eroeffnet-a-88031f1c-44ad-47bb-bea4-3ab2eadfe288#ref=rss"
+        }
+      ],
+      "bestaetigt": 2,
+      "feed_fehler": {}
+    },
+    {
+      "id": "sport",
+      "name": "Sport",
+      "titel": "Schlumpf läuft Schweizer Marathon-Rekord",
+      "kurz": "Fabienne Schlumpf hat beim Marathon in Valencia einen neuen Schweizer Rekord aufgestellt. Damit hat sie auch die Olympia-Limite geschafft.",
+      "punkte": [
+        "Die Zürcherin Fabienne Schlumpf läuft in Valencia einen neuen Schweizer Rekord.",
+        "Sie erfüllt zudem die Olympia-Limite.",
+        "Auch Matthias Kyburz zeigt ein starkes Rennen, der neue Bestwert bleibt ihm aber verwehrt."
+      ],
+      "einordnung": "",
+      "zahl": null,
+      "quellen": [
+        {
+          "name": "SRF",
+          "titel": "Valencia Marathon – Schlumpf mit Schweizer Rekord und Olympia-Limite",
+          "link": "https://www.srf.ch/sport/leichtathletik/valencia-marathon-schlumpf-mit-schweizer-rekord-und-olympia-limite"
+        },
+        {
+          "name": "Tages-Anzeiger",
+          "titel": "Auch Matthias Kyburz stark: Fabienne Schlumpf pulverisiert den Schweizer Marathon-Rekord",
+          "link": "https://www.tagesanzeiger.ch/fabienne-schlumpf-schweizer-rekord-im-marathon-valencia-454106546617"
         }
       ],
       "bestaetigt": 2,
