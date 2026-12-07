@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-07T14:58+00:00",
+  "stand": "2026-12-07T16:12+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
   "zaehler": {
     "baustellen": 17,
@@ -180,9 +180,9 @@
     },
     {
       "typ": "stau",
-      "ort": "A3 Wettswil – Wollishofen",
-      "was": "stockender Verkehr Ursache: Pannenfahrzeug",
-      "verkehr": "rechter Fahrstreifen gesperrt",
+      "ort": "A3 Brunau – Wiedikon",
+      "was": "stockender Verkehr Ursache: Verkehrsüberlastung",
+      "verkehr": "",
       "von": "2026-12-07",
       "bis": null,
       "neu": false,
@@ -191,7 +191,7 @@
     {
       "typ": "stau",
       "ort": "A3 Bilten – Reichenburg",
-      "was": "stockender Verkehr Ursache: Verkehrsüberlastung",
+      "was": "Stau Ursache: Verkehrsüberlastung",
       "verkehr": "",
       "von": "2026-12-07",
       "bis": null,
@@ -208,7 +208,7 @@
     "astra": {
       "ok": true,
       "anzahl": 10,
-      "info": "440 Meldungen CH, 33 auf der A3, 10 auf eurer Strecke"
+      "info": "457 Meldungen CH, 37 auf der A3, 10 auf eurer Strecke"
     }
   }
 }

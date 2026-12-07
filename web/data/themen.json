@@ -1,43 +1,6 @@
 {
-  "stand": "2026-12-07T14:58+00:00",
+  "stand": "2026-12-07T16:12+00:00",
   "themen": [
-    {
-      "id": "wirtschaft_global",
-      "name": "Wirtschaft global",
-      "titel": "Tesla und SpaceX beenden Fusionsgespräche",
-      "kurz": "Die Gespräche über einen Zusammenschluss von Tesla und SpaceX sind gescheitert. Laut einer Börsenmitteilung konnten sich die Unterhändler beider Unternehmen nicht einigen.",
-      "punkte": [
-        "Die Fusion wäre eine der grössten der Geschichte gewesen.",
-        "Uneinig war man sich laut FT unter anderem bei der Bewertung.",
-        "Spiegel schreibt, die Fusion sei vorerst vom Tisch."
-      ],
-      "einordnung": "",
-      "zahl": null,
-      "quellen": [
-        {
-          "name": "BBC",
-          "titel": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-          "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "FT",
-          "titel": "Tesla and SpaceX end talks over blockbuster merger",
-          "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1"
-        },
-        {
-          "name": "NZZ",
-          "titel": "Musks Pläne sind gescheitert: Tesla bricht die Fusionsgespräche mit SpaceX ab",
-          "link": "https://www.nzz.ch/wirtschaft/musks-plaene-sind-gescheitert-tesla-bricht-die-fusionsgespraeche-mit-spacex-ab-ld.10085451"
-        },
-        {
-          "name": "Spiegel",
-          "titel": "Elon Musk: Tesla und SpaceX beenden Fusionsgespräche",
-          "link": "https://www.spiegel.de/wirtschaft/tesla-und-spacex-beenden-fusionsgespraeche-a-48dfc1b2-c250-4e26-88d4-e9f7bbd59b4e#ref=rss"
-        }
-      ],
-      "bestaetigt": 4,
-      "feed_fehler": {}
-    },
     {
       "id": "tierwelt",
       "name": "Tierwelt",
@@ -55,35 +18,6 @@
         }
       ],
       "bestaetigt": 0,
-      "feed_fehler": {}
-    },
-    {
-      "id": "sport",
-      "name": "Sport",
-      "titel": "Odermatt holt Weltcup-Rekord für die Schweiz",
-      "kurz": "Marco Odermatt hat den Riesenslalom in Beaver Creek gewonnen. Es ist sein 56. Weltcupsieg, damit ist er alleiniger Schweizer Rekordhalter.",
-      "punkte": [
-        "Zuvor hatte er in Beaver Creek die Abfahrt gewonnen und im Super-G Rang zwei belegt.",
-        "Innert 72 Stunden stand er in den USA zum dritten Mal auf dem Podest."
-      ],
-      "einordnung": "Kein anderer Schweizer hat mehr Weltcupsiege als Odermatt. Er steht in Beaver Creek nach drei Rennen dreimal auf dem Podest.",
-      "zahl": {
-        "wert": "56",
-        "label": "Weltcupsiege von Marco Odermatt"
-      },
-      "quellen": [
-        {
-          "name": "NZZ",
-          "titel": "Marco Odermatt gewinnt den Riesenslalom von Beaver Creek und ist damit alleiniger Schweizer Rekordhalter in Sachen Weltcup-Siege",
-          "link": "https://www.nzz.ch/sport/marco-odermatt-gewinnt-den-riesenslalom-von-beaver-creek-meillard-wird-dritter-ld.10084923"
-        },
-        {
-          "name": "SRF",
-          "titel": "Riesenslalom in Beaver Creek – Odermatt schlägt im «Riesen» zurück und holt den 56. Weltcupsieg",
-          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-beaver-creek-odermatt-schlaegt-im-riesen-zurueck-und-holt-den-56-weltcupsieg"
-        }
-      ],
-      "bestaetigt": 2,
       "feed_fehler": {}
     }
   ]
