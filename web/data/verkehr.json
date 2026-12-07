@@ -1,10 +1,10 @@
 {
-  "stand": "2026-12-06T13:55+00:00",
+  "stand": "2026-12-07T14:58+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
   "zaehler": {
-    "baustellen": 18,
+    "baustellen": 17,
     "sperrungen": 0,
-    "staus": 1,
+    "staus": 2,
     "neu": 0
   },
   "meldungen": [
@@ -179,21 +179,21 @@
       "quelle": "ASTRA / Viasuisse"
     },
     {
-      "typ": "baustelle",
-      "ort": "A3 Raststätte Herrlisberg – Wädenswil",
-      "was": "Baustelle, 0.6 km",
-      "verkehr": "auf einen Fahrstreifen verengt",
-      "von": "2026-12-04",
+      "typ": "stau",
+      "ort": "A3 Wettswil – Wollishofen",
+      "was": "stockender Verkehr Ursache: Pannenfahrzeug",
+      "verkehr": "rechter Fahrstreifen gesperrt",
+      "von": "2026-12-07",
       "bis": null,
       "neu": false,
       "quelle": "ASTRA / Viasuisse"
     },
     {
       "typ": "stau",
-      "ort": "A3 Brunau – Wiedikon",
+      "ort": "A3 Bilten – Reichenburg",
       "was": "stockender Verkehr Ursache: Verkehrsüberlastung",
       "verkehr": "",
-      "von": "2026-12-06",
+      "von": "2026-12-07",
       "bis": null,
       "neu": false,
       "quelle": "ASTRA / Viasuisse"
@@ -208,7 +208,7 @@
     "astra": {
       "ok": true,
       "anzahl": 10,
-      "info": "500 Meldungen CH, 33 auf der A3, 10 auf eurer Strecke"
+      "info": "440 Meldungen CH, 33 auf der A3, 10 auf eurer Strecke"
     }
   }
 }

@@ -1,118 +1,86 @@
 {
-  "stand": "2026-12-06T13:55+00:00",
+  "stand": "2026-12-07T14:58+00:00",
   "themen": [
-    {
-      "id": "wirtschaft_ch",
-      "name": "Wirtschaft Schweiz",
-      "titel": "Erste 13. AHV-Rente wird ausbezahlt",
-      "kurz": "Pensionierte in der Schweiz erhalten dieser Tage erstmals die 13. AHV-Rente. Gleichzeitig wird die Suche nach Geld für die AHV dringlicher.",
-      "punkte": [
-        "SRF hat nachgefragt, was Pensionierte mit dem zusätzlichen Geld machen.",
-        "Die NZZ fragt, ob es etwas bringen würde, wenn reichere Rentner freiwillig auf die 13. Rente verzichten könnten.",
-        "FDP-Co-Präsidentin Susanne Vincenz-Stauffacher zeigt sich für einen solchen Verzicht offen."
-      ],
-      "einordnung": "Für viele Pensionierte bedeutet die 13. Rente erstmals eine zusätzliche Auszahlung. Die Finanzierung der AHV bleibt dabei ein offenes Thema. Ob ein freiwilliger Verzicht kommt, lässt sich aus den Texten nicht sagen.",
-      "zahl": {
-        "wert": "13.",
-        "label": "AHV-Rente wird erstmals ausbezahlt"
-      },
-      "quellen": [
-        {
-          "name": "SRF",
-          "titel": "Erstmalige Auszahlung – 13. AHV: Was tun mit dem unverhofften Geldsegen?",
-          "link": "https://www.srf.ch/news/schweiz/erstmalige-auszahlung-13-ahv-was-tun-mit-dem-unverhofften-geldsegen"
-        },
-        {
-          "name": "NZZ",
-          "titel": "Trotz Finanzloch: Jetzt erhalten die ersten Pensionierten die 13. AHV-Rente. Was, wenn sie freiwillig darauf verzichten würden?",
-          "link": "https://www.nzz.ch/schweiz/trotz-finanzloch-nun-erhalten-die-ersten-pensionierten-die-13-ahv-rente-was-wenn-sie-freiwillig-darauf-verzichten-wuerden-ld.10082281"
-        }
-      ],
-      "bestaetigt": 2,
-      "feed_fehler": {}
-    },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Mercedes einigt sich mit Gewerkschaft",
-      "kurz": "Konzern, Betriebsrat und IG Metall haben sich nach monatelangem Konflikt geeinigt. Die 35-Stunden-Woche gilt befristet nicht mehr, dafür bleiben alle deutschen Werke erhalten.",
+      "titel": "Tesla und SpaceX beenden Fusionsgespräche",
+      "kurz": "Die Gespräche über einen Zusammenschluss von Tesla und SpaceX sind gescheitert. Laut einer Börsenmitteilung konnten sich die Unterhändler beider Unternehmen nicht einigen.",
       "punkte": [
-        "Die 35-Stunden-Woche wird zumindest vorübergehend abgeschafft.",
-        "Mercedes-Benz will alle Werke in Deutschland erhalten.",
-        "Die IG Metall gibt damit einen ihrer grössten Erfolge vorübergehend auf."
-      ],
-      "einordnung": "",
-      "zahl": {
-        "wert": "35",
-        "label": "Stunden-Woche, befristet abgeschafft"
-      },
-      "quellen": [
-        {
-          "name": "Spiegel",
-          "titel": "Mercedes schafft 35-Stunden-Woche befristet ab und schließt dafür keine deutschen Werke",
-          "link": "https://www.spiegel.de/wirtschaft/unternehmen/mercedes-schafft-die-35-stunden-woche-befristet-ab-und-schliesst-dafuer-keine-deutschen-werke-a-2f3c5300-7e8d-43ed-a409-51c042c1a8ae#ref=rss"
-        },
-        {
-          "name": "NZZ",
-          "titel": "MELDUNGEN WIRTSCHAFT - Mercedes-Benz will alle Werke in Deutschland erhalten",
-          "link": "https://www.nzz.ch/wirtschaft/wirtschaft-die-neuesten-meldungen-ld.10075772"
-        }
-      ],
-      "bestaetigt": 2,
-      "feed_fehler": {}
-    },
-    {
-      "id": "tierwelt",
-      "name": "Tierwelt",
-      "titel": "Grösste Wildtierbrücke der Welt eröffnet",
-      "kurz": "Bei Los Angeles ist die weltweit grösste Brücke für Wildtiere eingeweiht worden. Der Bau kostete 114 Millionen Dollar und dauerte mehr als vier Jahre.",
-      "punkte": [
-        "Die Brücke heisst Wallis Annenberg Wildlife Crossing und liegt in der Nähe von Los Angeles.",
-        "Das Geld kam unter anderem von der Stiftung von Leonardo DiCaprio.",
-        "Der Spiegel nennt Pumas als Tiere, für die die Brücke gedacht ist."
-      ],
-      "einordnung": "",
-      "zahl": {
-        "wert": "114 Millionen Dollar",
-        "label": "Baukosten der Wildtierbrücke"
-      },
-      "quellen": [
-        {
-          "name": "BBC",
-          "titel": "Watch: World's largest wildlife crossing opens in California",
-          "link": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Spiegel",
-          "titel": "Kalifornien: Weltgrößte Wildbrücke für Pumas in Los Angeles eröffnet",
-          "link": "https://www.spiegel.de/wissenschaft/natur/kalifornien-weltgroesste-wildbruecke-fuer-pumas-in-los-angeles-eroeffnet-a-88031f1c-44ad-47bb-bea4-3ab2eadfe288#ref=rss"
-        }
-      ],
-      "bestaetigt": 2,
-      "feed_fehler": {}
-    },
-    {
-      "id": "sport",
-      "name": "Sport",
-      "titel": "Schlumpf läuft Schweizer Marathon-Rekord",
-      "kurz": "Fabienne Schlumpf hat beim Marathon in Valencia einen neuen Schweizer Rekord aufgestellt. Damit hat sie auch die Olympia-Limite geschafft.",
-      "punkte": [
-        "Die Zürcherin Fabienne Schlumpf läuft in Valencia einen neuen Schweizer Rekord.",
-        "Sie erfüllt zudem die Olympia-Limite.",
-        "Auch Matthias Kyburz zeigt ein starkes Rennen, der neue Bestwert bleibt ihm aber verwehrt."
+        "Die Fusion wäre eine der grössten der Geschichte gewesen.",
+        "Uneinig war man sich laut FT unter anderem bei der Bewertung.",
+        "Spiegel schreibt, die Fusion sei vorerst vom Tisch."
       ],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
-          "name": "SRF",
-          "titel": "Valencia Marathon – Schlumpf mit Schweizer Rekord und Olympia-Limite",
-          "link": "https://www.srf.ch/sport/leichtathletik/valencia-marathon-schlumpf-mit-schweizer-rekord-und-olympia-limite"
+          "name": "BBC",
+          "titel": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Tages-Anzeiger",
-          "titel": "Auch Matthias Kyburz stark: Fabienne Schlumpf pulverisiert den Schweizer Marathon-Rekord",
-          "link": "https://www.tagesanzeiger.ch/fabienne-schlumpf-schweizer-rekord-im-marathon-valencia-454106546617"
+          "name": "FT",
+          "titel": "Tesla and SpaceX end talks over blockbuster merger",
+          "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1"
+        },
+        {
+          "name": "NZZ",
+          "titel": "Musks Pläne sind gescheitert: Tesla bricht die Fusionsgespräche mit SpaceX ab",
+          "link": "https://www.nzz.ch/wirtschaft/musks-plaene-sind-gescheitert-tesla-bricht-die-fusionsgespraeche-mit-spacex-ab-ld.10085451"
+        },
+        {
+          "name": "Spiegel",
+          "titel": "Elon Musk: Tesla und SpaceX beenden Fusionsgespräche",
+          "link": "https://www.spiegel.de/wirtschaft/tesla-und-spacex-beenden-fusionsgespraeche-a-48dfc1b2-c250-4e26-88d4-e9f7bbd59b4e#ref=rss"
+        }
+      ],
+      "bestaetigt": 4,
+      "feed_fehler": {}
+    },
+    {
+      "id": "tierwelt",
+      "name": "Tierwelt",
+      "fakt": true,
+      "titel": "Schnecken haben Tausende Zähne",
+      "kurz": "Auf ihrer Raspelzunge sitzen bei vielen Schneckenarten Tausende winzige Zähnchen, mit denen sie Pflanzen abraspeln.",
+      "punkte": [],
+      "einordnung": "",
+      "zahl": null,
+      "quellen": [
+        {
+          "name": "Wikipedia",
+          "titel": "Radula",
+          "link": "https://de.wikipedia.org/w/index.php?search=Radula"
+        }
+      ],
+      "bestaetigt": 0,
+      "feed_fehler": {}
+    },
+    {
+      "id": "sport",
+      "name": "Sport",
+      "titel": "Odermatt holt Weltcup-Rekord für die Schweiz",
+      "kurz": "Marco Odermatt hat den Riesenslalom in Beaver Creek gewonnen. Es ist sein 56. Weltcupsieg, damit ist er alleiniger Schweizer Rekordhalter.",
+      "punkte": [
+        "Zuvor hatte er in Beaver Creek die Abfahrt gewonnen und im Super-G Rang zwei belegt.",
+        "Innert 72 Stunden stand er in den USA zum dritten Mal auf dem Podest."
+      ],
+      "einordnung": "Kein anderer Schweizer hat mehr Weltcupsiege als Odermatt. Er steht in Beaver Creek nach drei Rennen dreimal auf dem Podest.",
+      "zahl": {
+        "wert": "56",
+        "label": "Weltcupsiege von Marco Odermatt"
+      },
+      "quellen": [
+        {
+          "name": "NZZ",
+          "titel": "Marco Odermatt gewinnt den Riesenslalom von Beaver Creek und ist damit alleiniger Schweizer Rekordhalter in Sachen Weltcup-Siege",
+          "link": "https://www.nzz.ch/sport/marco-odermatt-gewinnt-den-riesenslalom-von-beaver-creek-meillard-wird-dritter-ld.10084923"
+        },
+        {
+          "name": "SRF",
+          "titel": "Riesenslalom in Beaver Creek – Odermatt schlägt im «Riesen» zurück und holt den 56. Weltcupsieg",
+          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-beaver-creek-odermatt-schlaegt-im-riesen-zurueck-und-holt-den-56-weltcupsieg"
         }
       ],
       "bestaetigt": 2,
