@@ -1,20 +1,96 @@
 {
-  "stand": "2026-12-07T16:12+00:00",
+  "stand": "2026-12-08T15:21+00:00",
   "themen": [
+    {
+      "id": "wirtschaft_ch",
+      "name": "Wirtschaft Schweiz",
+      "titel": "Schweiz und Grossbritannien unterzeichnen Freihandelsabkommen",
+      "kurz": "Bundespräsident Guy Parmelin und der britische Premierminister Andy Burnham haben am Montag in London ein modernisiertes Freihandelsabkommen unterzeichnet. Es soll Schweizer Firmen den Zugang zum britischen Markt erleichtern.",
+      "punkte": [
+        "Unterzeichnung am Montag in London",
+        "Besserer Zugang zum britischen Markt",
+        "Mehr Rechtssicherheit bei Dienstleistungen, Mobilität und digitalem Handel"
+      ],
+      "einordnung": "Für Schweizer Firmen, die nach Grossbritannien liefern oder dort Dienstleistungen anbieten, soll der Marktzugang einfacher und planbarer werden. Laut Bund stärkt das Abkommen die Rechtssicherheit. Wie sich das konkret auswirkt, geht aus den Texten nicht hervor.",
+      "zahl": null,
+      "quellen": [
+        {
+          "name": "SRF",
+          "titel": "Downingstreet London – Parmelin trifft Burnham und unterzeichnet Freihandelsabkommen",
+          "link": "https://www.srf.ch/news/schweiz/downingstreet-london-parmelin-trifft-burnham-und-unterzeichnet-freihandelsabkommen"
+        },
+        {
+          "name": "NZZ",
+          "titel": "Die Schweiz und Grossbritannien trotzen dem Trend zum Protektionismus – und setzen auf Freihandel",
+          "link": "https://www.nzz.ch/wirtschaft/die-schweiz-und-grossbritannien-widersetzen-sich-dem-trend-zum-protektionismus-ld.10082934"
+        }
+      ],
+      "bestaetigt": 2,
+      "feed_fehler": {}
+    },
+    {
+      "id": "wirtschaft_global",
+      "name": "Wirtschaft global",
+      "titel": "Audi plant weiteren Stellenabbau",
+      "kurz": "Audi will laut IG Metall bis zu 12 500 weitere Stellen streichen. Die verbleibenden Beschäftigten sollen bis zu 20 Prozent weniger arbeiten und entsprechend weniger verdienen.",
+      "punkte": [
+        "Der Volkswagen-Konzern will bis 2030 weitere 50 000 Stellen abbauen.",
+        "Audi gerät laut Spiegel tiefer in die Krise.",
+        "Für das Audi-Werk Neckarsulm gibt es laut NZZ neue Hoffnung."
+      ],
+      "einordnung": "",
+      "zahl": {
+        "wert": "12 500",
+        "label": "Stellen will Audi laut IG Metall streichen"
+      },
+      "quellen": [
+        {
+          "name": "NZZ",
+          "titel": "DIE NEUESTEN ENTWICKLUNGEN - Krise bei Volkswagen: Neue Hoffnung für das Werk der VW-Tochter Audi in Neckarsulm +++ Audi will laut IG Metall bis zu 12 500 Stellen streichen",
+          "link": "https://www.nzz.ch/wirtschaft/umbruch-bei-vw-was-in-den-kommenden-tagen-zu-erwarten-ist-ld.10020783"
+        },
+        {
+          "name": "Spiegel",
+          "titel": "Audi will weitere 12.500 Jobs streichen",
+          "link": "https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen-a-d502e9cb-39ef-4263-bbf6-d912dc1cb974#ref=rss"
+        }
+      ],
+      "bestaetigt": 2,
+      "feed_fehler": {}
+    },
     {
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Schnecken haben Tausende Zähne",
-      "kurz": "Auf ihrer Raspelzunge sitzen bei vielen Schneckenarten Tausende winzige Zähnchen, mit denen sie Pflanzen abraspeln.",
+      "titel": "Krähen vergessen kein Gesicht",
+      "kurz": "Krähen können sich menschliche Gesichter über Jahre merken und warnen sogar Artgenossen vor Menschen, die ihnen etwas getan haben.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Radula",
-          "link": "https://de.wikipedia.org/w/index.php?search=Radula"
+          "titel": "Krähen",
+          "link": "https://de.wikipedia.org/w/index.php?search=Kr%C3%A4hen"
+        }
+      ],
+      "bestaetigt": 0,
+      "feed_fehler": {}
+    },
+    {
+      "id": "sport",
+      "name": "Sport",
+      "fakt": true,
+      "titel": "Die Fussball-WM war schon in der Schweiz",
+      "kurz": "1954 fand die Fussball-WM in der Schweiz statt. Deutschland gewann im Final in Bern gegen Ungarn, das «Wunder von Bern».",
+      "punkte": [],
+      "einordnung": "",
+      "zahl": null,
+      "quellen": [
+        {
+          "name": "Wikipedia",
+          "titel": "Fussball-Weltmeisterschaft 1954",
+          "link": "https://de.wikipedia.org/w/index.php?search=Fussball-Weltmeisterschaft%201954"
         }
       ],
       "bestaetigt": 0,

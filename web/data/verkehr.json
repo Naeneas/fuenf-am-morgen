@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-07T16:12+00:00",
+  "stand": "2026-12-08T15:21+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
   "zaehler": {
     "baustellen": 17,
@@ -183,17 +183,17 @@
       "ort": "A3 Brunau – Wiedikon",
       "was": "stockender Verkehr Ursache: Verkehrsüberlastung",
       "verkehr": "",
-      "von": "2026-12-07",
+      "von": "2026-12-08",
       "bis": null,
       "neu": false,
       "quelle": "ASTRA / Viasuisse"
     },
     {
       "typ": "stau",
-      "ort": "A3 Bilten – Reichenburg",
-      "was": "Stau Ursache: Verkehrsüberlastung",
+      "ort": "A3 Brunau – Zürich-Süd",
+      "was": "stockender Verkehr Ursache: Verkehrsüberlastung",
       "verkehr": "",
-      "von": "2026-12-07",
+      "von": "2026-12-08",
       "bis": null,
       "neu": false,
       "quelle": "ASTRA / Viasuisse"
@@ -208,7 +208,7 @@
     "astra": {
       "ok": true,
       "anzahl": 10,
-      "info": "457 Meldungen CH, 37 auf der A3, 10 auf eurer Strecke"
+      "info": "442 Meldungen CH, 32 auf der A3, 10 auf eurer Strecke"
     }
   }
 }
