@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-09T17:47+00:00",
+  "stand": "2026-12-09T18:22+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
@@ -17,18 +17,15 @@
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Fed-Entscheid: Märkte warten ab",
-      "kurz": "Die US-Notenbank Fed entscheidet über die Zinsen. Laut BBC wird eine Erhöhung erwartet, obwohl Trump eine Senkung fordert. Die Börsen warten ab.",
+      "titel": "US-Notenbank dürfte Leitzins erhöhen",
+      "kurz": "Die US-Notenbank Fed wird laut BBC und FT voraussichtlich die Zinsen anheben. Gleichzeitig fordert Donald Trump weiterhin tiefere Zinsen.",
       "punkte": [
-        "Die Zinsentscheide der Fed wirken sich laut BBC auf Hypotheken und Autokredite aus.",
-        "US-Börsen schwanken zwischen kleinen Gewinnen und Verlusten. Anleger warten auch auf den verspäteten Quartalsbericht von Nvidia.",
-        "Der Dax schliesst im Plus und kratzt an der 26.000-Punkte-Marke. Noch wichtiger als der Entscheid selbst ist laut Handelsblatt der Zinsausblick der Fed fürs nächste Jahr."
+        "Die Fed berät aktuell über ihre Geldpolitik.",
+        "Trump verstärkt seine Forderung nach tieferen Kreditkosten.",
+        "Zinsentscheide der Fed wirken sich laut BBC auf Hypotheken und Autokredite aus."
       ],
       "einordnung": "",
-      "zahl": {
-        "wert": "26.000",
-        "label": "Punkte-Marke, an der der Dax kratzt"
-      },
+      "zahl": null,
       "quellen": [
         {
           "name": "BBC",
@@ -37,16 +34,11 @@
         },
         {
           "name": "FT",
-          "titel": "US stocks waver ahead of Fed decision",
-          "link": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1"
-        },
-        {
-          "name": "Handelsblatt",
-          "titel": "Dax aktuell: Dax schließt im Plus – und kratzt an 26.000-Punkte-Marke",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-und-kratzt-an-26.000-punkte-marke/100276239.html"
+          "titel": "Fed expected to raise interest rates",
+          "link": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1"
         }
       ],
-      "bestaetigt": 3,
+      "bestaetigt": 2,
       "feed_fehler": {}
     },
     {
