@@ -1,47 +1,68 @@
 {
-  "stand": "2026-12-08T15:53+00:00",
+  "stand": "2026-12-09T17:47+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Schweiz und Grossbritannien unterzeichnen Freihandelsabkommen",
-      "kurz": "Bundespräsident Guy Parmelin und der britische Premierminister Andy Burnham haben am Montag in London ein modernisiertes Freihandelsabkommen unterzeichnet. Es verbessert den Zugang zum britischen Markt.",
-      "punkte": [
-        "Unterzeichnung am Montag in London, Treffen an der Downingstreet",
-        "Besserer Zugang zum britischen Markt für Schweizer Firmen",
-        "Mehr Rechtssicherheit bei Dienstleistungen, Mobilität und digitalem Handel"
-      ],
-      "einordnung": "Für Schweizer Firmen, die nach Grossbritannien liefern oder dort Dienstleistungen anbieten, werden die Rahmenbedingungen verlässlicher. Wie sich das konkret auswirkt, geht aus den Texten nicht hervor.",
+      "leer": true,
+      "titel": "Heute nichts doppelt Bestätigtes",
+      "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
+      "punkte": [],
+      "einordnung": "",
       "zahl": null,
+      "quellen": [],
+      "bestaetigt": 0,
+      "feed_fehler": {}
+    },
+    {
+      "id": "wirtschaft_global",
+      "name": "Wirtschaft global",
+      "titel": "Fed-Entscheid: Märkte warten ab",
+      "kurz": "Die US-Notenbank Fed entscheidet über die Zinsen. Laut BBC wird eine Erhöhung erwartet, obwohl Trump eine Senkung fordert. Die Börsen warten ab.",
+      "punkte": [
+        "Die Zinsentscheide der Fed wirken sich laut BBC auf Hypotheken und Autokredite aus.",
+        "US-Börsen schwanken zwischen kleinen Gewinnen und Verlusten. Anleger warten auch auf den verspäteten Quartalsbericht von Nvidia.",
+        "Der Dax schliesst im Plus und kratzt an der 26.000-Punkte-Marke. Noch wichtiger als der Entscheid selbst ist laut Handelsblatt der Zinsausblick der Fed fürs nächste Jahr."
+      ],
+      "einordnung": "",
+      "zahl": {
+        "wert": "26.000",
+        "label": "Punkte-Marke, an der der Dax kratzt"
+      },
       "quellen": [
         {
-          "name": "SRF",
-          "titel": "Downingstreet London – Parmelin trifft Burnham und unterzeichnet Freihandelsabkommen",
-          "link": "https://www.srf.ch/news/schweiz/downingstreet-london-parmelin-trifft-burnham-und-unterzeichnet-freihandelsabkommen"
+          "name": "BBC",
+          "titel": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+          "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "NZZ",
-          "titel": "Die Schweiz und Grossbritannien trotzen dem Trend zum Protektionismus – und setzen auf Freihandel",
-          "link": "https://www.nzz.ch/wirtschaft/die-schweiz-und-grossbritannien-widersetzen-sich-dem-trend-zum-protektionismus-ld.10082934"
+          "name": "FT",
+          "titel": "US stocks waver ahead of Fed decision",
+          "link": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Dax aktuell: Dax schließt im Plus – und kratzt an 26.000-Punkte-Marke",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-und-kratzt-an-26.000-punkte-marke/100276239.html"
         }
       ],
-      "bestaetigt": 2,
+      "bestaetigt": 3,
       "feed_fehler": {}
     },
     {
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Krähen vergessen kein Gesicht",
-      "kurz": "Krähen können sich menschliche Gesichter über Jahre merken und warnen sogar Artgenossen vor Menschen, die ihnen etwas getan haben.",
+      "titel": "Delfine schlafen mit halbem Hirn",
+      "kurz": "Delfine lassen beim Schlafen jeweils eine Hirnhälfte ruhen. Die andere bleibt wach, damit sie atmen und auf Gefahren achten können.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Krähen",
-          "link": "https://de.wikipedia.org/w/index.php?search=Kr%C3%A4hen"
+          "titel": "Delfine",
+          "link": "https://de.wikipedia.org/w/index.php?search=Delfine"
         }
       ],
       "bestaetigt": 0,
@@ -51,16 +72,16 @@
       "id": "sport",
       "name": "Sport",
       "fakt": true,
-      "titel": "Die Fussball-WM war schon in der Schweiz",
-      "kurz": "1954 fand die Fussball-WM in der Schweiz statt. Deutschland gewann im Final in Bern gegen Ungarn, das «Wunder von Bern».",
+      "titel": "Die längste Abfahrt im Weltcup",
+      "kurz": "Die Lauberhorn-Abfahrt in Wengen ist mit rund 4,4 Kilometern die längste Strecke im Ski-Weltcup.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Fussball-Weltmeisterschaft 1954",
-          "link": "https://de.wikipedia.org/w/index.php?search=Fussball-Weltmeisterschaft%201954"
+          "titel": "Lauberhornrennen",
+          "link": "https://de.wikipedia.org/w/index.php?search=Lauberhornrennen"
         }
       ],
       "bestaetigt": 0,

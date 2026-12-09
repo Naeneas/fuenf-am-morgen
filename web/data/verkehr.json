@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-08T15:53+00:00",
+  "stand": "2026-12-09T17:47+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
   "zaehler": {
-    "baustellen": 17,
+    "baustellen": 13,
     "sperrungen": 0,
     "staus": 2,
     "neu": 0
@@ -34,36 +34,6 @@
       "was": "Werkleitungsarbeiten (Wasser, Fernwärme, EKZ) Stadt Wädenswil.",
       "verkehr": "Verkehrsführung mit Einbahnverkehr und Lichtsignalanlage. Teilweise Verkehrsdienst. Bauweise in Etappen.",
       "von": "2026-06-01",
-      "bis": "2026-12-18",
-      "neu": false,
-      "quelle": "Kanton Zürich"
-    },
-    {
-      "typ": "baustelle",
-      "ort": "Schönenberg, Hirzelstrasse, Wädenswil",
-      "was": "Neubau Bushaltestelle, Neubad, TBA Zürich, ",
-      "verkehr": "Verkehrsführung mit Lichtsignalanlage.",
-      "von": "2026-09-21",
-      "bis": "2026-12-18",
-      "neu": false,
-      "quelle": "Kanton Zürich"
-    },
-    {
-      "typ": "baustelle",
-      "ort": "Schönenberg, Hirzelstrasse BHST Aesch, Wädenswil",
-      "was": "Neubau Bushaltestelle Aesch, TBA Zürich",
-      "verkehr": "Verkehrsführung mit Lichtsignalanlage.",
-      "von": "2026-09-21",
-      "bis": "2026-12-18",
-      "neu": false,
-      "quelle": "Kanton Zürich"
-    },
-    {
-      "typ": "baustelle",
-      "ort": "Schönenberg, Hirzelstrasse, BHST Müsli, Wädenswil",
-      "was": "Neubau Bushaltestelle Müsli, TBA Zürich",
-      "verkehr": "Verkehrsführung mit Lichtsignalanlage.",
-      "von": "2026-09-21",
       "bis": "2026-12-18",
       "neu": false,
       "quelle": "Kanton Zürich"
@@ -150,16 +120,6 @@
     },
     {
       "typ": "baustelle",
-      "ort": "Seestrasse Höhe Rothus, Wädenswil",
-      "was": "Kranarbeiten an der Fussgänger Passerelle. Verengung der Fahrspur und Nachtarbeiten mit Einspuriger Verkehrsführung.\nStadt Wädenswil",
-      "verkehr": "Verkehrsführung mit Verkehrsdienst.",
-      "von": "2026-11-23",
-      "bis": "2026-12-11",
-      "neu": false,
-      "quelle": "Kanton Zürich"
-    },
-    {
-      "typ": "baustelle",
       "ort": "A3 Horgen – Wädenswil",
       "was": "Baustelle, 0.5 km",
       "verkehr": "auf einen Fahrstreifen verengt",
@@ -181,19 +141,19 @@
     {
       "typ": "stau",
       "ort": "A3 Brunau – Wiedikon",
-      "was": "stockender Verkehr Ursache: Verkehrsüberlastung",
+      "was": "Stau Ursache: Verkehrsüberlastung",
       "verkehr": "",
-      "von": "2026-12-08",
+      "von": "2026-12-09",
       "bis": null,
       "neu": false,
       "quelle": "ASTRA / Viasuisse"
     },
     {
       "typ": "stau",
-      "ort": "A3 Brunau – Zürich-Süd",
+      "ort": "A3 Pfäffikon – Wollerau",
       "was": "stockender Verkehr Ursache: Verkehrsüberlastung",
       "verkehr": "",
-      "von": "2026-12-08",
+      "von": "2026-12-09",
       "bis": null,
       "neu": false,
       "quelle": "ASTRA / Viasuisse"
@@ -202,13 +162,13 @@
   "quellen": {
     "zh": {
       "ok": true,
-      "anzahl": 9,
+      "anzahl": 5,
       "info": "ms:ogd-0028_giszhpub_tba_str_baustellen_f"
     },
     "astra": {
       "ok": true,
       "anzahl": 10,
-      "info": "456 Meldungen CH, 32 auf der A3, 10 auf eurer Strecke"
+      "info": "453 Meldungen CH, 34 auf der A3, 10 auf eurer Strecke"
     }
   }
 }
