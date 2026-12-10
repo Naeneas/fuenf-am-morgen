@@ -1,18 +1,21 @@
 {
-  "stand": "2026-12-10T19:28+00:00",
+  "stand": "2026-12-10T20:09+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "SNB belässt Leitzins unverändert",
-      "kurz": "Die Schweizerische Nationalbank hat am Donnerstag die Leitzinsen unverändert gelassen. Die aktuelle Inflationsrate macht laut SNB keine Erhöhung nötig.",
+      "titel": "SNB belässt Leitzins bei null Prozent",
+      "kurz": "Die Schweizerische Nationalbank hat die Leitzinsen bei der geldpolitischen Lagebeurteilung unverändert gelassen. Der Leitzins bleibt damit bei 0 Prozent.",
       "punkte": [
-        "Die SNB hält bei ihrer geldpolitischen Lagebeurteilung am Nullzins fest.",
-        "Die Inflation wird weiter beobachtet.",
+        "Die aktuelle Inflationsrate macht laut SNB keine Zinserhöhung nötig.",
+        "Die SNB will die Inflation weiter beobachten.",
         "Einige Beobachter sehen darin eine verpasste Chance zur Normalisierung."
       ],
       "einordnung": "",
-      "zahl": null,
+      "zahl": {
+        "wert": "0 Prozent",
+        "label": "Leitzins der SNB"
+      },
       "quellen": [
         {
           "name": "SRF",
@@ -23,25 +26,30 @@
           "name": "NZZ",
           "titel": "Die SNB bleibt sich treu und hält an den Nullzinsen fest",
           "link": "https://www.nzz.ch/wirtschaft/die-snb-bleibt-sich-treu-und-haelt-unveraendert-an-den-nullzinsen-fest-ld.10082412"
+        },
+        {
+          "name": "Tages-Anzeiger",
+          "titel": "10. Dezember 2026: Das Wichtigste des Tages",
+          "link": "https://www.tagesanzeiger.ch/cyberangriff-laederach-nestle-und-abacus-gehackt-819476818372"
         }
       ],
-      "bestaetigt": 2,
+      "bestaetigt": 3,
       "feed_fehler": {}
     },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Fed erhöht Leitzins trotz Trumps Kritik",
-      "kurz": "Die US-Notenbank hat den Leitzins um 0,25 Prozentpunkte angehoben. Sie begründet das mit der weiterhin hohen Inflation und stellt weitere Erhöhungen in Aussicht.",
+      "titel": "Fed erhöht Zinsen trotz Trumps Druck",
+      "kurz": "Die US-Notenbank hat den Leitzins erhöht und stellt für das kommende Jahr weitere Erhöhungen in Aussicht. US-Präsident Trump hatte zuvor eine Senkung gefordert.",
       "punkte": [
-        "Präsident Trump hatte höhere Zinsen kurz vorher als «very unfair» bezeichnet. Tiefere Zinsen würden dem Staat helfen, Schulden abzubauen.",
-        "Die Fed unter Chef Kevin Warsh bleibt bei ihrem Kurs. Laut BBC sind 2027 weitere Erhöhungen wahrscheinlich.",
-        "Die US-Börsen gaben nach, der Dollar legte zu. Neue Daten bestätigen die hartnäckig hohe Inflation."
+        "Trump nannte höhere Zinsen «very unfair» und sagte, tiefere Zinsen würden dem Staat helfen, Schulden abzubauen.",
+        "Die Fed begründet den Kurs mit der hartnäckig hohen Inflation, die neue Daten bestätigen.",
+        "An der Wall Street fielen die Kurse, der Dollar legte deutlich zu."
       ],
       "einordnung": "",
       "zahl": {
-        "wert": "0,25 Prozentpunkte",
-        "label": "Zinserhöhung der US-Notenbank"
+        "wert": "zweimal",
+        "label": "weitere Zinserhöhungen, die die Fed im kommenden Jahr plant"
       },
       "quellen": [
         {
@@ -51,8 +59,8 @@
         },
         {
           "name": "Spiegel",
-          "titel": "US-Notenbank: Fed hebt Leitzins um 0,25 Prozentpunkte an",
-          "link": "https://www.spiegel.de/wirtschaft/usa-notenbank-fed-hebt-us-leitzins-um-0-25-prozentpunkte-an-a-0cdb9f92-7238-4a8e-89d9-ace3d948e4cc#ref=rss"
+          "titel": "US-Leitzins: Donald Trump brüllt »Senken!« – doch die Fed erhöht die Zinsen",
+          "link": "https://www.spiegel.de/wirtschaft/us-leitzins-fed-erhoeht-trotz-druck-von-donald-trump-die-zinsen-a-a878b2d2-c7ad-4006-9e22-9d62ce0580d6#ref=rss"
         },
         {
           "name": "NZZ",
@@ -63,14 +71,9 @@
           "name": "FT",
           "titel": "Stocks slide and dollar surges after Fed signals further rate rises",
           "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
-        },
-        {
-          "name": "Handelsblatt",
-          "titel": "Wall Street: US-Börsen nach Leitzins-Erhöhung stark im Minus",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-nach-leitzins-erhoehung-stark-im-minus/100276733.html"
         }
       ],
-      "bestaetigt": 5,
+      "bestaetigt": 4,
       "feed_fehler": {}
     },
     {
@@ -90,41 +93,6 @@
         }
       ],
       "bestaetigt": 0,
-      "feed_fehler": {}
-    },
-    {
-      "id": "sport",
-      "name": "Sport",
-      "titel": "Real Madrid schlägt Arsenal mit 4:2",
-      "kurz": "Real Madrid gewinnt in der Champions League bei Arsenal 4:2. Kylian Mbappé trifft zweimal, beide Tore sind sehenswert.",
-      "punkte": [
-        "Es ist der sechste Sieg im sechsten Champions-League-Spiel.",
-        "Der Holperstart in LaLiga ist laut SRF vergessen, Real träumt vom Titel.",
-        "Laut BBC ging die Taktik von José Mourinho auf."
-      ],
-      "einordnung": "",
-      "zahl": {
-        "wert": "4:2",
-        "label": "Real Madrid gegen Arsenal"
-      },
-      "quellen": [
-        {
-          "name": "NZZ",
-          "titel": "«Was er da gemacht hat, lässt sich nicht kommentieren»: Kylian Mbappé legt gegen Arsenal einen Gala-Auftritt hin",
-          "link": "https://www.nzz.ch/sport/was-er-da-gemacht-hat-laesst-sich-nicht-kommentieren-kylian-mbappe-legt-gegen-arsenal-einen-gala-auftritt-hin-ld.10088430"
-        },
-        {
-          "name": "BBC",
-          "titel": "'We knew how to exploit their DNA' - how Mourinho undid Arsenal's press",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "SRF",
-          "titel": "Im Hoch nach Sieg bei Arsenal – Mbappé entfacht bei den Madrilenen die Magie",
-          "link": "https://www.srf.ch/sport/fussball/champions-league/im-hoch-nach-sieg-bei-arsenal-mbappe-entfacht-bei-den-madrilenen-die-magie"
-        }
-      ],
-      "bestaetigt": 3,
       "feed_fehler": {}
     }
   ]
