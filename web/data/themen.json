@@ -1,60 +1,92 @@
 {
-  "stand": "2026-12-09T18:22+00:00",
+  "stand": "2026-12-10T19:28+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "leer": true,
-      "titel": "Heute nichts doppelt Bestätigtes",
-      "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
-      "punkte": [],
-      "einordnung": "",
-      "zahl": null,
-      "quellen": [],
-      "bestaetigt": 0,
-      "feed_fehler": {}
-    },
-    {
-      "id": "wirtschaft_global",
-      "name": "Wirtschaft global",
-      "titel": "US-Notenbank dürfte Leitzins erhöhen",
-      "kurz": "Die US-Notenbank Fed wird laut BBC und FT voraussichtlich die Zinsen anheben. Gleichzeitig fordert Donald Trump weiterhin tiefere Zinsen.",
+      "titel": "SNB belässt Leitzins unverändert",
+      "kurz": "Die Schweizerische Nationalbank hat am Donnerstag die Leitzinsen unverändert gelassen. Die aktuelle Inflationsrate macht laut SNB keine Erhöhung nötig.",
       "punkte": [
-        "Die Fed berät aktuell über ihre Geldpolitik.",
-        "Trump verstärkt seine Forderung nach tieferen Kreditkosten.",
-        "Zinsentscheide der Fed wirken sich laut BBC auf Hypotheken und Autokredite aus."
+        "Die SNB hält bei ihrer geldpolitischen Lagebeurteilung am Nullzins fest.",
+        "Die Inflation wird weiter beobachtet.",
+        "Einige Beobachter sehen darin eine verpasste Chance zur Normalisierung."
       ],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
-          "name": "BBC",
-          "titel": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-          "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
+          "name": "SRF",
+          "titel": "Schweizer Geldpolitik – Die SNB hält weiter am Nullzins fest",
+          "link": "https://www.srf.ch/news/wirtschaft/schweizer-geldpolitik-die-snb-haelt-weiter-am-nullzins-fest"
         },
         {
-          "name": "FT",
-          "titel": "Fed expected to raise interest rates",
-          "link": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1"
+          "name": "NZZ",
+          "titel": "Die SNB bleibt sich treu und hält an den Nullzinsen fest",
+          "link": "https://www.nzz.ch/wirtschaft/die-snb-bleibt-sich-treu-und-haelt-unveraendert-an-den-nullzinsen-fest-ld.10082412"
         }
       ],
       "bestaetigt": 2,
       "feed_fehler": {}
     },
     {
+      "id": "wirtschaft_global",
+      "name": "Wirtschaft global",
+      "titel": "Fed erhöht Leitzins trotz Trumps Kritik",
+      "kurz": "Die US-Notenbank hat den Leitzins um 0,25 Prozentpunkte angehoben. Sie begründet das mit der weiterhin hohen Inflation und stellt weitere Erhöhungen in Aussicht.",
+      "punkte": [
+        "Präsident Trump hatte höhere Zinsen kurz vorher als «very unfair» bezeichnet. Tiefere Zinsen würden dem Staat helfen, Schulden abzubauen.",
+        "Die Fed unter Chef Kevin Warsh bleibt bei ihrem Kurs. Laut BBC sind 2027 weitere Erhöhungen wahrscheinlich.",
+        "Die US-Börsen gaben nach, der Dollar legte zu. Neue Daten bestätigen die hartnäckig hohe Inflation."
+      ],
+      "einordnung": "",
+      "zahl": {
+        "wert": "0,25 Prozentpunkte",
+        "label": "Zinserhöhung der US-Notenbank"
+      },
+      "quellen": [
+        {
+          "name": "BBC",
+          "titel": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Spiegel",
+          "titel": "US-Notenbank: Fed hebt Leitzins um 0,25 Prozentpunkte an",
+          "link": "https://www.spiegel.de/wirtschaft/usa-notenbank-fed-hebt-us-leitzins-um-0-25-prozentpunkte-an-a-0cdb9f92-7238-4a8e-89d9-ace3d948e4cc#ref=rss"
+        },
+        {
+          "name": "NZZ",
+          "titel": "Das Fed erhöht den Leitzins gegen Trumps Willen erneut",
+          "link": "https://www.nzz.ch/wirtschaft/das-fed-erhoeht-den-leitzins-erneut-und-gegen-trumps-willen-ld.10086628"
+        },
+        {
+          "name": "FT",
+          "titel": "Stocks slide and dollar surges after Fed signals further rate rises",
+          "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Wall Street: US-Börsen nach Leitzins-Erhöhung stark im Minus",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-nach-leitzins-erhoehung-stark-im-minus/100276733.html"
+        }
+      ],
+      "bestaetigt": 5,
+      "feed_fehler": {}
+    },
+    {
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Delfine schlafen mit halbem Hirn",
-      "kurz": "Delfine lassen beim Schlafen jeweils eine Hirnhälfte ruhen. Die andere bleibt wach, damit sie atmen und auf Gefahren achten können.",
+      "titel": "Steinböcke klettern an Staumauern",
+      "kurz": "In den Alpen klettern Steinböcke an fast senkrechten Staumauern hoch, um Salz und Mineralien vom Beton zu lecken.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Delfine",
-          "link": "https://de.wikipedia.org/w/index.php?search=Delfine"
+          "titel": "Alpensteinbock",
+          "link": "https://de.wikipedia.org/w/index.php?search=Alpensteinbock"
         }
       ],
       "bestaetigt": 0,
@@ -63,20 +95,36 @@
     {
       "id": "sport",
       "name": "Sport",
-      "fakt": true,
-      "titel": "Die längste Abfahrt im Weltcup",
-      "kurz": "Die Lauberhorn-Abfahrt in Wengen ist mit rund 4,4 Kilometern die längste Strecke im Ski-Weltcup.",
-      "punkte": [],
+      "titel": "Real Madrid schlägt Arsenal mit 4:2",
+      "kurz": "Real Madrid gewinnt in der Champions League bei Arsenal 4:2. Kylian Mbappé trifft zweimal, beide Tore sind sehenswert.",
+      "punkte": [
+        "Es ist der sechste Sieg im sechsten Champions-League-Spiel.",
+        "Der Holperstart in LaLiga ist laut SRF vergessen, Real träumt vom Titel.",
+        "Laut BBC ging die Taktik von José Mourinho auf."
+      ],
       "einordnung": "",
-      "zahl": null,
+      "zahl": {
+        "wert": "4:2",
+        "label": "Real Madrid gegen Arsenal"
+      },
       "quellen": [
         {
-          "name": "Wikipedia",
-          "titel": "Lauberhornrennen",
-          "link": "https://de.wikipedia.org/w/index.php?search=Lauberhornrennen"
+          "name": "NZZ",
+          "titel": "«Was er da gemacht hat, lässt sich nicht kommentieren»: Kylian Mbappé legt gegen Arsenal einen Gala-Auftritt hin",
+          "link": "https://www.nzz.ch/sport/was-er-da-gemacht-hat-laesst-sich-nicht-kommentieren-kylian-mbappe-legt-gegen-arsenal-einen-gala-auftritt-hin-ld.10088430"
+        },
+        {
+          "name": "BBC",
+          "titel": "'We knew how to exploit their DNA' - how Mourinho undid Arsenal's press",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "SRF",
+          "titel": "Im Hoch nach Sieg bei Arsenal – Mbappé entfacht bei den Madrilenen die Magie",
+          "link": "https://www.srf.ch/sport/fussball/champions-league/im-hoch-nach-sieg-bei-arsenal-mbappe-entfacht-bei-den-madrilenen-die-magie"
         }
       ],
-      "bestaetigt": 0,
+      "bestaetigt": 3,
       "feed_fehler": {}
     }
   ]

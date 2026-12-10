@@ -1,10 +1,10 @@
 {
-  "stand": "2026-12-09T18:22+00:00",
+  "stand": "2026-12-10T19:28+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
   "zaehler": {
     "baustellen": 13,
     "sperrungen": 0,
-    "staus": 1,
+    "staus": 0,
     "neu": 0
   },
   "meldungen": [
@@ -137,16 +137,6 @@
       "bis": null,
       "neu": false,
       "quelle": "ASTRA / Viasuisse"
-    },
-    {
-      "typ": "stau",
-      "ort": "A3 Brunau – Wiedikon",
-      "was": "Stau Ursache: Verkehrsüberlastung",
-      "verkehr": "",
-      "von": "2026-12-09",
-      "bis": null,
-      "neu": false,
-      "quelle": "ASTRA / Viasuisse"
     }
   ],
   "quellen": {
@@ -157,8 +147,8 @@
     },
     "astra": {
       "ok": true,
-      "anzahl": 9,
-      "info": "429 Meldungen CH, 29 auf der A3, 9 auf eurer Strecke"
+      "anzahl": 8,
+      "info": "391 Meldungen CH, 26 auf der A3, 8 auf eurer Strecke"
     }
   }
 }
