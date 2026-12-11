@@ -1,28 +1,31 @@
 {
-  "stand": "2026-12-11T20:41+00:00",
+  "stand": "2026-12-11T21:22+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Chiesa übernimmt das Wirtschaftsdepartement",
-      "kurz": "Der Bundesrat hat die Departemente neu verteilt. Marco Chiesa, der neue SVP-Bundesrat, wird Wirtschaftsminister.",
+      "titel": "Bundesrat wappnet sich für US-Pharmapolitik",
+      "kurz": "Der Bundesrat hat einen Massnahmenkatalog vorgestellt, weil die USA die Medikamentenpreise senken wollen. Das könnte die Preise in der Schweiz steigen lassen. Eine Arbeitsgruppe will gleichzeitig den Life-Sciences-Standort stärken.",
       "punkte": [
-        "Beat Jans bleibt Justizminister.",
-        "Das Wirtschaftsdepartement bleibt in bürgerlicher Hand, was die Wirtschaftsverbände freut.",
-        "Laut SRF warten auf Chiesa verschiedene Herausforderungen im neuen Amt."
+        "Die Massnahmen reichen laut Arbeitsgruppe von Ausbildung und Forschung bis zu den Medikamentenpreisen.",
+        "Genannt werden neue Preismodelle und im Notfall ein Fonds.",
+        "Vorschläge sollen bis Juni 2027 eingehen."
       ],
-      "einordnung": "",
-      "zahl": null,
+      "einordnung": "Sinken die Preise in den USA, könnten sie in der Schweiz steigen. Das würde die Prämienzahler belasten. Entschieden ist noch nichts: Die Massnahmen sind vorerst Empfehlungen, Vorschläge sind bis Juni 2027 gefragt.",
+      "zahl": {
+        "wert": "Juni 2027",
+        "label": "Frist für Vorschläge"
+      },
       "quellen": [
         {
           "name": "NZZ",
-          "titel": "Marco Chiesa wird neuer Wirtschaftsminister",
-          "link": "https://www.nzz.ch/schweiz/marco-chiesa-wird-wirtschaftsminister-ld.10088883"
+          "titel": "Neue Preismodelle und im Notfall einen Fonds: So wappnet sich die Schweiz für Trumps Pharma-Offensive",
+          "link": "https://www.nzz.ch/wirtschaft/neue-preismodelle-und-im-notfall-einen-fonds-so-wappnet-sich-die-schweiz-fuer-trumps-pharma-offensive-ld.10090041"
         },
         {
           "name": "SRF",
-          "titel": "Arbeit für den neuen Bundesrat – Ämtliliste für Chiesa: Diese Aufgaben warten auf den Bundesrat",
-          "link": "https://www.srf.ch/news/schweiz/arbeit-fuer-den-neuen-bundesrat-aemtliliste-fuer-chiesa-diese-aufgaben-warten-auf-den-bundesrat"
+          "titel": "Ausbildung und Forschung – Bundesrat will Lifesciences-Standort Schweiz stärken",
+          "link": "https://www.srf.ch/news/schweiz/ausbildung-und-forschung-bundesrat-will-lifesciences-standort-schweiz-staerken"
         }
       ],
       "bestaetigt": 2,
@@ -32,16 +35,16 @@
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
       "titel": "Ölpreis fällt auf tiefsten Stand seit August",
-      "kurz": "Der Ölpreis ist auf den tiefsten Stand seit mehreren Monaten gefallen. Grund sind Hoffnungen auf eine Entspannung im Konflikt zwischen den USA und dem Iran.",
+      "kurz": "Der Ölpreis ist deutlich gefallen, Brent zeitweise um bis zu 7,1 Prozent. Grund sind Hoffnungen auf eine Entspannung im Krieg zwischen den USA und Iran.",
       "punkte": [
-        "Brent-Rohöl verlor laut FT zeitweise bis zu 7 Prozent.",
-        "Auslöser sind Ereignisse in Israel und den USA: die Absetzung von Benjamin Netanyahu als Ministerpräsident und eine Resolution des US-Repräsentantenhauses, die den militärischen Einsatz der USA begrenzen soll.",
-        "Der Preis liegt auf dem tiefsten Stand seit vier Monaten, die BBC nennt August als Referenz."
+        "Brent liegt auf dem tiefsten Stand seit vier Monaten, also seit August.",
+        "Auslöser sind die Absetzung von Benjamin Netanyahu als israelischer Premier und eine Resolution im US-Repräsentantenhaus.",
+        "Die Resolution soll den US-Militäreinsatz begrenzen."
       ],
       "einordnung": "",
       "zahl": {
-        "wert": "7 %",
-        "label": "maximaler Rückgang beim Brent-Rohöl"
+        "wert": "7,1 %",
+        "label": "Brent zeitweise im Minus"
       },
       "quellen": [
         {
@@ -81,16 +84,16 @@
       "id": "sport",
       "name": "Sport",
       "titel": "Hütter gewinnt erste Abfahrt in Beaver Creek",
-      "kurz": "Die Österreicherin Cornelia Hütter gewinnt die erste Damen-Abfahrt des Winters in Beaver Creek. Corinne Suter wird 13., die Schweizerinnen haben mit den Spitzenplätzen nichts zu tun.",
+      "kurz": "Die Österreicherin Cornelia Hütter gewinnt die erste Abfahrt des Winters in Beaver Creek. Mollin steht erstmals auf dem Podest, die Schweizerinnen haben mit den Spitzenplätzen nichts zu tun.",
       "punkte": [
-        "Hütter hatte laut Tages-Anzeiger schon ans Aufhören gedacht, jetzt gewinnt sie.",
-        "Mollin steht zum ersten Mal auf dem Podest.",
-        "Suter schüttelt im Ziel den Kopf über ihren 13. Rang."
+        "Hütter wollte laut Tages-Anzeiger schon einmal aufhören und gewinnt nun den Saisonauftakt.",
+        "Mollin feiert ihr Podest-Debüt.",
+        "Corinne Suter wird 13. und schüttelt im Ziel den Kopf."
       ],
-      "einordnung": "Für den Schweizer Skizirkus ist der Auftakt ein ernüchternder Start: Vorne fuhren andere. Die Saison hat aber gerade erst begonnen, es folgen noch viele Rennen.",
+      "einordnung": "Bei den Schweizerinnen ist der Start in die Abfahrtssaison nicht nach Wunsch gelaufen. Corinne Suter wird 13., um die Spitzenplätze fahren die Schweizerinnen nicht mit.",
       "zahl": {
         "wert": "13",
-        "label": "Rang von Corinne Suter in der ersten Abfahrt"
+        "label": "Rang von Corinne Suter"
       },
       "quellen": [
         {
