@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-10T20:09+00:00",
+  "stand": "2026-12-11T20:41+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
   "zaehler": {
-    "baustellen": 13,
+    "baustellen": 11,
     "sperrungen": 0,
     "staus": 0,
     "neu": 0
@@ -117,26 +117,6 @@
       "bis": null,
       "neu": false,
       "quelle": "ASTRA / Viasuisse"
-    },
-    {
-      "typ": "baustelle",
-      "ort": "A3 Horgen – Wädenswil",
-      "was": "Baustelle, 0.5 km",
-      "verkehr": "auf einen Fahrstreifen verengt",
-      "von": "2026-11-27",
-      "bis": null,
-      "neu": false,
-      "quelle": "ASTRA / Viasuisse"
-    },
-    {
-      "typ": "baustelle",
-      "ort": "A3 Parkplatz Aspholz – Zürich-Süd",
-      "was": "Baustelle, 1.6 km",
-      "verkehr": "auf einen Fahrstreifen verengt",
-      "von": "2026-12-02",
-      "bis": null,
-      "neu": false,
-      "quelle": "ASTRA / Viasuisse"
     }
   ],
   "quellen": {
@@ -147,8 +127,8 @@
     },
     "astra": {
       "ok": true,
-      "anzahl": 8,
-      "info": "386 Meldungen CH, 25 auf der A3, 8 auf eurer Strecke"
+      "anzahl": 6,
+      "info": "336 Meldungen CH, 22 auf der A3, 6 auf eurer Strecke"
     }
   }
 }

@@ -1,98 +1,110 @@
 {
-  "stand": "2026-12-10T20:09+00:00",
+  "stand": "2026-12-11T20:41+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "SNB belässt Leitzins bei null Prozent",
-      "kurz": "Die Schweizerische Nationalbank hat die Leitzinsen bei der geldpolitischen Lagebeurteilung unverändert gelassen. Der Leitzins bleibt damit bei 0 Prozent.",
+      "titel": "Chiesa übernimmt das Wirtschaftsdepartement",
+      "kurz": "Der Bundesrat hat die Departemente neu verteilt. Marco Chiesa, der neue SVP-Bundesrat, wird Wirtschaftsminister.",
       "punkte": [
-        "Die aktuelle Inflationsrate macht laut SNB keine Zinserhöhung nötig.",
-        "Die SNB will die Inflation weiter beobachten.",
-        "Einige Beobachter sehen darin eine verpasste Chance zur Normalisierung."
+        "Beat Jans bleibt Justizminister.",
+        "Das Wirtschaftsdepartement bleibt in bürgerlicher Hand, was die Wirtschaftsverbände freut.",
+        "Laut SRF warten auf Chiesa verschiedene Herausforderungen im neuen Amt."
       ],
       "einordnung": "",
-      "zahl": {
-        "wert": "0 Prozent",
-        "label": "Leitzins der SNB"
-      },
+      "zahl": null,
       "quellen": [
         {
-          "name": "SRF",
-          "titel": "Schweizer Geldpolitik – Die SNB hält weiter am Nullzins fest",
-          "link": "https://www.srf.ch/news/wirtschaft/schweizer-geldpolitik-die-snb-haelt-weiter-am-nullzins-fest"
-        },
-        {
           "name": "NZZ",
-          "titel": "Die SNB bleibt sich treu und hält an den Nullzinsen fest",
-          "link": "https://www.nzz.ch/wirtschaft/die-snb-bleibt-sich-treu-und-haelt-unveraendert-an-den-nullzinsen-fest-ld.10082412"
+          "titel": "Marco Chiesa wird neuer Wirtschaftsminister",
+          "link": "https://www.nzz.ch/schweiz/marco-chiesa-wird-wirtschaftsminister-ld.10088883"
         },
         {
-          "name": "Tages-Anzeiger",
-          "titel": "10. Dezember 2026: Das Wichtigste des Tages",
-          "link": "https://www.tagesanzeiger.ch/cyberangriff-laederach-nestle-und-abacus-gehackt-819476818372"
+          "name": "SRF",
+          "titel": "Arbeit für den neuen Bundesrat – Ämtliliste für Chiesa: Diese Aufgaben warten auf den Bundesrat",
+          "link": "https://www.srf.ch/news/schweiz/arbeit-fuer-den-neuen-bundesrat-aemtliliste-fuer-chiesa-diese-aufgaben-warten-auf-den-bundesrat"
         }
       ],
-      "bestaetigt": 3,
+      "bestaetigt": 2,
       "feed_fehler": {}
     },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Fed erhöht Zinsen trotz Trumps Druck",
-      "kurz": "Die US-Notenbank hat den Leitzins erhöht und stellt für das kommende Jahr weitere Erhöhungen in Aussicht. US-Präsident Trump hatte zuvor eine Senkung gefordert.",
+      "titel": "Ölpreis fällt auf tiefsten Stand seit August",
+      "kurz": "Der Ölpreis ist auf den tiefsten Stand seit mehreren Monaten gefallen. Grund sind Hoffnungen auf eine Entspannung im Konflikt zwischen den USA und dem Iran.",
       "punkte": [
-        "Trump nannte höhere Zinsen «very unfair» und sagte, tiefere Zinsen würden dem Staat helfen, Schulden abzubauen.",
-        "Die Fed begründet den Kurs mit der hartnäckig hohen Inflation, die neue Daten bestätigen.",
-        "An der Wall Street fielen die Kurse, der Dollar legte deutlich zu."
+        "Brent-Rohöl verlor laut FT zeitweise bis zu 7 Prozent.",
+        "Auslöser sind Ereignisse in Israel und den USA: die Absetzung von Benjamin Netanyahu als Ministerpräsident und eine Resolution des US-Repräsentantenhauses, die den militärischen Einsatz der USA begrenzen soll.",
+        "Der Preis liegt auf dem tiefsten Stand seit vier Monaten, die BBC nennt August als Referenz."
       ],
       "einordnung": "",
       "zahl": {
-        "wert": "zweimal",
-        "label": "weitere Zinserhöhungen, die die Fed im kommenden Jahr plant"
+        "wert": "7 %",
+        "label": "maximaler Rückgang beim Brent-Rohöl"
       },
       "quellen": [
         {
-          "name": "BBC",
-          "titel": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-          "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Spiegel",
-          "titel": "US-Leitzins: Donald Trump brüllt »Senken!« – doch die Fed erhöht die Zinsen",
-          "link": "https://www.spiegel.de/wirtschaft/us-leitzins-fed-erhoeht-trotz-druck-von-donald-trump-die-zinsen-a-a878b2d2-c7ad-4006-9e22-9d62ce0580d6#ref=rss"
-        },
-        {
-          "name": "NZZ",
-          "titel": "Das Fed erhöht den Leitzins gegen Trumps Willen erneut",
-          "link": "https://www.nzz.ch/wirtschaft/das-fed-erhoeht-den-leitzins-erneut-und-gegen-trumps-willen-ld.10086628"
-        },
-        {
           "name": "FT",
-          "titel": "Stocks slide and dollar surges after Fed signals further rate rises",
-          "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
+          "titel": "Oil tumbles to four-month low over Iran peace hopes",
+          "link": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1"
+        },
+        {
+          "name": "BBC",
+          "titel": "Oil price falls to lowest since August on US-Iran war peace hopes",
+          "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "bestaetigt": 4,
+      "bestaetigt": 2,
       "feed_fehler": {}
     },
     {
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Steinböcke klettern an Staumauern",
-      "kurz": "In den Alpen klettern Steinböcke an fast senkrechten Staumauern hoch, um Salz und Mineralien vom Beton zu lecken.",
+      "titel": "Der Gepard ist der Sprinter",
+      "kurz": "Geparden erreichen auf kurzen Strecken rund 100 km/h und sind damit die schnellsten Landtiere.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Alpensteinbock",
-          "link": "https://de.wikipedia.org/w/index.php?search=Alpensteinbock"
+          "titel": "Gepard",
+          "link": "https://de.wikipedia.org/w/index.php?search=Gepard"
         }
       ],
       "bestaetigt": 0,
+      "feed_fehler": {}
+    },
+    {
+      "id": "sport",
+      "name": "Sport",
+      "titel": "Hütter gewinnt erste Abfahrt in Beaver Creek",
+      "kurz": "Die Österreicherin Cornelia Hütter gewinnt die erste Damen-Abfahrt des Winters in Beaver Creek. Corinne Suter wird 13., die Schweizerinnen haben mit den Spitzenplätzen nichts zu tun.",
+      "punkte": [
+        "Hütter hatte laut Tages-Anzeiger schon ans Aufhören gedacht, jetzt gewinnt sie.",
+        "Mollin steht zum ersten Mal auf dem Podest.",
+        "Suter schüttelt im Ziel den Kopf über ihren 13. Rang."
+      ],
+      "einordnung": "Für den Schweizer Skizirkus ist der Auftakt ein ernüchternder Start: Vorne fuhren andere. Die Saison hat aber gerade erst begonnen, es folgen noch viele Rennen.",
+      "zahl": {
+        "wert": "13",
+        "label": "Rang von Corinne Suter in der ersten Abfahrt"
+      },
+      "quellen": [
+        {
+          "name": "SRF",
+          "titel": "1. Abfahrt in Beaver Creek – Hütter jubelt vor Podest-Debütantin Mollin – Suter auf Rang 13",
+          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/1-abfahrt-in-beaver-creek-huetter-jubelt-vor-podest-debuetantin-mollin-suter-auf-rang-13"
+        },
+        {
+          "name": "Tages-Anzeiger",
+          "titel": "Frauen-Abfahrt in Beaver Creek: Die Siegerin wollte schon aufhören – die Schweizerinnen kassieren eine Ohrfeige mit Ansage",
+          "link": "https://www.tagesanzeiger.ch/abfahrt-beaver-creek-corinne-suter-enttaeuscht-cornelia-huetter-siegt-567651555614"
+        }
+      ],
+      "bestaetigt": 2,
       "feed_fehler": {}
     }
   ]
