@@ -1,20 +1,47 @@
 {
-  "stand": "2026-12-12T19:28+00:00",
+  "stand": "2026-12-12T20:02+00:00",
   "themen": [
+    {
+      "id": "wirtschaft_ch",
+      "name": "Wirtschaft Schweiz",
+      "titel": "Schweiz wappnet sich bei Medikamentenpreisen",
+      "kurz": "Die USA wollen ihre Medikamentenpreise senken. Dadurch könnten die Preise in der Schweiz steigen, und der Pharmastandort steht unter Druck. Der Bundesrat hat einen Massnahmenkatalog vorgestellt.",
+      "punkte": [
+        "Steigen die Preise in der Schweiz, zahlen das am Ende die Prämienzahler.",
+        "Im Gespräch sind neue Preismodelle und im Notfall ein Fonds.",
+        "Laut SRF beginnt die Diskussion über die Massnahmen erst richtig."
+      ],
+      "einordnung": "Noch ist nichts entschieden. Die Preise könnten steigen, was sich auf die Krankenkassenprämien auswirken würde. Wie die Massnahmen im Detail aussehen, wird sich in der Diskussion zeigen.",
+      "zahl": null,
+      "quellen": [
+        {
+          "name": "SRF",
+          "titel": "Druck aus den USA – Medikamentenpreis-Dilemma: Die Diskussion geht erst richtig los",
+          "link": "https://www.srf.ch/news/schweiz/druck-aus-den-usa-medikamentenpreis-dilemma-die-diskussion-geht-erst-richtig-los"
+        },
+        {
+          "name": "NZZ",
+          "titel": "Neue Preismodelle und im Notfall einen Fonds: So wappnet sich die Schweiz für Trumps Pharma-Offensive",
+          "link": "https://www.nzz.ch/wirtschaft/neue-preismodelle-und-im-notfall-einen-fonds-so-wappnet-sich-die-schweiz-fuer-trumps-pharma-offensive-ld.10090041"
+        }
+      ],
+      "bestaetigt": 2,
+      "feed_fehler": {}
+    },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
       "titel": "EU-Emissionshandel: Reform scheitert vorerst",
-      "kurz": "Die EU-Umweltminister haben sich nicht auf eine Reform des Emissionshandels einigen können. Laut Handelsblatt und FT blockiert Italien, die Regierungschefin Meloni zählt zu den Gegnern einer Verlängerung des Systems.",
+      "kurz": "Die EU-Umweltminister haben sich nicht auf eine Reform des Emissionshandels einigen können. Laut Handelsblatt und FT blockiert Italien, Ministerpräsidentin Meloni gehört zu den Gegnern einer Verlängerung des Systems.",
       "punkte": [
-        "Die EU-Kommission wollte den Emissionshandel verlängern und auf das Ziel ausrichten, die Nettoemissionen bis 2040 um 90 Prozent zu senken.",
+        "Die EU-Kommission wollte das System verlängern und an das Ziel anpassen, die Nettoemissionen bis 2040 um 90 Prozent zu senken.",
         "Der irische Umweltminister nennt das Ergebnis des Morgens »sehr enttäuschend«.",
-        "Der Spiegel spricht von einer schlechten Nachricht für Unternehmen und Politik."
+        "Der Spiegel spricht von einer schlechten Nachricht für Unternehmen wie Politik."
       ],
       "einordnung": "",
       "zahl": {
         "wert": "90 Prozent",
-        "label": "weniger Nettoemissionen bis 2040, so das Ziel, an das die EU-Kommission den Emissionshandel anpassen wollte"
+        "label": "geplante Senkung der Nettoemissionen bis 2040"
       },
       "quellen": [
         {
@@ -58,17 +85,17 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Meillard wird Zweiter in Val d'Isère",
-      "kurz": "Im Riesenslalom von Val d'Isère fährt Loïc Meillard auf Rang zwei. Nur Pinheiro Braathen ist schneller, der laut NZZ in einer eigenen Liga fährt.",
+      "titel": "Meillard fährt in Val d'Isère aufs Podest",
+      "kurz": "Loïc Meillard wird im Riesenslalom von Val d'Isère Zweiter. Nur Pinheiro Braathen ist schneller, er fährt laut NZZ in einer eigenen Liga.",
       "punkte": [
-        "Loïc Meillard steht als Zweiter auf dem Podest.",
-        "Marco Odermatt wird Sechster.",
-        "Pinheiro Braathen liegt klar vorne."
+        "Loïc Meillard, der Walliser, belegt Rang 2.",
+        "Pinheiro Braathen gewinnt das Rennen.",
+        "Marco Odermatt wird Sechster und verpasst das Podest."
       ],
-      "einordnung": "Für die Schweiz gibt es einen Podestplatz durch Meillard. Odermatt verpasst das Podest, bleibt aber mit Rang 6 weit vorne dabei.",
+      "einordnung": "Aus Schweizer Sicht gibt es einen Podestplatz durch Meillard. Odermatt landet auf Rang 6, mehr geben die Texte zur Einordnung nicht her.",
       "zahl": {
-        "wert": "Rang 6",
-        "label": "Marco Odermatt im Riesenslalom"
+        "wert": "2",
+        "label": "Rang von Loïc Meillard im Riesenslalom von Val d'Isère"
       },
       "quellen": [
         {
