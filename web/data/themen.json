@@ -1,80 +1,55 @@
 {
-  "stand": "2026-12-11T21:22+00:00",
+  "stand": "2026-12-12T19:28+00:00",
   "themen": [
-    {
-      "id": "wirtschaft_ch",
-      "name": "Wirtschaft Schweiz",
-      "titel": "Bundesrat wappnet sich für US-Pharmapolitik",
-      "kurz": "Der Bundesrat hat einen Massnahmenkatalog vorgestellt, weil die USA die Medikamentenpreise senken wollen. Das könnte die Preise in der Schweiz steigen lassen. Eine Arbeitsgruppe will gleichzeitig den Life-Sciences-Standort stärken.",
-      "punkte": [
-        "Die Massnahmen reichen laut Arbeitsgruppe von Ausbildung und Forschung bis zu den Medikamentenpreisen.",
-        "Genannt werden neue Preismodelle und im Notfall ein Fonds.",
-        "Vorschläge sollen bis Juni 2027 eingehen."
-      ],
-      "einordnung": "Sinken die Preise in den USA, könnten sie in der Schweiz steigen. Das würde die Prämienzahler belasten. Entschieden ist noch nichts: Die Massnahmen sind vorerst Empfehlungen, Vorschläge sind bis Juni 2027 gefragt.",
-      "zahl": {
-        "wert": "Juni 2027",
-        "label": "Frist für Vorschläge"
-      },
-      "quellen": [
-        {
-          "name": "NZZ",
-          "titel": "Neue Preismodelle und im Notfall einen Fonds: So wappnet sich die Schweiz für Trumps Pharma-Offensive",
-          "link": "https://www.nzz.ch/wirtschaft/neue-preismodelle-und-im-notfall-einen-fonds-so-wappnet-sich-die-schweiz-fuer-trumps-pharma-offensive-ld.10090041"
-        },
-        {
-          "name": "SRF",
-          "titel": "Ausbildung und Forschung – Bundesrat will Lifesciences-Standort Schweiz stärken",
-          "link": "https://www.srf.ch/news/schweiz/ausbildung-und-forschung-bundesrat-will-lifesciences-standort-schweiz-staerken"
-        }
-      ],
-      "bestaetigt": 2,
-      "feed_fehler": {}
-    },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Ölpreis fällt auf tiefsten Stand seit August",
-      "kurz": "Der Ölpreis ist deutlich gefallen, Brent zeitweise um bis zu 7,1 Prozent. Grund sind Hoffnungen auf eine Entspannung im Krieg zwischen den USA und Iran.",
+      "titel": "EU-Emissionshandel: Reform scheitert vorerst",
+      "kurz": "Die EU-Umweltminister haben sich nicht auf eine Reform des Emissionshandels einigen können. Laut Handelsblatt und FT blockiert Italien, die Regierungschefin Meloni zählt zu den Gegnern einer Verlängerung des Systems.",
       "punkte": [
-        "Brent liegt auf dem tiefsten Stand seit vier Monaten, also seit August.",
-        "Auslöser sind die Absetzung von Benjamin Netanyahu als israelischer Premier und eine Resolution im US-Repräsentantenhaus.",
-        "Die Resolution soll den US-Militäreinsatz begrenzen."
+        "Die EU-Kommission wollte den Emissionshandel verlängern und auf das Ziel ausrichten, die Nettoemissionen bis 2040 um 90 Prozent zu senken.",
+        "Der irische Umweltminister nennt das Ergebnis des Morgens »sehr enttäuschend«.",
+        "Der Spiegel spricht von einer schlechten Nachricht für Unternehmen und Politik."
       ],
       "einordnung": "",
       "zahl": {
-        "wert": "7,1 %",
-        "label": "Brent zeitweise im Minus"
+        "wert": "90 Prozent",
+        "label": "weniger Nettoemissionen bis 2040, so das Ziel, an das die EU-Kommission den Emissionshandel anpassen wollte"
       },
       "quellen": [
         {
-          "name": "FT",
-          "titel": "Oil tumbles to four-month low over Iran peace hopes",
-          "link": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1"
+          "name": "Spiegel",
+          "titel": "Klimaschutz: EU-Umweltminister scheitern mit Reform des Emissionshandels",
+          "link": "https://www.spiegel.de/wirtschaft/service/klimaschutz-eu-umweltminister-scheitern-mit-reform-des-emissionshandels-a-f1607707-76e2-4985-b677-10eaa99114e9#ref=rss"
         },
         {
-          "name": "BBC",
-          "titel": "Oil price falls to lowest since August on US-Iran war peace hopes",
-          "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+          "name": "Handelsblatt",
+          "titel": "Europa: Italien blockiert Reform des EU-Emissionshandels",
+          "link": "https://www.handelsblatt.com/politik/international/europa-italien-blockiert-reform-des-eu-emissionshandels/100277295.html"
+        },
+        {
+          "name": "FT",
+          "titel": "Meloni scuppers extension of EU carbon trading system",
+          "link": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1"
         }
       ],
-      "bestaetigt": 2,
+      "bestaetigt": 3,
       "feed_fehler": {}
     },
     {
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Der Gepard ist der Sprinter",
-      "kurz": "Geparden erreichen auf kurzen Strecken rund 100 km/h und sind damit die schnellsten Landtiere.",
+      "titel": "Axolotl lassen Beine nachwachsen",
+      "kurz": "Der mexikanische Axolotl kann verlorene Gliedmassen, Teile des Herzens und sogar des Rückenmarks wieder nachbilden.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Gepard",
-          "link": "https://de.wikipedia.org/w/index.php?search=Gepard"
+          "titel": "Axolotl",
+          "link": "https://de.wikipedia.org/w/index.php?search=Axolotl"
         }
       ],
       "bestaetigt": 0,
@@ -83,28 +58,28 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Hütter gewinnt erste Abfahrt in Beaver Creek",
-      "kurz": "Die Österreicherin Cornelia Hütter gewinnt die erste Abfahrt des Winters in Beaver Creek. Mollin steht erstmals auf dem Podest, die Schweizerinnen haben mit den Spitzenplätzen nichts zu tun.",
+      "titel": "Meillard wird Zweiter in Val d'Isère",
+      "kurz": "Im Riesenslalom von Val d'Isère fährt Loïc Meillard auf Rang zwei. Nur Pinheiro Braathen ist schneller, der laut NZZ in einer eigenen Liga fährt.",
       "punkte": [
-        "Hütter wollte laut Tages-Anzeiger schon einmal aufhören und gewinnt nun den Saisonauftakt.",
-        "Mollin feiert ihr Podest-Debüt.",
-        "Corinne Suter wird 13. und schüttelt im Ziel den Kopf."
+        "Loïc Meillard steht als Zweiter auf dem Podest.",
+        "Marco Odermatt wird Sechster.",
+        "Pinheiro Braathen liegt klar vorne."
       ],
-      "einordnung": "Bei den Schweizerinnen ist der Start in die Abfahrtssaison nicht nach Wunsch gelaufen. Corinne Suter wird 13., um die Spitzenplätze fahren die Schweizerinnen nicht mit.",
+      "einordnung": "Für die Schweiz gibt es einen Podestplatz durch Meillard. Odermatt verpasst das Podest, bleibt aber mit Rang 6 weit vorne dabei.",
       "zahl": {
-        "wert": "13",
-        "label": "Rang von Corinne Suter"
+        "wert": "Rang 6",
+        "label": "Marco Odermatt im Riesenslalom"
       },
       "quellen": [
         {
-          "name": "SRF",
-          "titel": "1. Abfahrt in Beaver Creek – Hütter jubelt vor Podest-Debütantin Mollin – Suter auf Rang 13",
-          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/1-abfahrt-in-beaver-creek-huetter-jubelt-vor-podest-debuetantin-mollin-suter-auf-rang-13"
+          "name": "NZZ",
+          "titel": "Pinheiro Braathen fährt im Riesenslalom von Val d'Isère in einer eigenen Liga",
+          "link": "https://www.nzz.ch/sport/pinheiro-braathen-faehrt-im-riesenslalom-von-val-d-isere-in-einer-eigenen-liga-ld.10090797"
         },
         {
-          "name": "Tages-Anzeiger",
-          "titel": "Frauen-Abfahrt in Beaver Creek: Die Siegerin wollte schon aufhören – die Schweizerinnen kassieren eine Ohrfeige mit Ansage",
-          "link": "https://www.tagesanzeiger.ch/abfahrt-beaver-creek-corinne-suter-enttaeuscht-cornelia-huetter-siegt-567651555614"
+          "name": "SRF",
+          "titel": "Riesenslalom in Val d'Isère – Meillard muss nur Pinheiro Braathen den Vortritt lassen",
+          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-val-d-isere-meillard-muss-nur-pinheiro-braathen-den-vortritt-lassen"
         }
       ],
       "bestaetigt": 2,
