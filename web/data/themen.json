@@ -1,82 +1,60 @@
 {
-  "stand": "2026-12-12T20:02+00:00",
+  "stand": "2026-12-13T18:57+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Schweiz wappnet sich bei Medikamentenpreisen",
-      "kurz": "Die USA wollen ihre Medikamentenpreise senken. Dadurch könnten die Preise in der Schweiz steigen, und der Pharmastandort steht unter Druck. Der Bundesrat hat einen Massnahmenkatalog vorgestellt.",
+      "leer": true,
+      "titel": "Heute nichts doppelt Bestätigtes",
+      "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
+      "punkte": [],
+      "einordnung": "",
+      "zahl": null,
+      "quellen": [],
+      "bestaetigt": 0,
+      "feed_fehler": {}
+    },
+    {
+      "id": "wirtschaft_global",
+      "name": "Wirtschaft global",
+      "titel": "Vance erklärt Ära des Globalismus für beendet",
+      "kurz": "US-Vizepräsident J.D. Vance fordert vor dem G20-Gipfel in Florida, mehr Industrieproduktion in die USA zurückzuholen. Laut Handelsblatt dürfte der Gipfel eine klare «America-first-Agenda» zeigen.",
       "punkte": [
-        "Steigen die Preise in der Schweiz, zahlen das am Ende die Prämienzahler.",
-        "Im Gespräch sind neue Preismodelle und im Notfall ein Fonds.",
-        "Laut SRF beginnt die Diskussion über die Massnahmen erst richtig."
+        "Vance sagt: «Die Ära des Globalismus ist vorbei».",
+        "Er verlangt, Industrieproduktion zurück in die USA zu holen.",
+        "Laut FT warnt er Wirtschaftsführer vor sozialistischer «Vergeltung», wenn Arbeitnehmer nicht am wirtschaftlichen Erfolg teilhaben."
       ],
-      "einordnung": "Noch ist nichts entschieden. Die Preise könnten steigen, was sich auf die Krankenkassenprämien auswirken würde. Wie die Massnahmen im Detail aussehen, wird sich in der Diskussion zeigen.",
+      "einordnung": "",
       "zahl": null,
       "quellen": [
         {
-          "name": "SRF",
-          "titel": "Druck aus den USA – Medikamentenpreis-Dilemma: Die Diskussion geht erst richtig los",
-          "link": "https://www.srf.ch/news/schweiz/druck-aus-den-usa-medikamentenpreis-dilemma-die-diskussion-geht-erst-richtig-los"
+          "name": "Handelsblatt",
+          "titel": "G20: US-Vizepräsident Vance mit deutlichen Worten vor G20-Gipfel: „Die Ära des Globalismus ist vorbei“",
+          "link": "https://www.handelsblatt.com/politik/international/g20-us-vizepraesident-vance-die-aera-des-globalismus-ist-vorbei/100277377.html"
         },
         {
-          "name": "NZZ",
-          "titel": "Neue Preismodelle und im Notfall einen Fonds: So wappnet sich die Schweiz für Trumps Pharma-Offensive",
-          "link": "https://www.nzz.ch/wirtschaft/neue-preismodelle-und-im-notfall-einen-fonds-so-wappnet-sich-die-schweiz-fuer-trumps-pharma-offensive-ld.10090041"
+          "name": "FT",
+          "titel": "Vance declares end of globalism as he hones populist pitch",
+          "link": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1"
         }
       ],
       "bestaetigt": 2,
       "feed_fehler": {}
     },
     {
-      "id": "wirtschaft_global",
-      "name": "Wirtschaft global",
-      "titel": "EU-Emissionshandel: Reform scheitert vorerst",
-      "kurz": "Die EU-Umweltminister haben sich nicht auf eine Reform des Emissionshandels einigen können. Laut Handelsblatt und FT blockiert Italien, Ministerpräsidentin Meloni gehört zu den Gegnern einer Verlängerung des Systems.",
-      "punkte": [
-        "Die EU-Kommission wollte das System verlängern und an das Ziel anpassen, die Nettoemissionen bis 2040 um 90 Prozent zu senken.",
-        "Der irische Umweltminister nennt das Ergebnis des Morgens »sehr enttäuschend«.",
-        "Der Spiegel spricht von einer schlechten Nachricht für Unternehmen wie Politik."
-      ],
-      "einordnung": "",
-      "zahl": {
-        "wert": "90 Prozent",
-        "label": "geplante Senkung der Nettoemissionen bis 2040"
-      },
-      "quellen": [
-        {
-          "name": "Spiegel",
-          "titel": "Klimaschutz: EU-Umweltminister scheitern mit Reform des Emissionshandels",
-          "link": "https://www.spiegel.de/wirtschaft/service/klimaschutz-eu-umweltminister-scheitern-mit-reform-des-emissionshandels-a-f1607707-76e2-4985-b677-10eaa99114e9#ref=rss"
-        },
-        {
-          "name": "Handelsblatt",
-          "titel": "Europa: Italien blockiert Reform des EU-Emissionshandels",
-          "link": "https://www.handelsblatt.com/politik/international/europa-italien-blockiert-reform-des-eu-emissionshandels/100277295.html"
-        },
-        {
-          "name": "FT",
-          "titel": "Meloni scuppers extension of EU carbon trading system",
-          "link": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1"
-        }
-      ],
-      "bestaetigt": 3,
-      "feed_fehler": {}
-    },
-    {
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Axolotl lassen Beine nachwachsen",
-      "kurz": "Der mexikanische Axolotl kann verlorene Gliedmassen, Teile des Herzens und sogar des Rückenmarks wieder nachbilden.",
+      "titel": "Eisbären haben schwarze Haut",
+      "kurz": "Unter dem hellen Fell ist die Haut von Eisbären schwarz. Das hilft, Sonnenwärme aufzunehmen.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Axolotl",
-          "link": "https://de.wikipedia.org/w/index.php?search=Axolotl"
+          "titel": "Eisbär",
+          "link": "https://de.wikipedia.org/w/index.php?search=Eisb%C3%A4r"
         }
       ],
       "bestaetigt": 0,
@@ -85,28 +63,28 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Meillard fährt in Val d'Isère aufs Podest",
-      "kurz": "Loïc Meillard wird im Riesenslalom von Val d'Isère Zweiter. Nur Pinheiro Braathen ist schneller, er fährt laut NZZ in einer eigenen Liga.",
+      "titel": "Sion schlägt Basel in verrückter Schlussphase",
+      "kurz": "Sion gewinnt in der Super League zu Hause gegen den FC Basel mit 3:2. Nach einer wilden Schlussphase macht Joker Boteli den Siegtreffer.",
       "punkte": [
-        "Loïc Meillard, der Walliser, belegt Rang 2.",
-        "Pinheiro Braathen gewinnt das Rennen.",
-        "Marco Odermatt wird Sechster und verpasst das Podest."
+        "Joker Boteli erzielt das Siegtor für Sion.",
+        "Basel jubelte in der Nachspielzeit und verlor trotzdem noch.",
+        "Der FCB steckt in der Krise und kommt in der Super League nicht mehr zum Siegen."
       ],
-      "einordnung": "Aus Schweizer Sicht gibt es einen Podestplatz durch Meillard. Odermatt landet auf Rang 6, mehr geben die Texte zur Einordnung nicht her.",
+      "einordnung": "",
       "zahl": {
-        "wert": "2",
-        "label": "Rang von Loïc Meillard im Riesenslalom von Val d'Isère"
+        "wert": "3:2",
+        "label": "Endstand Sion gegen Basel"
       },
       "quellen": [
         {
-          "name": "NZZ",
-          "titel": "Pinheiro Braathen fährt im Riesenslalom von Val d'Isère in einer eigenen Liga",
-          "link": "https://www.nzz.ch/sport/pinheiro-braathen-faehrt-im-riesenslalom-von-val-d-isere-in-einer-eigenen-liga-ld.10090797"
+          "name": "SRF",
+          "titel": "Joker Boteli mit Siegtreffer – Spätes Drama im Wallis: Sion ringt den FCB mit 3:2 nieder",
+          "link": "https://www.srf.ch/sport/fussball/super-league/joker-boteli-mit-siegtreffer-spaetes-drama-im-wallis-sion-ringt-den-fcb-mit-3-2-nieder"
         },
         {
-          "name": "SRF",
-          "titel": "Riesenslalom in Val d'Isère – Meillard muss nur Pinheiro Braathen den Vortritt lassen",
-          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-val-d-isere-meillard-muss-nur-pinheiro-braathen-den-vortritt-lassen"
+          "name": "Tages-Anzeiger",
+          "titel": "Keine Besserung in Sicht: Der FC Basel jubelt in der Nachspielzeit – und verliert doch noch",
+          "link": "https://www.tagesanzeiger.ch/fc-basel-verliert-in-sitten-2-3-neun-spiele-ohne-sieg-277352745895"
         }
       ],
       "bestaetigt": 2,
