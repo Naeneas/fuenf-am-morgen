@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-13T18:57+00:00",
+  "stand": "2026-12-13T19:28+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
@@ -18,11 +18,11 @@
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
       "titel": "Vance erklärt Ära des Globalismus für beendet",
-      "kurz": "US-Vizepräsident J.D. Vance fordert vor dem G20-Gipfel in Florida, mehr Industrieproduktion in die USA zurückzuholen. Laut Handelsblatt dürfte der Gipfel eine klare «America-first-Agenda» zeigen.",
+      "kurz": "US-Vizepräsident J.D. Vance fordert vor dem G20-Gipfel in Florida, mehr Industrieproduktion in die USA zurückzuholen. Laut Handelsblatt dürfte das Treffen eine klare America-first-Agenda zeigen.",
       "punkte": [
         "Vance sagt: «Die Ära des Globalismus ist vorbei».",
-        "Er verlangt, Industrieproduktion zurück in die USA zu holen.",
-        "Laut FT warnt er Wirtschaftsführer vor sozialistischer «Vergeltung», wenn Arbeitnehmer nicht am wirtschaftlichen Erfolg teilhaben."
+        "Er will mehr Industrieproduktion zurück in die USA holen.",
+        "Laut FT warnt er Unternehmensführer vor sozialistischer «Vergeltung», falls die Beschäftigten nicht am wirtschaftlichen Erfolg teilhaben."
       ],
       "einordnung": "",
       "zahl": null,
@@ -44,47 +44,28 @@
     {
       "id": "tierwelt",
       "name": "Tierwelt",
-      "fakt": true,
-      "titel": "Eisbären haben schwarze Haut",
-      "kurz": "Unter dem hellen Fell ist die Haut von Eisbären schwarz. Das hilft, Sonnenwärme aufzunehmen.",
-      "punkte": [],
-      "einordnung": "",
-      "zahl": null,
-      "quellen": [
-        {
-          "name": "Wikipedia",
-          "titel": "Eisbär",
-          "link": "https://de.wikipedia.org/w/index.php?search=Eisb%C3%A4r"
-        }
-      ],
-      "bestaetigt": 0,
-      "feed_fehler": {}
-    },
-    {
-      "id": "sport",
-      "name": "Sport",
-      "titel": "Sion schlägt Basel in verrückter Schlussphase",
-      "kurz": "Sion gewinnt in der Super League zu Hause gegen den FC Basel mit 3:2. Nach einer wilden Schlussphase macht Joker Boteli den Siegtreffer.",
+      "titel": "Entlaufener Tiger in Indien wieder eingefangen",
+      "kurz": "Ein 12 Jahre alter Tiger, der aus einer Auffangstation in Chennai ausgebrochen war, ist nach etwa einer Woche lebend wieder eingefangen worden. Ein erster Betäubungspfeil hatte ihn getroffen, doch er entkam noch einmal.",
       "punkte": [
-        "Joker Boteli erzielt das Siegtor für Sion.",
-        "Basel jubelte in der Nachspielzeit und verlor trotzdem noch.",
-        "Der FCB steckt in der Krise und kommt in der Super League nicht mehr zum Siegen."
+        "Der Tiger war an einem Samstag aus der Auffangstation in Chennai im Bundesstaat Tamil Nadu entwischt.",
+        "Für die Suche setzte man Elefanten, Wärmebild-Drohnen, bewaffnete Spezialkräfte und lebende Ziegen als Köder ein.",
+        "Die Suche wurde auf Social Media viel verfolgt."
       ],
       "einordnung": "",
       "zahl": {
-        "wert": "3:2",
-        "label": "Endstand Sion gegen Basel"
+        "wert": "12",
+        "label": "Jahre alt ist der Tiger"
       },
       "quellen": [
         {
-          "name": "SRF",
-          "titel": "Joker Boteli mit Siegtreffer – Spätes Drama im Wallis: Sion ringt den FCB mit 3:2 nieder",
-          "link": "https://www.srf.ch/sport/fussball/super-league/joker-boteli-mit-siegtreffer-spaetes-drama-im-wallis-sion-ringt-den-fcb-mit-3-2-nieder"
+          "name": "Mongabay",
+          "titel": "Wildlife officials dart an escaped tiger in India but it evades capture again",
+          "link": "https://news.mongabay.com/short-article/2026/12/wildlife-officials-dart-an-escaped-tiger-in-india-but-it-evades-capture-again/"
         },
         {
-          "name": "Tages-Anzeiger",
-          "titel": "Keine Besserung in Sicht: Der FC Basel jubelt in der Nachspielzeit – und verliert doch noch",
-          "link": "https://www.tagesanzeiger.ch/fc-basel-verliert-in-sitten-2-3-neun-spiele-ohne-sieg-277352745895"
+          "name": "BBC",
+          "titel": "Escaped tiger recaptured alive in India after a week on loose",
+          "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "bestaetigt": 2,
