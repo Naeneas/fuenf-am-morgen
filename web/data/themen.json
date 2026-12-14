@@ -1,41 +1,58 @@
 {
-  "stand": "2026-12-13T19:28+00:00",
+  "stand": "2026-12-14T20:39+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "leer": true,
-      "titel": "Heute nichts doppelt Bestätigtes",
-      "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
-      "punkte": [],
+      "titel": "Nationalrat heisst Budget 2027 gut",
+      "kurz": "Der Nationalrat hat das Budget 2027 im zweiten Umgang angenommen. Es umfasst knapp 94 Milliarden Franken.",
+      "punkte": [
+        "Zugestimmt haben SP, GLP, Mitte und FDP, die SVP sagt Nein.",
+        "Die Allianz kam laut Tages-Anzeiger nur wegen der Uneinigkeit im bürgerlichen Lager zustande.",
+        "Ein SVP-Sparantrag sorgte für Streit im Rat: SP-Nationalrätin Funiciello nannte ihn eine «bodenlose Frechheit»."
+      ],
       "einordnung": "",
-      "zahl": null,
-      "quellen": [],
-      "bestaetigt": 0,
+      "zahl": {
+        "wert": "knapp 94 Milliarden Franken",
+        "label": "Umfang des Voranschlags 2027"
+      },
+      "quellen": [
+        {
+          "name": "Tages-Anzeiger",
+          "titel": "Zoff im Parlament: Funiciello über SVP-Sparantrag: «Das ist nur noch eine bodenlose Frechheit, schämt euch!»",
+          "link": "https://www.tagesanzeiger.ch/budget-2027-mitte-links-setzt-sich-im-nationalrat-durch-511930115429"
+        },
+        {
+          "name": "NZZ",
+          "titel": "Budget 2027: Mitte-links rauft sich zusammen, die SVP sagt Nein",
+          "link": "https://www.nzz.ch/schweiz/kompromiss-beim-umstrittenen-budget-2027-der-nationalrat-legt-seinen-anfaenglichen-widerstand-ab-ld.10091879"
+        }
+      ],
+      "bestaetigt": 2,
       "feed_fehler": {}
     },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Vance erklärt Ära des Globalismus für beendet",
-      "kurz": "US-Vizepräsident J.D. Vance fordert vor dem G20-Gipfel in Florida, mehr Industrieproduktion in die USA zurückzuholen. Laut Handelsblatt dürfte das Treffen eine klare America-first-Agenda zeigen.",
+      "titel": "G-20-Gipfel: USA und China wollen Zollpause verlängern",
+      "kurz": "Am G-20-Gipfel in Miami dürften kaum gemeinsame Abkommen entstehen. Die Chancen stehen aber gut, dass China und die USA ihren «Waffenstillstand» im Zollstreit verlängern.",
       "punkte": [
-        "Vance sagt: «Die Ära des Globalismus ist vorbei».",
-        "Er will mehr Industrieproduktion zurück in die USA holen.",
-        "Laut FT warnt er Unternehmensführer vor sozialistischer «Vergeltung», falls die Beschäftigten nicht am wirtschaftlichen Erfolg teilhaben."
+        "Der Gipfel der zwanzig grössten Industrienationen findet in Trumps Golfhotel in Miami statt.",
+        "Multilaterale Abkommen sind laut NZZ kaum zu erwarten.",
+        "Auf der Agenda stehen laut BBC auch Kriege und die Risiken künstlicher Intelligenz."
       ],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
-          "name": "Handelsblatt",
-          "titel": "G20: US-Vizepräsident Vance mit deutlichen Worten vor G20-Gipfel: „Die Ära des Globalismus ist vorbei“",
-          "link": "https://www.handelsblatt.com/politik/international/g20-us-vizepraesident-vance-die-aera-des-globalismus-ist-vorbei/100277377.html"
+          "name": "NZZ",
+          "titel": "Am G-20-Gipfeltreffen wollen Xi Jinping und Donald Trump ihren Handelskonflikt einfrieren",
+          "link": "https://www.nzz.ch/wirtschaft/in-miami-wollen-xi-jinping-und-donald-trump-ihren-handelskonflikt-einfrieren-aber-das-ist-einfacher-gesagt-als-getan-ld.10090232"
         },
         {
-          "name": "FT",
-          "titel": "Vance declares end of globalism as he hones populist pitch",
-          "link": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1"
+          "name": "BBC",
+          "titel": "Trade wars, real wars and the economics of the G20",
+          "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "bestaetigt": 2,
@@ -44,31 +61,39 @@
     {
       "id": "tierwelt",
       "name": "Tierwelt",
-      "titel": "Entlaufener Tiger in Indien wieder eingefangen",
-      "kurz": "Ein 12 Jahre alter Tiger, der aus einer Auffangstation in Chennai ausgebrochen war, ist nach etwa einer Woche lebend wieder eingefangen worden. Ein erster Betäubungspfeil hatte ihn getroffen, doch er entkam noch einmal.",
-      "punkte": [
-        "Der Tiger war an einem Samstag aus der Auffangstation in Chennai im Bundesstaat Tamil Nadu entwischt.",
-        "Für die Suche setzte man Elefanten, Wärmebild-Drohnen, bewaffnete Spezialkräfte und lebende Ziegen als Köder ein.",
-        "Die Suche wurde auf Social Media viel verfolgt."
-      ],
+      "fakt": true,
+      "titel": "Bei Seepferdchen wird der Vater schwanger",
+      "kurz": "Das Weibchen legt die Eier in eine Bruttasche des Männchens. Er trägt den Nachwuchs aus und bringt die Jungen zur Welt.",
+      "punkte": [],
       "einordnung": "",
-      "zahl": {
-        "wert": "12",
-        "label": "Jahre alt ist der Tiger"
-      },
+      "zahl": null,
       "quellen": [
         {
-          "name": "Mongabay",
-          "titel": "Wildlife officials dart an escaped tiger in India but it evades capture again",
-          "link": "https://news.mongabay.com/short-article/2026/12/wildlife-officials-dart-an-escaped-tiger-in-india-but-it-evades-capture-again/"
-        },
-        {
-          "name": "BBC",
-          "titel": "Escaped tiger recaptured alive in India after a week on loose",
-          "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+          "name": "Wikipedia",
+          "titel": "Seepferdchen",
+          "link": "https://de.wikipedia.org/w/index.php?search=Seepferdchen"
         }
       ],
-      "bestaetigt": 2,
+      "bestaetigt": 0,
+      "feed_fehler": {}
+    },
+    {
+      "id": "sport",
+      "name": "Sport",
+      "fakt": true,
+      "titel": "Ein Muni als Siegerpreis",
+      "kurz": "Der Schwingerkönig am Eidgenössischen bekommt traditionell einen Muni als Lebendpreis.",
+      "punkte": [],
+      "einordnung": "",
+      "zahl": null,
+      "quellen": [
+        {
+          "name": "Wikipedia",
+          "titel": "Eidgenössisches Schwing- und Älplerfest",
+          "link": "https://de.wikipedia.org/w/index.php?search=Eidgen%C3%B6ssisches%20Schwing-%20und%20%C3%84lplerfest"
+        }
+      ],
+      "bestaetigt": 0,
       "feed_fehler": {}
     }
   ]
