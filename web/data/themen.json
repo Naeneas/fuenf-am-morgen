@@ -1,15 +1,15 @@
 {
-  "stand": "2026-12-14T20:39+00:00",
+  "stand": "2026-12-14T21:32+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Nationalrat heisst Budget 2027 gut",
-      "kurz": "Der Nationalrat hat das Budget 2027 im zweiten Umgang angenommen. Es umfasst knapp 94 Milliarden Franken.",
+      "titel": "Nationalrat genehmigt Budget 2027",
+      "kurz": "Der Nationalrat hat das Budget 2027 im zweiten Umgang gutgeheissen. Es umfasst knapp 94 Milliarden Franken.",
       "punkte": [
-        "Zugestimmt haben SP, GLP, Mitte und FDP, die SVP sagt Nein.",
+        "SP, GLP, Mitte und FDP stimmen zu, die SVP sagt Nein.",
         "Die Allianz kam laut Tages-Anzeiger nur wegen der Uneinigkeit im bürgerlichen Lager zustande.",
-        "Ein SVP-Sparantrag sorgte für Streit im Rat: SP-Nationalrätin Funiciello nannte ihn eine «bodenlose Frechheit»."
+        "Im Rat gab es Streit um einen SVP-Sparantrag, den SP-Nationalrätin Funiciello scharf kritisierte."
       ],
       "einordnung": "",
       "zahl": {
@@ -34,12 +34,12 @@
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "G-20-Gipfel: USA und China wollen Zollpause verlängern",
-      "kurz": "Am G-20-Gipfel in Miami dürften kaum gemeinsame Abkommen entstehen. Die Chancen stehen aber gut, dass China und die USA ihren «Waffenstillstand» im Zollstreit verlängern.",
+      "titel": "G20-Gipfel in Miami: Zollstreit im Fokus",
+      "kurz": "Am G20-Gipfel in Trumps Golfhotel in Miami sind kaum multilaterale Abkommen zu erwarten. Gute Chancen gibt es laut NZZ, dass China und die USA ihren «Waffenstillstand» im Zollstreit verlängern.",
       "punkte": [
-        "Der Gipfel der zwanzig grössten Industrienationen findet in Trumps Golfhotel in Miami statt.",
-        "Multilaterale Abkommen sind laut NZZ kaum zu erwarten.",
-        "Auf der Agenda stehen laut BBC auch Kriege und die Risiken künstlicher Intelligenz."
+        "Xi Jinping verurteilt am Gipfel «Protektionismus», Trump wirbt für Investitionen in den USA.",
+        "Meloni und Carney widersprechen Russland, laut Handelsblatt wird Putin zudem zur Beendigung des Ukraine-Kriegs aufgefordert.",
+        "Neben Handelskonflikten und Kriegen stehen laut BBC auch die Risiken durch künstliche Intelligenz auf der Agenda."
       ],
       "einordnung": "",
       "zahl": null,
@@ -53,9 +53,14 @@
           "name": "BBC",
           "titel": "Trade wars, real wars and the economics of the G20",
           "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "+++ G20-Gipfel in USA +++: Meloni und Carney kontern Russland beim G20-Gipfel",
+          "link": "https://www.handelsblatt.com/politik/international/usa-meloni-und-carney-kontern-russland-beim-g20-gipfel/29669594.html"
         }
       ],
-      "bestaetigt": 2,
+      "bestaetigt": 3,
       "feed_fehler": {}
     },
     {
