@@ -1,20 +1,20 @@
 {
-  "stand": "2026-12-16T00:42+00:00",
+  "stand": "2026-12-16T15:15+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "KI-Effekt trifft Schweizer Arbeitsmarkt früher",
-      "kurz": "Eine neue KOF-Studie misst in der Schweiz seit der Einführung von Chat-GPT einen markanten Anstieg der Arbeitslosigkeit. Das Land ist früher betroffen als viele andere.",
+      "titel": "KI trifft Schweizer Arbeitsmarkt früher",
+      "kurz": "Eine neue KOF-Studie misst seit der Einführung von Chat-GPT einen markanten Anstieg der Arbeitslosigkeit in der Schweiz. Die Schweiz ist früher betroffen als viele andere Länder.",
       "punkte": [
-        "Manche Branchen haben bis zu viermal mehr Arbeitslose wegen KI.",
+        "Bis zu 30 000 Arbeitslose zusätzlich werden genannt.",
         "Akademiker sind doppelt so häufig betroffen.",
-        "Die Kosten gehen laut NZZ schon jetzt in die Milliarden."
+        "In manchen Branchen gibt es bis zu viermal mehr Arbeitslose wegen KI."
       ],
-      "einordnung": "Die Studie zeigt, dass KI am Schweizer Arbeitsmarkt bereits messbar ist. Besonders betroffen sind akademische Berufe und einzelne Branchen. Welche Branchen das genau sind, geht aus den Texten nicht hervor.",
+      "einordnung": "Laut den Berichten zeigt sich der KI-Effekt in der Schweiz früher als in anderen Ländern. Betroffen sind vor allem Akademiker und einzelne Branchen. Welche Branchen das genau sind, geht aus den Texten nicht hervor.",
       "zahl": {
         "wert": "30 000",
-        "label": "zusätzliche Arbeitslose, höchstens"
+        "label": "zusätzliche Arbeitslose in der Schweiz (bis zu)"
       },
       "quellen": [
         {
@@ -26,6 +26,33 @@
           "name": "NZZ",
           "titel": "Bis zu 30 000 Arbeitslose zusätzlich: Warum der KI-Effekt die Schweiz früher trifft als viele andere Länder",
           "link": "https://www.nzz.ch/wirtschaft/steigende-arbeitslosigkeit-wegen-ki-zuercher-oekonomen-erachten-den-effekt-als-vergleichbar-mit-jenem-in-der-covid-pandemie-ld.10092170"
+        }
+      ],
+      "bestaetigt": 2,
+      "feed_fehler": {}
+    },
+    {
+      "id": "wirtschaft_global",
+      "name": "Wirtschaft global",
+      "titel": "Laut China: Chip-Kooperation von Trump und Xi",
+      "kurz": "Donald Trump und Xi Jinping haben sich laut chinesischer Seite darauf geeinigt, bei Halbleitern zusammenzuarbeiten. Trump soll angeboten haben, mehr Chips zu exportieren.",
+      "punkte": [
+        "Die Angaben stammen von chinesischen Staatsmedien. Eine Bestätigung der US-Seite steht in den Texten nicht.",
+        "Das Angebot kommt, obwohl Nvidia wegen eines Skandals unter Beobachtung steht.",
+        "Laut Spiegel soll Nvidia-Chef Jensen Huang weitere Affären mit Ausländerinnen eingeräumt haben."
+      ],
+      "einordnung": "",
+      "zahl": null,
+      "quellen": [
+        {
+          "name": "FT",
+          "titel": "China says Trump and Xi agreed to ‘co-operate’ on chips",
+          "link": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1"
+        },
+        {
+          "name": "Spiegel",
+          "titel": "USA und China vereinbaren offenbar Chip-Kooperation - Jensen Huang soll weitere Affären eingeräumt haben",
+          "link": "https://www.spiegel.de/wirtschaft/usa-und-china-vereinbaren-offenbar-chip-kooperation-jensen-huang-soll-weitere-affaeren-eingeraeumt-haben-a-62c172e4-9afe-4e13-89c1-fd9d6edf0df5#ref=rss"
         }
       ],
       "bestaetigt": 2,
@@ -63,7 +90,7 @@
       "einordnung": "",
       "zahl": {
         "wert": "2038",
-        "label": "Jahr der möglichen Olympischen Winterspiele in der Schweiz"
+        "label": "Jahr der Olympischen Winterspiele, für das sich die Schweiz bewirbt"
       },
       "quellen": [
         {
@@ -73,8 +100,8 @@
         },
         {
           "name": "SRF",
-          "titel": "«Switzerland 2038» – Schweizer Olympiakandidatur geht in den «gezielten Dialog»",
-          "link": "https://www.srf.ch/sport/mehr-sport/switzerland-2038-schweizer-olympiakandidatur-geht-in-den-gezielten-dialog"
+          "titel": "«Switzerland 2038» – Schweizer Olympia-Kandidatur geht in den «gezielten Dialog»",
+          "link": "https://www.srf.ch/sport/mehr-sport/switzerland-2038-schweizer-olympia-kandidatur-geht-in-den-gezielten-dialog"
         }
       ],
       "bestaetigt": 2,
