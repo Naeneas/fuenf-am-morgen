@@ -1,31 +1,31 @@
 {
-  "stand": "2026-12-14T21:32+00:00",
+  "stand": "2026-12-16T00:11+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Nationalrat genehmigt Budget 2027",
-      "kurz": "Der Nationalrat hat das Budget 2027 im zweiten Umgang gutgeheissen. Es umfasst knapp 94 Milliarden Franken.",
+      "titel": "KI-Effekt trifft Schweizer Arbeitsmarkt früh",
+      "kurz": "Eine neue KOF-Studie misst seit der Einführung von Chat-GPT einen markanten Anstieg der Arbeitslosigkeit in der Schweiz. Die Schweiz ist früher betroffen als viele andere Länder.",
       "punkte": [
-        "SP, GLP, Mitte und FDP stimmen zu, die SVP sagt Nein.",
-        "Die Allianz kam laut Tages-Anzeiger nur wegen der Uneinigkeit im bürgerlichen Lager zustande.",
-        "Im Rat gab es Streit um einen SVP-Sparantrag, den SP-Nationalrätin Funiciello scharf kritisierte."
+        "Bis zu 30 000 zusätzliche Arbeitslose werden genannt.",
+        "Manche Branchen haben bis zu viermal mehr Arbeitslose wegen KI.",
+        "Akademiker sind doppelt so häufig betroffen. Die Kosten gehen laut NZZ schon jetzt in die Milliarden."
       ],
-      "einordnung": "",
+      "einordnung": "Die Studie zeigt, dass KI in der Schweiz schon heute am Arbeitsmarkt messbar ist. Besonders betroffen sind bestimmte Branchen und Personen mit Hochschulabschluss. Warum die Schweiz früher betroffen ist, geht aus den vorliegenden Texten nicht hervor.",
       "zahl": {
-        "wert": "knapp 94 Milliarden Franken",
-        "label": "Umfang des Voranschlags 2027"
+        "wert": "30 000",
+        "label": "zusätzliche Arbeitslose (bis zu)"
       },
       "quellen": [
         {
-          "name": "Tages-Anzeiger",
-          "titel": "Zoff im Parlament: Funiciello über SVP-Sparantrag: «Das ist nur noch eine bodenlose Frechheit, schämt euch!»",
-          "link": "https://www.tagesanzeiger.ch/budget-2027-mitte-links-setzt-sich-im-nationalrat-durch-511930115429"
+          "name": "SRF",
+          "titel": "Studie der KOF – Stellenabbau durch KI: Darum ist die Schweiz früh betroffen",
+          "link": "https://www.srf.ch/news/wirtschaft/studie-der-kof-stellenabbau-durch-ki-darum-ist-die-schweiz-frueh-betroffen"
         },
         {
           "name": "NZZ",
-          "titel": "Budget 2027: Mitte-links rauft sich zusammen, die SVP sagt Nein",
-          "link": "https://www.nzz.ch/schweiz/kompromiss-beim-umstrittenen-budget-2027-der-nationalrat-legt-seinen-anfaenglichen-widerstand-ab-ld.10091879"
+          "titel": "Bis zu 30 000 Arbeitslose zusätzlich: Warum der KI-Effekt die Schweiz früher trifft als viele andere Länder",
+          "link": "https://www.nzz.ch/wirtschaft/steigende-arbeitslosigkeit-wegen-ki-zuercher-oekonomen-erachten-den-effekt-als-vergleichbar-mit-jenem-in-der-covid-pandemie-ld.10092170"
         }
       ],
       "bestaetigt": 2,
@@ -34,49 +34,47 @@
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "G20-Gipfel in Miami: Zollstreit im Fokus",
-      "kurz": "Am G20-Gipfel in Trumps Golfhotel in Miami sind kaum multilaterale Abkommen zu erwarten. Gute Chancen gibt es laut NZZ, dass China und die USA ihren «Waffenstillstand» im Zollstreit verlängern.",
+      "titel": "USA schliessen Handelsabkommen mit Indien und Vietnam",
+      "kurz": "US-Präsident Donald Trump hat am G20-Gipfel in Miami Handelsabkommen mit Indien und Vietnam abgeschlossen. Es geht um tiefere Zölle auf US-Exporte und den Kauf von Flugzeugen.",
       "punkte": [
-        "Xi Jinping verurteilt am Gipfel «Protektionismus», Trump wirbt für Investitionen in den USA.",
-        "Meloni und Carney widersprechen Russland, laut Handelsblatt wird Putin zudem zur Beendigung des Ukraine-Kriegs aufgefordert.",
-        "Neben Handelskonflikten und Kriegen stehen laut BBC auch die Risiken durch künstliche Intelligenz auf der Agenda."
+        "Laut Trump sollen die Abkommen Zölle auf US-Exporte senken.",
+        "Profitieren sollen Landwirtschaft, Rüstung und Luftfahrt der USA.",
+        "Allein das Abkommen mit Indien soll mindestens 500 Milliarden US-Dollar umfassen."
       ],
       "einordnung": "",
-      "zahl": null,
+      "zahl": {
+        "wert": "500 Milliarden US-Dollar",
+        "label": "mindestens, Umfang des Abkommens mit Indien"
+      },
       "quellen": [
         {
-          "name": "NZZ",
-          "titel": "Am G-20-Gipfeltreffen wollen Xi Jinping und Donald Trump ihren Handelskonflikt einfrieren",
-          "link": "https://www.nzz.ch/wirtschaft/in-miami-wollen-xi-jinping-und-donald-trump-ihren-handelskonflikt-einfrieren-aber-das-ist-einfacher-gesagt-als-getan-ld.10090232"
-        },
-        {
           "name": "BBC",
-          "titel": "Trade wars, real wars and the economics of the G20",
-          "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
+          "titel": "US signs trade deals with Vietnam and India at G20",
+          "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Handelsblatt",
-          "titel": "+++ G20-Gipfel in USA +++: Meloni und Carney kontern Russland beim G20-Gipfel",
-          "link": "https://www.handelsblatt.com/politik/international/usa-meloni-und-carney-kontern-russland-beim-g20-gipfel/29669594.html"
+          "name": "Spiegel",
+          "titel": "Donald Trump schließt bei G20 neue Handelsabkommen mit Indien und Vietnam",
+          "link": "https://www.spiegel.de/wirtschaft/usa-trump-schliesst-bei-g20-neue-handelsabkommen-mit-indien-und-vietnam-a-10f28121-e7a4-4660-b969-2fa8b03d33be#ref=rss"
         }
       ],
-      "bestaetigt": 3,
+      "bestaetigt": 2,
       "feed_fehler": {}
     },
     {
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Bei Seepferdchen wird der Vater schwanger",
-      "kurz": "Das Weibchen legt die Eier in eine Bruttasche des Männchens. Er trägt den Nachwuchs aus und bringt die Jungen zur Welt.",
+      "titel": "Libellen gibt es seit Urzeiten",
+      "kurz": "Libellenartige Insekten gab es schon vor über 300 Millionen Jahren, lange vor den Dinosauriern. Manche hatten damals Flügel mit fast 70 cm Spannweite.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Seepferdchen",
-          "link": "https://de.wikipedia.org/w/index.php?search=Seepferdchen"
+          "titel": "Meganeura",
+          "link": "https://de.wikipedia.org/w/index.php?search=Meganeura"
         }
       ],
       "bestaetigt": 0,
@@ -85,20 +83,31 @@
     {
       "id": "sport",
       "name": "Sport",
-      "fakt": true,
-      "titel": "Ein Muni als Siegerpreis",
-      "kurz": "Der Schwingerkönig am Eidgenössischen bekommt traditionell einen Muni als Lebendpreis.",
-      "punkte": [],
+      "titel": "Schweizer Olympiakandidatur 2038 kommt voran",
+      "kurz": "Die Schweizer Kandidatur für die Olympischen Winterspiele 2038 hat die drittletzte Hürde genommen. Das IOK leitet die nächste Phase ein, den «gezielten Dialog».",
+      "punkte": [
+        "Die Kandidatur läuft unter dem Namen «Switzerland 2038».",
+        "Das IOK startet die nächste Phase des Verfahrens.",
+        "Die definitive Vergabe könnte bereits Ende April erfolgen."
+      ],
       "einordnung": "",
-      "zahl": null,
+      "zahl": {
+        "wert": "2038",
+        "label": "Jahr der Olympischen Winterspiele, für das sich die Schweiz bewirbt"
+      },
       "quellen": [
         {
-          "name": "Wikipedia",
-          "titel": "Eidgenössisches Schwing- und Älplerfest",
-          "link": "https://de.wikipedia.org/w/index.php?search=Eidgen%C3%B6ssisches%20Schwing-%20und%20%C3%84lplerfest"
+          "name": "NZZ",
+          "titel": "Schweizer Olympiakandidatur geht in den «gezielten Dialog»",
+          "link": "https://www.nzz.ch/sport/schweizer-olympiakandidatur-geht-in-den-gezielten-dialog-ld.10093440"
+        },
+        {
+          "name": "SRF",
+          "titel": "«Switzerland 2038» – Schweizer Olympiakandidatur geht in den «gezielten Dialog»",
+          "link": "https://www.srf.ch/sport/mehr-sport/switzerland-2038-schweizer-olympiakandidatur-geht-in-den-gezielten-dialog"
         }
       ],
-      "bestaetigt": 0,
+      "bestaetigt": 2,
       "feed_fehler": {}
     }
   ]
