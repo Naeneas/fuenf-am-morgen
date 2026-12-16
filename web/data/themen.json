@@ -1,20 +1,20 @@
 {
-  "stand": "2026-12-16T00:11+00:00",
+  "stand": "2026-12-16T00:42+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "KI-Effekt trifft Schweizer Arbeitsmarkt früh",
-      "kurz": "Eine neue KOF-Studie misst seit der Einführung von Chat-GPT einen markanten Anstieg der Arbeitslosigkeit in der Schweiz. Die Schweiz ist früher betroffen als viele andere Länder.",
+      "titel": "KI-Effekt trifft Schweizer Arbeitsmarkt früher",
+      "kurz": "Eine neue KOF-Studie misst in der Schweiz seit der Einführung von Chat-GPT einen markanten Anstieg der Arbeitslosigkeit. Das Land ist früher betroffen als viele andere.",
       "punkte": [
-        "Bis zu 30 000 zusätzliche Arbeitslose werden genannt.",
         "Manche Branchen haben bis zu viermal mehr Arbeitslose wegen KI.",
-        "Akademiker sind doppelt so häufig betroffen. Die Kosten gehen laut NZZ schon jetzt in die Milliarden."
+        "Akademiker sind doppelt so häufig betroffen.",
+        "Die Kosten gehen laut NZZ schon jetzt in die Milliarden."
       ],
-      "einordnung": "Die Studie zeigt, dass KI in der Schweiz schon heute am Arbeitsmarkt messbar ist. Besonders betroffen sind bestimmte Branchen und Personen mit Hochschulabschluss. Warum die Schweiz früher betroffen ist, geht aus den vorliegenden Texten nicht hervor.",
+      "einordnung": "Die Studie zeigt, dass KI am Schweizer Arbeitsmarkt bereits messbar ist. Besonders betroffen sind akademische Berufe und einzelne Branchen. Welche Branchen das genau sind, geht aus den Texten nicht hervor.",
       "zahl": {
         "wert": "30 000",
-        "label": "zusätzliche Arbeitslose (bis zu)"
+        "label": "zusätzliche Arbeitslose, höchstens"
       },
       "quellen": [
         {
@@ -26,36 +26,6 @@
           "name": "NZZ",
           "titel": "Bis zu 30 000 Arbeitslose zusätzlich: Warum der KI-Effekt die Schweiz früher trifft als viele andere Länder",
           "link": "https://www.nzz.ch/wirtschaft/steigende-arbeitslosigkeit-wegen-ki-zuercher-oekonomen-erachten-den-effekt-als-vergleichbar-mit-jenem-in-der-covid-pandemie-ld.10092170"
-        }
-      ],
-      "bestaetigt": 2,
-      "feed_fehler": {}
-    },
-    {
-      "id": "wirtschaft_global",
-      "name": "Wirtschaft global",
-      "titel": "USA schliessen Handelsabkommen mit Indien und Vietnam",
-      "kurz": "US-Präsident Donald Trump hat am G20-Gipfel in Miami Handelsabkommen mit Indien und Vietnam abgeschlossen. Es geht um tiefere Zölle auf US-Exporte und den Kauf von Flugzeugen.",
-      "punkte": [
-        "Laut Trump sollen die Abkommen Zölle auf US-Exporte senken.",
-        "Profitieren sollen Landwirtschaft, Rüstung und Luftfahrt der USA.",
-        "Allein das Abkommen mit Indien soll mindestens 500 Milliarden US-Dollar umfassen."
-      ],
-      "einordnung": "",
-      "zahl": {
-        "wert": "500 Milliarden US-Dollar",
-        "label": "mindestens, Umfang des Abkommens mit Indien"
-      },
-      "quellen": [
-        {
-          "name": "BBC",
-          "titel": "US signs trade deals with Vietnam and India at G20",
-          "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Spiegel",
-          "titel": "Donald Trump schließt bei G20 neue Handelsabkommen mit Indien und Vietnam",
-          "link": "https://www.spiegel.de/wirtschaft/usa-trump-schliesst-bei-g20-neue-handelsabkommen-mit-indien-und-vietnam-a-10f28121-e7a4-4660-b969-2fa8b03d33be#ref=rss"
         }
       ],
       "bestaetigt": 2,
@@ -83,7 +53,7 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Schweizer Olympiakandidatur 2038 kommt voran",
+      "titel": "Schweizer Olympia-Kandidatur kommt voran",
       "kurz": "Die Schweizer Kandidatur für die Olympischen Winterspiele 2038 hat die drittletzte Hürde genommen. Das IOK leitet die nächste Phase ein, den «gezielten Dialog».",
       "punkte": [
         "Die Kandidatur läuft unter dem Namen «Switzerland 2038».",
@@ -93,7 +63,7 @@
       "einordnung": "",
       "zahl": {
         "wert": "2038",
-        "label": "Jahr der Olympischen Winterspiele, für das sich die Schweiz bewirbt"
+        "label": "Jahr der möglichen Olympischen Winterspiele in der Schweiz"
       },
       "quellen": [
         {
