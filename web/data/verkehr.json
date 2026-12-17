@@ -1,63 +1,13 @@
 {
-  "stand": "2026-12-17T10:52+00:00",
+  "stand": "2026-12-17T11:15+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
   "zaehler": {
-    "baustellen": 12,
+    "baustellen": 7,
     "sperrungen": 0,
     "staus": 1,
     "neu": 0
   },
   "meldungen": [
-    {
-      "typ": "baustelle",
-      "ort": "Seestrasse, Horgen",
-      "was": "Anpassung der Strasse und Änderung der Verkehrsführung auf der Seestrasse.",
-      "verkehr": "Die Fahrspur wird umgeleitet. (Baustelle Seestrasse 128) mit Verkehrsdienst.",
-      "von": "2025-05-26",
-      "bis": "2027-12-20",
-      "neu": false,
-      "quelle": "Kanton Zürich"
-    },
-    {
-      "typ": "baustelle",
-      "ort": "Einsiedlerstrasse zwischen Haus 12 und Rothusweg, Wädenswil",
-      "was": "Tiefbauarbeiten (Bauinstallationsplatz), Dritte.",
-      "verkehr": "Verkehrsführung mit Lichtsignalanlage.",
-      "von": "2025-09-01",
-      "bis": "2027-03-26",
-      "neu": false,
-      "quelle": "Kanton Zürich"
-    },
-    {
-      "typ": "baustelle",
-      "ort": "Seestrasse zwischen SOB Bahnübergang bis Bahnhof Kreisel, Wädenswil",
-      "was": "Werkleitungsarbeiten (Wasser, Fernwärme, EKZ) Stadt Wädenswil.",
-      "verkehr": "Verkehrsführung mit Einbahnverkehr und Lichtsignalanlage. Teilweise Verkehrsdienst. Bauweise in Etappen.",
-      "von": "2026-06-01",
-      "bis": "2026-12-18",
-      "neu": false,
-      "quelle": "Kanton Zürich"
-    },
-    {
-      "typ": "baustelle",
-      "ort": "Thalwil, Seestrasse 6, Thalwil",
-      "was": "Tiefbauarbeiten Wasser. Dritte. / Installations und Abladeplatz. Dritte",
-      "verkehr": "Verkehrsführung mit Lichtsignalanlage",
-      "von": "2026-09-28",
-      "bis": "2027-08-31",
-      "neu": false,
-      "quelle": "Kanton Zürich"
-    },
-    {
-      "typ": "baustelle",
-      "ort": "Thalwil - Horgen Seestrasse, Oberrieden",
-      "was": "Leitungsbau: Neu Abwasserleitung Thalwil - Horgen. Gemeinden Thalwil / Oberrieden / Horgen",
-      "verkehr": "Verkehrsführung mit Lichtsignalanlagen. Etappenweise verschoben in 2 Baugruppen.",
-      "von": "2026-10-05",
-      "bis": "2028-11-17",
-      "neu": false,
-      "quelle": "Kanton Zürich"
-    },
     {
       "typ": "baustelle",
       "ort": "A3 Zürich-Süd – Zürich-West",
@@ -141,14 +91,13 @@
   ],
   "quellen": {
     "zh": {
-      "ok": true,
-      "anzahl": 5,
-      "info": "ms:ogd-0028_giszhpub_tba_str_baustellen_f"
+      "ok": false,
+      "fehler": "<urlopen error timed out>"
     },
     "astra": {
       "ok": true,
       "anzahl": 8,
-      "info": "327 Meldungen CH, 25 auf der A3, 8 auf eurer Strecke"
+      "info": "324 Meldungen CH, 25 auf der A3, 8 auf eurer Strecke"
     }
   }
 }

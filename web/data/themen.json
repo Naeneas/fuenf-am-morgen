@@ -1,17 +1,17 @@
 {
-  "stand": "2026-12-17T10:52+00:00",
+  "stand": "2026-12-17T11:15+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Zollstreit: Bundesrat verlor zeitweise Kontrolle",
+      "titel": "Zollstreit: Kritik an Rolle der Wirtschaft",
       "kurz": "Die Geschäftsprüfungskommission des Ständerates hat die Verhandlungen mit den USA im Zollstreit untersucht. Sie hält die Einbindung von Privatunternehmern für unabdingbar, sieht aber Mängel: Zeitweise habe die Regierung die Kontrolle verloren.",
       "punkte": [
-        "Die Kommission nennt die Einbindung der Privatunternehmer «unabdingbar», stellt den Behörden aber insgesamt ein durchwachsenes Zeugnis aus.",
-        "Partners-Group-Mitgründer Gantner spielte laut Bericht eine zentrale Rolle und soll Keller-Sutter am Telefon «gedroht» haben.",
-        "Selbst im Bundesrat gab es laut Bericht «massive Bedenken»."
+        "Die Kommission nennt die Einbindung der Privatunternehmer «unabdingbar».",
+        "Zeitweise verlor die Regierung laut Bericht die Kontrolle über die Verhandlungen.",
+        "Laut Tages-Anzeiger gab es selbst im Bundesrat «massive Bedenken». Partners-Group-Mitgründer Gantner soll Bundesrätin Keller-Sutter am Telefon «gedroht» haben."
       ],
-      "einordnung": "Der Bericht zeigt, dass der Bund im Zollstreit auf die Hilfe der Wirtschaft angewiesen war, die Führung aber nicht immer klar bei der Regierung lag. Ob und welche Konsequenzen daraus folgen, geht aus den Texten nicht hervor.",
+      "einordnung": "",
       "zahl": null,
       "quellen": [
         {
@@ -20,14 +20,14 @@
           "link": "https://www.nzz.ch/wirtschaft/ein-ahnungsloser-bundesrat-eine-vorpreschende-staatssekretaerin-und-bestens-vernetzte-unternehmer-was-im-schweizer-zollstreit-wirklich-geschah-ld.10093319"
         },
         {
-          "name": "Tages-Anzeiger",
-          "titel": "Untersuchung zu US-Zöllen: Nach Eklat mit Trump: Milliardär Gantner soll Keller-Sutter am Telefon «gedroht» haben",
-          "link": "https://www.tagesanzeiger.ch/gantner-keller-sutter-beklagt-problematischen-anruf-628874750486"
-        },
-        {
           "name": "SRF",
           "titel": "Untersuchungsbericht – Wie der Bundesrat im Zollstreit den Lead an die Wirtschaft verlor",
           "link": "https://www.srf.ch/news/wirtschaft/untersuchungsbericht-wie-der-bundesrat-im-zollstreit-den-lead-an-die-wirtschaft-verlor"
+        },
+        {
+          "name": "Tages-Anzeiger",
+          "titel": "Untersuchung zu US-Zöllen: Nach Eklat mit Trump: Milliardär Gantner soll Keller-Sutter am Telefon «gedroht» haben",
+          "link": "https://www.tagesanzeiger.ch/gantner-keller-sutter-beklagt-problematischen-anruf-628874750486"
         }
       ],
       "bestaetigt": 3,
@@ -37,11 +37,11 @@
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
       "titel": "EU und Indien unterzeichnen Handelsabkommen",
-      "kurz": "Die EU und Indien haben ein Freihandelsabkommen unterzeichnet. Premier Modi nennt es die «Mutter aller Deals».",
+      "kurz": "Die EU und Indien haben ein Handelsabkommen unterzeichnet, das Märkte öffnen und die Beziehungen neu ausrichten soll. Premier Modi nennt es die «Mutter aller Deals».",
       "punkte": [
-        "Das Abkommen öffnet Märkte und prägt die Beziehungen neu, während die USA unter Trump Zölle erhöhen.",
+        "Das Abkommen entsteht vor dem Hintergrund der globalen Zollkonflikte unter Trump.",
         "Chancen sieht Spiegel vor allem für die deutsche Auto- und Pharmaindustrie.",
-        "Es bleiben Hürden, welche genau, geht aus den Texten nicht hervor."
+        "Es bleiben Hürden."
       ],
       "einordnung": "",
       "zahl": null,
@@ -58,7 +58,9 @@
         }
       ],
       "bestaetigt": 2,
-      "feed_fehler": {}
+      "feed_fehler": {
+        "Handelsblatt": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "id": "tierwelt",
@@ -82,14 +84,14 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Schweiz erstmals am World Cup of Hockey",
-      "kurz": "Das Schweizer Eishockey-Nationalteam spielt im Februar 2028 zum ersten Mal am World Cup of Hockey. Das Länderturnier wird von der NHL organisiert.",
+      "titel": "Schweiz spielt 2028 am World Cup of Hockey",
+      "kurz": "Das Schweizer Eishockey-Nationalteam nimmt im Februar 2028 erstmals am World Cup of Hockey teil. Das Länderturnier wird von der NHL organisiert.",
       "punkte": [
-        "Premiere für die Schweiz am NHL-Länderturnier im Februar 2028",
-        "Am Turnier messen sich die besten Nationalteams der Welt",
-        "Die National League unterbricht dafür ihren Spielbetrieb"
+        "Es ist die Premiere der Schweiz an diesem Turnier.",
+        "Das Nationalteam misst sich mit den besten Nationalteams der Welt.",
+        "Die National League unterbricht dafür ihren Spielbetrieb."
       ],
-      "einordnung": "Für Eishockey-Fans heisst das: Im Februar 2028 gibt es das Nationalteam auf dieser grossen Bühne zu sehen. Die National League macht dafür Pause, die Liga-Spiele ruhen also in dieser Zeit.",
+      "einordnung": "Für Eishockey-Fans in der Schweiz heisst das: Im Februar 2028 gibt es Spiele des Nationalteams gegen die Besten der Welt. Weil die National League pausiert, fällt in dieser Zeit der normale Ligabetrieb aus.",
       "zahl": null,
       "quellen": [
         {
