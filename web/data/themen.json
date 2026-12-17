@@ -1,28 +1,60 @@
 {
-  "stand": "2026-12-16T15:37+00:00",
+  "stand": "2026-12-17T10:52+00:00",
   "themen": [
+    {
+      "id": "wirtschaft_ch",
+      "name": "Wirtschaft Schweiz",
+      "titel": "Zollstreit: Bundesrat verlor zeitweise Kontrolle",
+      "kurz": "Die Geschäftsprüfungskommission des Ständerates hat die Verhandlungen mit den USA im Zollstreit untersucht. Sie hält die Einbindung von Privatunternehmern für unabdingbar, sieht aber Mängel: Zeitweise habe die Regierung die Kontrolle verloren.",
+      "punkte": [
+        "Die Kommission nennt die Einbindung der Privatunternehmer «unabdingbar», stellt den Behörden aber insgesamt ein durchwachsenes Zeugnis aus.",
+        "Partners-Group-Mitgründer Gantner spielte laut Bericht eine zentrale Rolle und soll Keller-Sutter am Telefon «gedroht» haben.",
+        "Selbst im Bundesrat gab es laut Bericht «massive Bedenken»."
+      ],
+      "einordnung": "Der Bericht zeigt, dass der Bund im Zollstreit auf die Hilfe der Wirtschaft angewiesen war, die Führung aber nicht immer klar bei der Regierung lag. Ob und welche Konsequenzen daraus folgen, geht aus den Texten nicht hervor.",
+      "zahl": null,
+      "quellen": [
+        {
+          "name": "NZZ",
+          "titel": "Ein ahnungsloser Bundesrat, eine vorpreschende Staatssekretärin und bestens vernetzte Unternehmer: was im Schweizer Zollstreit wirklich geschah",
+          "link": "https://www.nzz.ch/wirtschaft/ein-ahnungsloser-bundesrat-eine-vorpreschende-staatssekretaerin-und-bestens-vernetzte-unternehmer-was-im-schweizer-zollstreit-wirklich-geschah-ld.10093319"
+        },
+        {
+          "name": "Tages-Anzeiger",
+          "titel": "Untersuchung zu US-Zöllen: Nach Eklat mit Trump: Milliardär Gantner soll Keller-Sutter am Telefon «gedroht» haben",
+          "link": "https://www.tagesanzeiger.ch/gantner-keller-sutter-beklagt-problematischen-anruf-628874750486"
+        },
+        {
+          "name": "SRF",
+          "titel": "Untersuchungsbericht – Wie der Bundesrat im Zollstreit den Lead an die Wirtschaft verlor",
+          "link": "https://www.srf.ch/news/wirtschaft/untersuchungsbericht-wie-der-bundesrat-im-zollstreit-den-lead-an-die-wirtschaft-verlor"
+        }
+      ],
+      "bestaetigt": 3,
+      "feed_fehler": {}
+    },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Chip-Kooperation USA–China, Tech-Aktien im Plus",
-      "kurz": "Laut chinesischer Seite haben Donald Trump und Xi Jinping vereinbart, bei Halbleitern zusammenzuarbeiten. An den US-Börsen legen Tech- und KI-Aktien zu, die Nasdaq startet im Plus.",
+      "titel": "EU und Indien unterzeichnen Handelsabkommen",
+      "kurz": "Die EU und Indien haben ein Freihandelsabkommen unterzeichnet. Premier Modi nennt es die «Mutter aller Deals».",
       "punkte": [
-        "Die Angaben zur Chip-Kooperation stammen von chinesischer Seite, unter anderem von Xinhua.",
-        "Tech-Aktien führen die Gewinne an den US-Börsen an, KI-Aktien erholen sich.",
-        "Die Sorgen um steigende Zinsen halten an."
+        "Das Abkommen öffnet Märkte und prägt die Beziehungen neu, während die USA unter Trump Zölle erhöhen.",
+        "Chancen sieht Spiegel vor allem für die deutsche Auto- und Pharmaindustrie.",
+        "Es bleiben Hürden, welche genau, geht aus den Texten nicht hervor."
       ],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
-          "name": "Handelsblatt",
-          "titel": "US-Börsen: KI-Aktien erholen sich – Nasdaq startet im Plus",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-ki-aktien-erholen-sich-nasdaq-startet-im-plus/100278287.html"
+          "name": "BBC",
+          "titel": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Spiegel",
-          "titel": "USA und China vereinbaren offenbar Chip-Kooperation - Jensen Huang soll weitere Affären eingeräumt haben",
-          "link": "https://www.spiegel.de/wirtschaft/usa-und-china-vereinbaren-offenbar-chip-kooperation-jensen-huang-soll-weitere-affaeren-eingeraeumt-haben-a-62c172e4-9afe-4e13-89c1-fd9d6edf0df5#ref=rss"
+          "titel": "EU und Indien unterzeichnen Abkommen für riesige Freihandelszone",
+          "link": "https://www.spiegel.de/wirtschaft/eu-und-indien-unterzeichnen-abkommen-fuer-riesige-freihandelszone-a-88db2dd1-e51f-4513-8fbf-dcb3b0a93d42#ref=rss"
         }
       ],
       "bestaetigt": 2,
@@ -32,16 +64,16 @@
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Libellen gibt es seit Urzeiten",
-      "kurz": "Libellenartige Insekten gab es schon vor über 300 Millionen Jahren, lange vor den Dinosauriern. Manche hatten damals Flügel mit fast 70 cm Spannweite.",
+      "titel": "Kolibris sind Flügel-Weltmeister",
+      "kurz": "Kleine Kolibriarten schlagen bis zu 80-mal pro Sekunde mit den Flügeln und können sogar rückwärts fliegen.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Meganeura",
-          "link": "https://de.wikipedia.org/w/index.php?search=Meganeura"
+          "titel": "Kolibris",
+          "link": "https://de.wikipedia.org/w/index.php?search=Kolibris"
         }
       ],
       "bestaetigt": 0,
@@ -50,28 +82,25 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Schweizer Olympia-Kandidatur kommt weiter",
-      "kurz": "Die Schweizer Kandidatur für die Olympischen Winterspiele 2038 hat die drittletzte Hürde genommen. Das IOK leitet die nächste Phase ein, den «gezielten Dialog».",
+      "titel": "Schweiz erstmals am World Cup of Hockey",
+      "kurz": "Das Schweizer Eishockey-Nationalteam spielt im Februar 2028 zum ersten Mal am World Cup of Hockey. Das Länderturnier wird von der NHL organisiert.",
       "punkte": [
-        "Die Kandidatur trägt den Namen «Switzerland 2038».",
-        "Das IOK startet die nächste Phase des Verfahrens.",
-        "Die definitive Vergabe könnte bereits Ende April erfolgen."
+        "Premiere für die Schweiz am NHL-Länderturnier im Februar 2028",
+        "Am Turnier messen sich die besten Nationalteams der Welt",
+        "Die National League unterbricht dafür ihren Spielbetrieb"
       ],
-      "einordnung": "",
-      "zahl": {
-        "wert": "2038",
-        "label": "Jahr der möglichen Olympischen Winterspiele in der Schweiz"
-      },
+      "einordnung": "Für Eishockey-Fans heisst das: Im Februar 2028 gibt es das Nationalteam auf dieser grossen Bühne zu sehen. Die National League macht dafür Pause, die Liga-Spiele ruhen also in dieser Zeit.",
+      "zahl": null,
       "quellen": [
         {
-          "name": "NZZ",
-          "titel": "Schweizer Olympiakandidatur geht in den «gezielten Dialog»",
-          "link": "https://www.nzz.ch/sport/schweizer-olympiakandidatur-geht-in-den-gezielten-dialog-ld.10093440"
+          "name": "SRF",
+          "titel": "Länderturnier der NHL – Schweiz 2028 erstmals am World Cup of Hockey",
+          "link": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/laenderturnier-der-nhl-schweiz-2028-erstmals-am-world-cup-of-hockey"
         },
         {
-          "name": "SRF",
-          "titel": "«Switzerland 2038» – Schweizer Olympia-Kandidatur geht in den «gezielten Dialog»",
-          "link": "https://www.srf.ch/sport/mehr-sport/switzerland-2038-schweizer-olympia-kandidatur-geht-in-den-gezielten-dialog"
+          "name": "Tages-Anzeiger",
+          "titel": "Premiere für das Nationalteam: Die Schweiz nimmt erstmals am World Cup of Hockey teil",
+          "link": "https://www.tagesanzeiger.ch/world-cup-of-hockey-2028-schweiz-erstmals-dabei-333161800678"
         }
       ],
       "bestaetigt": 2,
