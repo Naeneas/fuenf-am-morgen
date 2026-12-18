@@ -1,81 +1,85 @@
 {
-  "stand": "2026-12-17T11:15+00:00",
+  "stand": "2026-12-18T10:26+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Zollstreit: Kritik an Rolle der Wirtschaft",
-      "kurz": "Die Geschäftsprüfungskommission des Ständerates hat die Verhandlungen mit den USA im Zollstreit untersucht. Sie hält die Einbindung von Privatunternehmern für unabdingbar, sieht aber Mängel: Zeitweise habe die Regierung die Kontrolle verloren.",
+      "titel": "EZB erhöht Leitzins erneut",
+      "kurz": "Die Europäische Zentralbank hebt den Leitzins um 0.25 Prozentpunkte an. Es ist die dritte Erhöhung in diesem Jahr, mit der sie auf die hohe Inflation reagiert.",
       "punkte": [
-        "Die Kommission nennt die Einbindung der Privatunternehmer «unabdingbar».",
-        "Zeitweise verlor die Regierung laut Bericht die Kontrolle über die Verhandlungen.",
-        "Laut Tages-Anzeiger gab es selbst im Bundesrat «massive Bedenken». Partners-Group-Mitgründer Gantner soll Bundesrätin Keller-Sutter am Telefon «gedroht» haben."
+        "Die EZB rechnet mit höherer Inflation und weniger Wirtschaftswachstum.",
+        "Wie es mit dem Zins weitergeht, ist offen.",
+        "Darüber entscheidet der Nachfolger der scheidenden Präsidentin Christine Lagarde."
       ],
       "einordnung": "",
-      "zahl": null,
+      "zahl": {
+        "wert": "0.25 Prozentpunkte",
+        "label": "Erhöhung des EZB-Leitzinses"
+      },
+      "quellen": [
+        {
+          "name": "SRF",
+          "titel": "Geldpolitik – EZB erhöht Leitzins um 0.25 Prozentpunkte",
+          "link": "https://www.srf.ch/news/wirtschaft/geldpolitik-ezb-erhoeht-leitzins-um-0-25-prozentpunkte"
+        },
+        {
+          "name": "NZZ",
+          "titel": "«Unter einer Wolke der Unsicherheit»: Die EZB erhöht die Leitzinsen zum dritten Mal in diesem Jahr",
+          "link": "https://www.nzz.ch/wirtschaft/275-prozent-die-ezb-erhoeht-die-leitzinsen-zum-dritten-mal-in-diesem-jahr-ld.10087289"
+        }
+      ],
+      "bestaetigt": 2,
+      "feed_fehler": {}
+    },
+    {
+      "id": "wirtschaft_global",
+      "name": "Wirtschaft global",
+      "titel": "EZB erhöht Leitzins auf 2,75 Prozent",
+      "kurz": "Die Europäische Zentralbank hebt den Leitzins auf 2,75 Prozent an. Es ist die dritte Erhöhung in diesem Jahr, die Inflation bleibt trotz Abflachung hoch.",
+      "punkte": [
+        "Die Inflation in Europa flacht ab, liegt aber weiterhin auf hohem Niveau.",
+        "EZB-Rat Kocher nennt für 2027 eine weitere mögliche Zinserhöhung. Ob und wann sie kommt, ist offen.",
+        "Der weitere Kurs wird sich unter dem Nachfolger oder der Nachfolgerin von Christine Lagarde entscheiden, die ihr Amt abgibt."
+      ],
+      "einordnung": "",
+      "zahl": {
+        "wert": "2,75 Prozent",
+        "label": "neuer Leitzins der EZB"
+      },
       "quellen": [
         {
           "name": "NZZ",
-          "titel": "Ein ahnungsloser Bundesrat, eine vorpreschende Staatssekretärin und bestens vernetzte Unternehmer: was im Schweizer Zollstreit wirklich geschah",
-          "link": "https://www.nzz.ch/wirtschaft/ein-ahnungsloser-bundesrat-eine-vorpreschende-staatssekretaerin-und-bestens-vernetzte-unternehmer-was-im-schweizer-zollstreit-wirklich-geschah-ld.10093319"
+          "titel": "«Unter einer Wolke der Unsicherheit»: Die EZB erhöht die Leitzinsen zum dritten Mal in diesem Jahr",
+          "link": "https://www.nzz.ch/wirtschaft/275-prozent-die-ezb-erhoeht-die-leitzinsen-zum-dritten-mal-in-diesem-jahr-ld.10087289"
         },
         {
-          "name": "SRF",
-          "titel": "Untersuchungsbericht – Wie der Bundesrat im Zollstreit den Lead an die Wirtschaft verlor",
-          "link": "https://www.srf.ch/news/wirtschaft/untersuchungsbericht-wie-der-bundesrat-im-zollstreit-den-lead-an-die-wirtschaft-verlor"
+          "name": "Handelsblatt",
+          "titel": "Leitzins: EZB-Prognose sieht 2027 noch eine weitere Zinserhöhung vor",
+          "link": "https://www.handelsblatt.com/finanzen/geldpolitik/leitzins-ezb-prognose-sieht-2027-noch-eine-weitere-zinserhoehung-vor/100278911.html"
         },
         {
-          "name": "Tages-Anzeiger",
-          "titel": "Untersuchung zu US-Zöllen: Nach Eklat mit Trump: Milliardär Gantner soll Keller-Sutter am Telefon «gedroht» haben",
-          "link": "https://www.tagesanzeiger.ch/gantner-keller-sutter-beklagt-problematischen-anruf-628874750486"
+          "name": "Spiegel",
+          "titel": "Inflation in Europa: EZB hebt Leitzins auf 2,75 Prozent an",
+          "link": "https://www.spiegel.de/wirtschaft/inflation-in-europa-ezb-hebt-leitzins-auf-2-75-prozent-an-a-843da66f-00d7-4ce1-9a1f-b0b0cd910b83#ref=rss"
         }
       ],
       "bestaetigt": 3,
       "feed_fehler": {}
     },
     {
-      "id": "wirtschaft_global",
-      "name": "Wirtschaft global",
-      "titel": "EU und Indien unterzeichnen Handelsabkommen",
-      "kurz": "Die EU und Indien haben ein Handelsabkommen unterzeichnet, das Märkte öffnen und die Beziehungen neu ausrichten soll. Premier Modi nennt es die «Mutter aller Deals».",
-      "punkte": [
-        "Das Abkommen entsteht vor dem Hintergrund der globalen Zollkonflikte unter Trump.",
-        "Chancen sieht Spiegel vor allem für die deutsche Auto- und Pharmaindustrie.",
-        "Es bleiben Hürden."
-      ],
-      "einordnung": "",
-      "zahl": null,
-      "quellen": [
-        {
-          "name": "BBC",
-          "titel": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-          "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Spiegel",
-          "titel": "EU und Indien unterzeichnen Abkommen für riesige Freihandelszone",
-          "link": "https://www.spiegel.de/wirtschaft/eu-und-indien-unterzeichnen-abkommen-fuer-riesige-freihandelszone-a-88db2dd1-e51f-4513-8fbf-dcb3b0a93d42#ref=rss"
-        }
-      ],
-      "bestaetigt": 2,
-      "feed_fehler": {
-        "Handelsblatt": "HTTP Error 403: Forbidden"
-      }
-    },
-    {
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Kolibris sind Flügel-Weltmeister",
-      "kurz": "Kleine Kolibriarten schlagen bis zu 80-mal pro Sekunde mit den Flügeln und können sogar rückwärts fliegen.",
+      "titel": "Ein Oktopus hat drei Herzen",
+      "kurz": "Zwei pumpen Blut durch die Kiemen, eins durch den restlichen Körper. Ihr Blut ist übrigens blau, weil es Kupfer statt Eisen transportiert.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Kolibris",
-          "link": "https://de.wikipedia.org/w/index.php?search=Kolibris"
+          "titel": "Kraken",
+          "link": "https://de.wikipedia.org/w/index.php?search=Kraken"
         }
       ],
       "bestaetigt": 0,
@@ -84,25 +88,28 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Schweiz spielt 2028 am World Cup of Hockey",
-      "kurz": "Das Schweizer Eishockey-Nationalteam nimmt im Februar 2028 erstmals am World Cup of Hockey teil. Das Länderturnier wird von der NHL organisiert.",
+      "titel": "Paris gewinnt Abfahrt in Gröden",
+      "kurz": "Dominik Paris gewinnt mit 37 Jahren die erste der zwei Abfahrten in Gröden und verhindert damit einen weiteren Sieg von Marco Odermatt. Er löst Didier Cuche als ältesten Sieger im Männer-Weltcup ab.",
       "punkte": [
-        "Es ist die Premiere der Schweiz an diesem Turnier.",
-        "Das Nationalteam misst sich mit den besten Nationalteams der Welt.",
-        "Die National League unterbricht dafür ihren Spielbetrieb."
+        "Drei Schweizer klassierten sich in den Top 8.",
+        "Nur Franz Klammer gewann mehr Weltcup-Abfahrten als Paris.",
+        "Paris sagt über Franjo von Allmen: «So ans Limit wie der Franjo würde ich heute nicht mehr gehen»."
       ],
-      "einordnung": "Für Eishockey-Fans in der Schweiz heisst das: Im Februar 2028 gibt es Spiele des Nationalteams gegen die Besten der Welt. Weil die National League pausiert, fällt in dieser Zeit der normale Ligabetrieb aus.",
-      "zahl": null,
+      "einordnung": "Den Sieg holte diesmal der Südtiroler, aus Schweizer Sicht war das Rennen trotzdem gut: Drei Fahrer landeten unter den ersten acht. Es steht noch eine zweite Abfahrt in Gröden an.",
+      "zahl": {
+        "wert": "37",
+        "label": "Jahre alt ist Dominik Paris, der älteste Sieger im Männer-Weltcup"
+      },
       "quellen": [
         {
-          "name": "SRF",
-          "titel": "Länderturnier der NHL – Schweiz 2028 erstmals am World Cup of Hockey",
-          "link": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/laenderturnier-der-nhl-schweiz-2028-erstmals-am-world-cup-of-hockey"
+          "name": "NZZ",
+          "titel": "Der Ski-Routinier Dominik Paris sagt: «So ans Limit wie der Franjo würde ich heute nicht mehr gehen»",
+          "link": "https://www.nzz.ch/sport/ski/ski-alpin-routinier-dominik-paris-ueber-die-suche-nach-dem-limit-ld.10094844"
         },
         {
-          "name": "Tages-Anzeiger",
-          "titel": "Premiere für das Nationalteam: Die Schweiz nimmt erstmals am World Cup of Hockey teil",
-          "link": "https://www.tagesanzeiger.ch/world-cup-of-hockey-2028-schweiz-erstmals-dabei-333161800678"
+          "name": "SRF",
+          "titel": "3 Schweizer in den Top 8 – Paris schnappt Odermatt den Gröden-Sieg weg",
+          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/3-schweizer-in-den-top-8-paris-schnappt-odermatt-den-groeden-sieg-weg"
         }
       ],
       "bestaetigt": 2,
