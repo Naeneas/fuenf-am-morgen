@@ -1,20 +1,20 @@
 {
-  "stand": "2026-12-18T10:26+00:00",
+  "stand": "2026-12-18T10:47+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "EZB erhöht Leitzins erneut",
-      "kurz": "Die Europäische Zentralbank hebt den Leitzins um 0.25 Prozentpunkte an. Es ist die dritte Erhöhung in diesem Jahr, mit der sie auf die hohe Inflation reagiert.",
+      "titel": "EZB erhöht Leitzins um 0.25 Punkte",
+      "kurz": "Die Europäische Zentralbank hebt den Leitzins um 0.25 Prozentpunkte an. Sie reagiert damit auf die hohe Inflation und rechnet für die Zukunft mit höherer Inflation und weniger Wirtschaftswachstum.",
       "punkte": [
-        "Die EZB rechnet mit höherer Inflation und weniger Wirtschaftswachstum.",
-        "Wie es mit dem Zins weitergeht, ist offen.",
-        "Darüber entscheidet der Nachfolger der scheidenden Präsidentin Christine Lagarde."
+        "Es ist die dritte Zinserhöhung in diesem Jahr.",
+        "Die EZB prognostiziert eine höhere Inflation und weniger Wachstum.",
+        "Der weitere Kurs ist unklar und wird unter dem Nachfolger oder der Nachfolgerin der scheidenden Präsidentin Christine Lagarde entschieden."
       ],
       "einordnung": "",
       "zahl": {
         "wert": "0.25 Prozentpunkte",
-        "label": "Erhöhung des EZB-Leitzinses"
+        "label": "Zinserhöhung der EZB"
       },
       "quellen": [
         {
@@ -35,16 +35,16 @@
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
       "titel": "EZB erhöht Leitzins auf 2,75 Prozent",
-      "kurz": "Die Europäische Zentralbank hebt den Leitzins auf 2,75 Prozent an. Es ist die dritte Erhöhung in diesem Jahr, die Inflation bleibt trotz Abflachung hoch.",
+      "kurz": "Die Europäische Zentralbank hat den Leitzins zum dritten Mal in diesem Jahr angehoben, auf 2,75 Prozent. Sie reagiert damit auf die hohe Inflation. Wie es danach weitergeht, ist offen.",
       "punkte": [
-        "Die Inflation in Europa flacht ab, liegt aber weiterhin auf hohem Niveau.",
-        "EZB-Rat Kocher nennt für 2027 eine weitere mögliche Zinserhöhung. Ob und wann sie kommt, ist offen.",
-        "Der weitere Kurs wird sich unter dem Nachfolger oder der Nachfolgerin von Christine Lagarde entscheiden, die ihr Amt abgibt."
+        "Die Erhöhung ist die dritte in diesem Jahr und eine Reaktion auf die hohe Inflation.",
+        "Laut einer EZB-Prognose ist für 2027 eine weitere Erhöhung vorgesehen. Ob und wann sie kommt, ist offen.",
+        "Den weiteren Kurs bestimmt der Nachfolger der scheidenden Präsidentin Christine Lagarde."
       ],
       "einordnung": "",
       "zahl": {
         "wert": "2,75 Prozent",
-        "label": "neuer Leitzins der EZB"
+        "label": "Leitzins der EZB nach der Anhebung"
       },
       "quellen": [
         {
@@ -56,14 +56,9 @@
           "name": "Handelsblatt",
           "titel": "Leitzins: EZB-Prognose sieht 2027 noch eine weitere Zinserhöhung vor",
           "link": "https://www.handelsblatt.com/finanzen/geldpolitik/leitzins-ezb-prognose-sieht-2027-noch-eine-weitere-zinserhoehung-vor/100278911.html"
-        },
-        {
-          "name": "Spiegel",
-          "titel": "Inflation in Europa: EZB hebt Leitzins auf 2,75 Prozent an",
-          "link": "https://www.spiegel.de/wirtschaft/inflation-in-europa-ezb-hebt-leitzins-auf-2-75-prozent-an-a-843da66f-00d7-4ce1-9a1f-b0b0cd910b83#ref=rss"
         }
       ],
-      "bestaetigt": 3,
+      "bestaetigt": 2,
       "feed_fehler": {}
     },
     {
@@ -88,14 +83,14 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Paris gewinnt Abfahrt in Gröden",
-      "kurz": "Dominik Paris gewinnt mit 37 Jahren die erste der zwei Abfahrten in Gröden und verhindert damit einen weiteren Sieg von Marco Odermatt. Er löst Didier Cuche als ältesten Sieger im Männer-Weltcup ab.",
+      "titel": "Paris gewinnt in Gröden mit 37",
+      "kurz": "Dominik Paris gewinnt die erste der zwei Gröden-Abfahrten und verhindert so einen weiteren Sieg von Marco Odermatt. Mit 37 Jahren ist der Südtiroler jetzt der älteste Sieger im Männer-Weltcup.",
       "punkte": [
-        "Drei Schweizer klassierten sich in den Top 8.",
-        "Nur Franz Klammer gewann mehr Weltcup-Abfahrten als Paris.",
-        "Paris sagt über Franjo von Allmen: «So ans Limit wie der Franjo würde ich heute nicht mehr gehen»."
+        "Paris löst Didier Cuche als ältesten Weltcup-Sieger der Männer ab.",
+        "Nur Franz Klammer hat mehr Weltcup-Abfahrten gewonnen.",
+        "Drei Schweizer fuhren in die Top 8."
       ],
-      "einordnung": "Den Sieg holte diesmal der Südtiroler, aus Schweizer Sicht war das Rennen trotzdem gut: Drei Fahrer landeten unter den ersten acht. Es steht noch eine zweite Abfahrt in Gröden an.",
+      "einordnung": "Den Sieg holte der Südtiroler, aber drei Schweizer waren in den Top 8 dabei. Paris sagt über Franjo von Allmen, so ans Limit wie dieser würde er heute nicht mehr gehen. Es folgt noch eine zweite Abfahrt in Gröden.",
       "zahl": {
         "wert": "37",
         "label": "Jahre alt ist Dominik Paris, der älteste Sieger im Männer-Weltcup"
