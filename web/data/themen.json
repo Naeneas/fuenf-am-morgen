@@ -1,61 +1,31 @@
 {
-  "stand": "2026-12-18T10:47+00:00",
+  "stand": "2026-12-19T09:57+00:00",
   "themen": [
-    {
-      "id": "wirtschaft_ch",
-      "name": "Wirtschaft Schweiz",
-      "titel": "EZB erhöht Leitzins um 0.25 Punkte",
-      "kurz": "Die Europäische Zentralbank hebt den Leitzins um 0.25 Prozentpunkte an. Sie reagiert damit auf die hohe Inflation und rechnet für die Zukunft mit höherer Inflation und weniger Wirtschaftswachstum.",
-      "punkte": [
-        "Es ist die dritte Zinserhöhung in diesem Jahr.",
-        "Die EZB prognostiziert eine höhere Inflation und weniger Wachstum.",
-        "Der weitere Kurs ist unklar und wird unter dem Nachfolger oder der Nachfolgerin der scheidenden Präsidentin Christine Lagarde entschieden."
-      ],
-      "einordnung": "",
-      "zahl": {
-        "wert": "0.25 Prozentpunkte",
-        "label": "Zinserhöhung der EZB"
-      },
-      "quellen": [
-        {
-          "name": "SRF",
-          "titel": "Geldpolitik – EZB erhöht Leitzins um 0.25 Prozentpunkte",
-          "link": "https://www.srf.ch/news/wirtschaft/geldpolitik-ezb-erhoeht-leitzins-um-0-25-prozentpunkte"
-        },
-        {
-          "name": "NZZ",
-          "titel": "«Unter einer Wolke der Unsicherheit»: Die EZB erhöht die Leitzinsen zum dritten Mal in diesem Jahr",
-          "link": "https://www.nzz.ch/wirtschaft/275-prozent-die-ezb-erhoeht-die-leitzinsen-zum-dritten-mal-in-diesem-jahr-ld.10087289"
-        }
-      ],
-      "bestaetigt": 2,
-      "feed_fehler": {}
-    },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "EZB erhöht Leitzins auf 2,75 Prozent",
-      "kurz": "Die Europäische Zentralbank hat den Leitzins zum dritten Mal in diesem Jahr angehoben, auf 2,75 Prozent. Sie reagiert damit auf die hohe Inflation. Wie es danach weitergeht, ist offen.",
+      "titel": "Japan erhöht Leitzins auf 1,5 Prozent",
+      "kurz": "Die Bank of Japan hebt den Leitzins auf 1,5 Prozent an. Das ist die dritte Erhöhung in diesem Jahr, und der Zins liegt so hoch wie seit 1995 nicht mehr.",
       "punkte": [
-        "Die Erhöhung ist die dritte in diesem Jahr und eine Reaktion auf die hohe Inflation.",
-        "Laut einer EZB-Prognose ist für 2027 eine weitere Erhöhung vorgesehen. Ob und wann sie kommt, ist offen.",
-        "Den weiteren Kurs bestimmt der Nachfolger der scheidenden Präsidentin Christine Lagarde."
+        "Dritte Zinsanhebung seit Juni, es gab zuletzt 1989 so viele Erhöhungen in einem Jahr.",
+        "Die Notenbank versucht, die Inflation unter Kontrolle zu bringen.",
+        "Der schwache Yen sorgt für Spekulationen über neue Eingriffe am Devisenmarkt."
       ],
       "einordnung": "",
       "zahl": {
-        "wert": "2,75 Prozent",
-        "label": "Leitzins der EZB nach der Anhebung"
+        "wert": "1,5 Prozent",
+        "label": "neuer Leitzins der Bank of Japan"
       },
       "quellen": [
         {
-          "name": "NZZ",
-          "titel": "«Unter einer Wolke der Unsicherheit»: Die EZB erhöht die Leitzinsen zum dritten Mal in diesem Jahr",
-          "link": "https://www.nzz.ch/wirtschaft/275-prozent-die-ezb-erhoeht-die-leitzinsen-zum-dritten-mal-in-diesem-jahr-ld.10087289"
+          "name": "BBC",
+          "titel": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+          "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Handelsblatt",
-          "titel": "Leitzins: EZB-Prognose sieht 2027 noch eine weitere Zinserhöhung vor",
-          "link": "https://www.handelsblatt.com/finanzen/geldpolitik/leitzins-ezb-prognose-sieht-2027-noch-eine-weitere-zinserhoehung-vor/100278911.html"
+          "name": "NZZ",
+          "titel": "Bank of Japan hebt Leitzins auf höchsten Stand seit 1995",
+          "link": "https://www.nzz.ch/wirtschaft/bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995-ld.10096529"
         }
       ],
       "bestaetigt": 2,
@@ -65,16 +35,16 @@
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Ein Oktopus hat drei Herzen",
-      "kurz": "Zwei pumpen Blut durch die Kiemen, eins durch den restlichen Körper. Ihr Blut ist übrigens blau, weil es Kupfer statt Eisen transportiert.",
+      "titel": "Seeotter halten Händchen",
+      "kurz": "Damit sie beim Schlafen auf dem Wasser nicht auseinandertreiben, halten sich Seeotter oft an den Pfoten fest oder wickeln sich in Seetang.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Kraken",
-          "link": "https://de.wikipedia.org/w/index.php?search=Kraken"
+          "titel": "Seeotter",
+          "link": "https://de.wikipedia.org/w/index.php?search=Seeotter"
         }
       ],
       "bestaetigt": 0,
@@ -83,28 +53,28 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Paris gewinnt in Gröden mit 37",
-      "kurz": "Dominik Paris gewinnt die erste der zwei Gröden-Abfahrten und verhindert so einen weiteren Sieg von Marco Odermatt. Mit 37 Jahren ist der Südtiroler jetzt der älteste Sieger im Männer-Weltcup.",
+      "titel": "Macuga gewinnt Super-G in St. Moritz",
+      "kurz": "Die US-Amerikanerin Lauren Macuga gewinnt am Freitag den Super-G in St. Moritz. Für die Schweizerin Stefanie Grob reicht Platz 14 für die Qualifikation zur Heim-WM.",
       "punkte": [
-        "Paris löst Didier Cuche als ältesten Weltcup-Sieger der Männer ab.",
-        "Nur Franz Klammer hat mehr Weltcup-Abfahrten gewonnen.",
-        "Drei Schweizer fuhren in die Top 8."
+        "Macuga holt ihren 2. Weltcupsieg und nutzt dabei das gute Wetterfenster.",
+        "Corinne Suter wird Sechste und beste Schweizerin.",
+        "Nach 31 Fahrerinnen ist das Rennen zu Ende."
       ],
-      "einordnung": "Den Sieg holte der Südtiroler, aber drei Schweizer waren in den Top 8 dabei. Paris sagt über Franjo von Allmen, so ans Limit wie dieser würde er heute nicht mehr gehen. Es folgt noch eine zweite Abfahrt in Gröden.",
+      "einordnung": "Stefanie Grob wird bei schwierigen Bedingungen zweitbeste Schweizerin hinter Suter. Die Appenzellerin fährt damit an die Heim-WM. Im Weltcup musste sie dafür fast drei Jahre warten.",
       "zahl": {
-        "wert": "37",
-        "label": "Jahre alt ist Dominik Paris, der älteste Sieger im Männer-Weltcup"
+        "wert": "14",
+        "label": "Platz von Stefanie Grob im Super-G von St. Moritz"
       },
       "quellen": [
         {
           "name": "NZZ",
-          "titel": "Der Ski-Routinier Dominik Paris sagt: «So ans Limit wie der Franjo würde ich heute nicht mehr gehen»",
-          "link": "https://www.nzz.ch/sport/ski/ski-alpin-routinier-dominik-paris-ueber-die-suche-nach-dem-limit-ld.10094844"
+          "titel": "Als Juniorin übertrifft sie Marco Odermatt, im Weltcup muss Stefanie Grob fast drei Jahre warten. Nun qualifiziert sie sich für die Heim-WM",
+          "link": "https://www.nzz.ch/sport/ski/lauren-macuga-gewinnt-den-super-g-in-st-moritz-corinne-suter-und-stefanie-grob-mit-guten-resultaten-ld.10096690"
         },
         {
           "name": "SRF",
-          "titel": "3 Schweizer in den Top 8 – Paris schnappt Odermatt den Gröden-Sieg weg",
-          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/3-schweizer-in-den-top-8-paris-schnappt-odermatt-den-groeden-sieg-weg"
+          "titel": "Frauen-Super-G in St. Moritz – Macuga nützt das gute Wetter-Fenster zum 2. Weltcupsieg",
+          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/frauen-super-g-in-st-moritz-macuga-nuetzt-das-gute-wetter-fenster-zum-2-weltcupsieg"
         }
       ],
       "bestaetigt": 2,
