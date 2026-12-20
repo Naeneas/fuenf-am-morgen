@@ -1,13 +1,53 @@
 {
-  "stand": "2026-12-19T09:57+00:00",
+  "stand": "2026-12-20T09:59+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
   "zaehler": {
-    "baustellen": 7,
+    "baustellen": 11,
     "sperrungen": 0,
     "staus": 0,
     "neu": 0
   },
   "meldungen": [
+    {
+      "typ": "baustelle",
+      "ort": "Seestrasse, Horgen",
+      "was": "Anpassung der Strasse und Änderung der Verkehrsführung auf der Seestrasse.",
+      "verkehr": "Die Fahrspur wird umgeleitet. (Baustelle Seestrasse 128) mit Verkehrsdienst.",
+      "von": "2025-05-26",
+      "bis": "2027-12-20",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Einsiedlerstrasse zwischen Haus 12 und Rothusweg, Wädenswil",
+      "was": "Tiefbauarbeiten (Bauinstallationsplatz), Dritte.",
+      "verkehr": "Verkehrsführung mit Lichtsignalanlage.",
+      "von": "2025-09-01",
+      "bis": "2027-03-26",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Thalwil, Seestrasse 6, Thalwil",
+      "was": "Tiefbauarbeiten Wasser. Dritte. / Installations und Abladeplatz. Dritte",
+      "verkehr": "Verkehrsführung mit Lichtsignalanlage",
+      "von": "2026-09-28",
+      "bis": "2027-08-31",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
+    {
+      "typ": "baustelle",
+      "ort": "Thalwil - Horgen Seestrasse, Oberrieden",
+      "was": "Leitungsbau: Neu Abwasserleitung Thalwil - Horgen. Gemeinden Thalwil / Oberrieden / Horgen",
+      "verkehr": "Verkehrsführung mit Lichtsignalanlagen. Etappenweise verschoben in 2 Baugruppen.",
+      "von": "2026-10-05",
+      "bis": "2028-11-17",
+      "neu": false,
+      "quelle": "Kanton Zürich"
+    },
     {
       "typ": "baustelle",
       "ort": "A3 Zürich-Süd – Zürich-West",
@@ -81,13 +121,14 @@
   ],
   "quellen": {
     "zh": {
-      "ok": false,
-      "fehler": "<urlopen error timed out>"
+      "ok": true,
+      "anzahl": 4,
+      "info": "ms:ogd-0028_giszhpub_tba_str_baustellen_f"
     },
     "astra": {
       "ok": true,
       "anzahl": 7,
-      "info": "287 Meldungen CH, 27 auf der A3, 7 auf eurer Strecke"
+      "info": "268 Meldungen CH, 24 auf der A3, 7 auf eurer Strecke"
     }
   }
 }

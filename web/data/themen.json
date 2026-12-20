@@ -1,31 +1,58 @@
 {
-  "stand": "2026-12-19T09:57+00:00",
+  "stand": "2026-12-20T09:59+00:00",
   "themen": [
+    {
+      "id": "wirtschaft_ch",
+      "name": "Wirtschaft Schweiz",
+      "titel": "Zollstreit mit den USA: Rückblick auf Berns Rolle",
+      "kurz": "Der Tages-Anzeiger zeichnet nach, wie der Zollstreit mit den USA eskalierte. Warnungen habe es früh gegeben, doch Bern sei auf die entscheidenden Momente nicht vorbereitet gewesen. Der SRF ordnet ein, dass Wirtschaftsvertreter für die Schweiz verhandeln, sei nicht neu, wohl aber die Art des Vorgehens.",
+      "punkte": [
+        "Laut Tages-Anzeiger fiel die Eskalation in eine Zeit, in der in Bern Bundesratsferien waren, während Ursula von der Leyen Trump im Golfresort besuchte.",
+        "Am Ende habe nur noch ein Milliardär helfen können, schreibt der Tages-Anzeiger.",
+        "Goldbarren und Rolex als Gastgeschenke sind laut SRF ein Beispiel für das neue Vorgehen. Ein Historiker sieht darin etwas Neues."
+      ],
+      "einordnung": "",
+      "zahl": null,
+      "quellen": [
+        {
+          "name": "Tages-Anzeiger",
+          "titel": "Chronik des Versagens: Von der Leyen reiste zu Trump ins Golfresort – in Bern waren derweil Bundesratsferien",
+          "link": "https://www.tagesanzeiger.ch/zollstreit-wie-der-bundesrat-trump-massiv-unterschaetzte-939560984827"
+        },
+        {
+          "name": "SRF",
+          "titel": "Zollstreit mit den USA – Wie ungewöhnlich sind Goldbarren und Rolex als Gastgeschenke?",
+          "link": "https://www.srf.ch/news/schweiz/zollstreit-mit-den-usa-wie-ungewoehnlich-sind-goldbarren-und-rolex-als-gastgeschenke"
+        }
+      ],
+      "bestaetigt": 2,
+      "feed_fehler": {}
+    },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Japan erhöht Leitzins auf 1,5 Prozent",
-      "kurz": "Die Bank of Japan hebt den Leitzins auf 1,5 Prozent an. Das ist die dritte Erhöhung in diesem Jahr, und der Zins liegt so hoch wie seit 1995 nicht mehr.",
+      "titel": "Tesla plant Robotaxi-Halle in Grünheide",
+      "kurz": "Tesla will in Grünheide bei Berlin eine neue Produktionshalle für Robotaxis bauen. Langfristig könnten dort bis zu eine Million autonome Taxis entstehen.",
       "punkte": [
-        "Dritte Zinsanhebung seit Juni, es gab zuletzt 1989 so viele Erhöhungen in einem Jahr.",
-        "Die Notenbank versucht, die Inflation unter Kontrolle zu bringen.",
-        "Der schwache Yen sorgt für Spekulationen über neue Eingriffe am Devisenmarkt."
+        "Die Werksfläche in Brandenburg wächst deutlich.",
+        "Laut Werksleiter braucht Tesla dafür Tausende neue Beschäftigte.",
+        "Die Zahl von einer Million Fahrzeuge ist ein langfristiges Ziel."
       ],
       "einordnung": "",
       "zahl": {
-        "wert": "1,5 Prozent",
-        "label": "neuer Leitzins der Bank of Japan"
+        "wert": "1 Million",
+        "label": "Robotaxis, die langfristig in Grünheide entstehen könnten"
       },
       "quellen": [
         {
-          "name": "BBC",
-          "titel": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-          "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+          "name": "Spiegel",
+          "titel": "Tesla in Grünheide: Neue Halle für Robotaxis, Tausende Jobs geplant",
+          "link": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6#ref=rss"
         },
         {
-          "name": "NZZ",
-          "titel": "Bank of Japan hebt Leitzins auf höchsten Stand seit 1995",
-          "link": "https://www.nzz.ch/wirtschaft/bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995-ld.10096529"
+          "name": "Handelsblatt",
+          "titel": "E-Autos: Tesla braucht Tausende neue Mitarbeiter für Werksausbau in Grünheide",
+          "link": "https://www.handelsblatt.com/unternehmen/industrie/e-autos-tesla-braucht-tausende-neue-mitarbeiter-fuer-werksausbau/100279227.html"
         }
       ],
       "bestaetigt": 2,
@@ -35,49 +62,19 @@
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Seeotter halten Händchen",
-      "kurz": "Damit sie beim Schlafen auf dem Wasser nicht auseinandertreiben, halten sich Seeotter oft an den Pfoten fest oder wickeln sich in Seetang.",
+      "titel": "Eulen drehen den Kopf weit herum",
+      "kurz": "Eulen können ihren Kopf um bis zu 270 Grad drehen. Das brauchen sie, weil ihre Augen fest im Schädel sitzen und sich kaum bewegen.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Seeotter",
-          "link": "https://de.wikipedia.org/w/index.php?search=Seeotter"
+          "titel": "Eulen",
+          "link": "https://de.wikipedia.org/w/index.php?search=Eulen"
         }
       ],
       "bestaetigt": 0,
-      "feed_fehler": {}
-    },
-    {
-      "id": "sport",
-      "name": "Sport",
-      "titel": "Macuga gewinnt Super-G in St. Moritz",
-      "kurz": "Die US-Amerikanerin Lauren Macuga gewinnt am Freitag den Super-G in St. Moritz. Für die Schweizerin Stefanie Grob reicht Platz 14 für die Qualifikation zur Heim-WM.",
-      "punkte": [
-        "Macuga holt ihren 2. Weltcupsieg und nutzt dabei das gute Wetterfenster.",
-        "Corinne Suter wird Sechste und beste Schweizerin.",
-        "Nach 31 Fahrerinnen ist das Rennen zu Ende."
-      ],
-      "einordnung": "Stefanie Grob wird bei schwierigen Bedingungen zweitbeste Schweizerin hinter Suter. Die Appenzellerin fährt damit an die Heim-WM. Im Weltcup musste sie dafür fast drei Jahre warten.",
-      "zahl": {
-        "wert": "14",
-        "label": "Platz von Stefanie Grob im Super-G von St. Moritz"
-      },
-      "quellen": [
-        {
-          "name": "NZZ",
-          "titel": "Als Juniorin übertrifft sie Marco Odermatt, im Weltcup muss Stefanie Grob fast drei Jahre warten. Nun qualifiziert sie sich für die Heim-WM",
-          "link": "https://www.nzz.ch/sport/ski/lauren-macuga-gewinnt-den-super-g-in-st-moritz-corinne-suter-und-stefanie-grob-mit-guten-resultaten-ld.10096690"
-        },
-        {
-          "name": "SRF",
-          "titel": "Frauen-Super-G in St. Moritz – Macuga nützt das gute Wetter-Fenster zum 2. Weltcupsieg",
-          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/frauen-super-g-in-st-moritz-macuga-nuetzt-das-gute-wetter-fenster-zum-2-weltcupsieg"
-        }
-      ],
-      "bestaetigt": 2,
       "feed_fehler": {}
     }
   ]
