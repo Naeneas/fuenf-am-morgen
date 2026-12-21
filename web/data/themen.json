@@ -1,18 +1,21 @@
 {
-  "stand": "2026-12-21T11:40+00:00",
+  "stand": "2026-12-21T12:18+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
       "titel": "Thomas Eisele wird neuer Migros-CEO",
-      "kurz": "Die Migros ernennt Thomas Eisele zum CEO. Er übernimmt am 1. Juli 2027 von Mario Irminger.",
+      "kurz": "Die Migros ernennt Thomas Eisele per 1. Juli 2027 zum CEO des Migros-Genossenschafts-Bundes. Er folgt auf Mario Irminger.",
       "punkte": [
         "Eisele ist seit 2024 Transformationschef der Migros.",
         "Martin Lutz übernimmt die Supermarkt AG.",
         "Beide sind interne Manager."
       ],
       "einordnung": "",
-      "zahl": null,
+      "zahl": {
+        "wert": "1. Juli 2027",
+        "label": "Amtsantritt von Thomas Eisele als CEO"
+      },
       "quellen": [
         {
           "name": "SRF",
@@ -37,11 +40,11 @@
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
       "titel": "Kering schreibt Valentino-Beteiligung ab",
-      "kurz": "Kering, der Besitzer von Gucci, schreibt den Wert seiner Beteiligung an Valentino ab. Laut Handelsblatt frisst diese Abschreibung den Gewinn des Konzerns auf.",
+      "kurz": "Der Gucci-Besitzer Kering schreibt den Wert seiner Beteiligung an Valentino ab. Laut Handelsblatt zehrt die Abschreibung den Gewinn des Konzerns auf.",
       "punkte": [
-        "Kering korrigiert den Wert seines Valentino-Anteils nach unten.",
-        "Der Konzern überprüft auch die Bewertung seiner Option, den Rest des italienischen Modehauses zu kaufen.",
-        "Das Handelsblatt schreibt, die Abschreibung zehre den Gewinn auf."
+        "Kering besitzt eine Option, den Rest des italienischen Modelabels zu kaufen.",
+        "Der Konzern will die Bewertung dieser Option überprüfen.",
+        "Die Abschreibung belastet das Ergebnis stark."
       ],
       "einordnung": "",
       "zahl": null,
@@ -89,7 +92,7 @@
         "Meillard fährt trotz Virus so konstant wie nie zu Beginn einer Saison.",
         "Gesundheitlich geht es bei ihm aufwärts."
       ],
-      "einordnung": "Der Walliser gehört im Riesenslalom zur Spitze und fährt regelmässig aufs Podest. Ein erster Saisonsieg ist damit in Reichweite, und gesundheitlich sieht es besser aus.",
+      "einordnung": "Der Walliser gehört im Riesenslalom zur Spitze und ist ein Name, auf den man in den nächsten Rennen achten kann. Ein erster Saisonsieg liegt offenbar nicht weit weg.",
       "zahl": {
         "wert": "5",
         "label": "Podestplätze für Meillard in dieser Saison"
