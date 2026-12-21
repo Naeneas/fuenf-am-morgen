@@ -1,58 +1,60 @@
 {
-  "stand": "2026-12-20T09:59+00:00",
+  "stand": "2026-12-21T11:40+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Zollstreit mit den USA: Rückblick auf Berns Rolle",
-      "kurz": "Der Tages-Anzeiger zeichnet nach, wie der Zollstreit mit den USA eskalierte. Warnungen habe es früh gegeben, doch Bern sei auf die entscheidenden Momente nicht vorbereitet gewesen. Der SRF ordnet ein, dass Wirtschaftsvertreter für die Schweiz verhandeln, sei nicht neu, wohl aber die Art des Vorgehens.",
+      "titel": "Thomas Eisele wird neuer Migros-CEO",
+      "kurz": "Die Migros ernennt Thomas Eisele zum CEO. Er übernimmt am 1. Juli 2027 von Mario Irminger.",
       "punkte": [
-        "Laut Tages-Anzeiger fiel die Eskalation in eine Zeit, in der in Bern Bundesratsferien waren, während Ursula von der Leyen Trump im Golfresort besuchte.",
-        "Am Ende habe nur noch ein Milliardär helfen können, schreibt der Tages-Anzeiger.",
-        "Goldbarren und Rolex als Gastgeschenke sind laut SRF ein Beispiel für das neue Vorgehen. Ein Historiker sieht darin etwas Neues."
+        "Eisele ist seit 2024 Transformationschef der Migros.",
+        "Martin Lutz übernimmt die Supermarkt AG.",
+        "Beide sind interne Manager."
       ],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
-          "name": "Tages-Anzeiger",
-          "titel": "Chronik des Versagens: Von der Leyen reiste zu Trump ins Golfresort – in Bern waren derweil Bundesratsferien",
-          "link": "https://www.tagesanzeiger.ch/zollstreit-wie-der-bundesrat-trump-massiv-unterschaetzte-939560984827"
+          "name": "SRF",
+          "titel": "Nachfolger von Mario Irminger – Migros ernennt Thomas Eisele zum neuen CEO",
+          "link": "https://www.srf.ch/news/wirtschaft/nachfolger-von-mario-irminger-migros-ernennt-thomas-eisele-zum-neuen-ceo"
         },
         {
-          "name": "SRF",
-          "titel": "Zollstreit mit den USA – Wie ungewöhnlich sind Goldbarren und Rolex als Gastgeschenke?",
-          "link": "https://www.srf.ch/news/schweiz/zollstreit-mit-den-usa-wie-ungewoehnlich-sind-goldbarren-und-rolex-als-gastgeschenke"
+          "name": "NZZ",
+          "titel": "Neues Führungsduo für die Migros: Thomas Eisele wird CEO, Martin Lutz übernimmt die Supermarkt AG",
+          "link": "https://www.nzz.ch/wirtschaft/neues-fuehrungsduo-fuer-die-migros-thomas-eisele-wird-ceo-martin-lutz-uebernimmt-die-supermarkt-ag-ld.10098446"
+        },
+        {
+          "name": "Tages-Anzeiger",
+          "titel": "Nachfolger von Mario Irminger: Migros ernennt Thomas Eisele zum Chef der geplanten Gruppengenossenschaft",
+          "link": "https://www.tagesanzeiger.ch/migros-thomas-eisele-wird-2027-neuer-mgb-ceo-878365485513"
         }
       ],
-      "bestaetigt": 2,
+      "bestaetigt": 3,
       "feed_fehler": {}
     },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Tesla plant Robotaxi-Halle in Grünheide",
-      "kurz": "Tesla will in Grünheide bei Berlin eine neue Produktionshalle für Robotaxis bauen. Langfristig könnten dort bis zu eine Million autonome Taxis entstehen.",
+      "titel": "Kering schreibt Valentino-Beteiligung ab",
+      "kurz": "Kering, der Besitzer von Gucci, schreibt den Wert seiner Beteiligung an Valentino ab. Laut Handelsblatt frisst diese Abschreibung den Gewinn des Konzerns auf.",
       "punkte": [
-        "Die Werksfläche in Brandenburg wächst deutlich.",
-        "Laut Werksleiter braucht Tesla dafür Tausende neue Beschäftigte.",
-        "Die Zahl von einer Million Fahrzeuge ist ein langfristiges Ziel."
+        "Kering korrigiert den Wert seines Valentino-Anteils nach unten.",
+        "Der Konzern überprüft auch die Bewertung seiner Option, den Rest des italienischen Modehauses zu kaufen.",
+        "Das Handelsblatt schreibt, die Abschreibung zehre den Gewinn auf."
       ],
       "einordnung": "",
-      "zahl": {
-        "wert": "1 Million",
-        "label": "Robotaxis, die langfristig in Grünheide entstehen könnten"
-      },
+      "zahl": null,
       "quellen": [
         {
-          "name": "Spiegel",
-          "titel": "Tesla in Grünheide: Neue Halle für Robotaxis, Tausende Jobs geplant",
-          "link": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6#ref=rss"
+          "name": "FT",
+          "titel": "Kering writes down stake in Valentino",
+          "link": "https://www.ft.com/content/b4bc66cf-669d-433a-b773-5342d13069bf?syn-25a6b1a6=1"
         },
         {
           "name": "Handelsblatt",
-          "titel": "E-Autos: Tesla braucht Tausende neue Mitarbeiter für Werksausbau in Grünheide",
-          "link": "https://www.handelsblatt.com/unternehmen/industrie/e-autos-tesla-braucht-tausende-neue-mitarbeiter-fuer-werksausbau/100279227.html"
+          "titel": "+++ Geschäftszahlen +++: Abschreibung auf Valentino frisst Kering-Gewinn auf",
+          "link": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-abschreibung-auf-valentino-frisst-kering-gewinn-auf/24098412.html"
         }
       ],
       "bestaetigt": 2,
@@ -62,19 +64,49 @@
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Eulen drehen den Kopf weit herum",
-      "kurz": "Eulen können ihren Kopf um bis zu 270 Grad drehen. Das brauchen sie, weil ihre Augen fest im Schädel sitzen und sich kaum bewegen.",
+      "titel": "Flamingos sind rosa vom Essen",
+      "kurz": "Frisch geschlüpfte Flamingos sind grau. Die rosa Farbe kommt von Farbstoffen in Algen und Krebstierchen, die sie fressen.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Eulen",
-          "link": "https://de.wikipedia.org/w/index.php?search=Eulen"
+          "titel": "Flamingos",
+          "link": "https://de.wikipedia.org/w/index.php?search=Flamingos"
         }
       ],
       "bestaetigt": 0,
+      "feed_fehler": {}
+    },
+    {
+      "id": "sport",
+      "name": "Sport",
+      "titel": "Meillard wieder Zweiter in Alta Badia",
+      "kurz": "Loïc Meillard wird im Riesenslalom von Alta Badia Zweiter hinter Lucas Pinheiro Braathen. Es ist sein fünfter Podestplatz in dieser Saison.",
+      "punkte": [
+        "Pinheiro Braathen gewinnt auch den zweiten Riesenslalom in Serie und verhindert so Meillards ersten Saisonsieg.",
+        "Meillard fährt trotz Virus so konstant wie nie zu Beginn einer Saison.",
+        "Gesundheitlich geht es bei ihm aufwärts."
+      ],
+      "einordnung": "Der Walliser gehört im Riesenslalom zur Spitze und fährt regelmässig aufs Podest. Ein erster Saisonsieg ist damit in Reichweite, und gesundheitlich sieht es besser aus.",
+      "zahl": {
+        "wert": "5",
+        "label": "Podestplätze für Meillard in dieser Saison"
+      },
+      "quellen": [
+        {
+          "name": "NZZ",
+          "titel": "Loïc Meillard schafft es in Alta Badia schon wieder aufs Podest – trotz Virus fährt er so konstant wie nie zu Beginn einer Saison",
+          "link": "https://www.nzz.ch/sport/ski/meillard-im-riesenslalom-von-alta-badia-erneut-nur-von-braathen-geschlagen-ld.10098072"
+        },
+        {
+          "name": "SRF",
+          "titel": "Riesenslalom in Alta Badia – Einzig Pinheiro Braathen stellt Meillard in den Schatten",
+          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-alta-badia-einzig-pinheiro-braathen-stellt-meillard-in-den-schatten"
+        }
+      ],
+      "bestaetigt": 2,
       "feed_fehler": {}
     }
   ]
