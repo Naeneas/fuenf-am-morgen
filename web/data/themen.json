@@ -1,15 +1,15 @@
 {
-  "stand": "2026-12-22T11:17+00:00",
+  "stand": "2026-12-22T12:02+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
       "titel": "Neue Führung bei der Migros",
-      "kurz": "Thomas Eisele wird neuer CEO der Migros, Martin Lutz übernimmt die Leitung der Supermärkte. Beide sind interne Manager mit externer Erfahrung.",
+      "kurz": "Thomas Eisele wird neuer CEO der Migros, Martin Lutz übernimmt die Leitung des Supermarktgeschäfts. Beide sind interne Manager mit externer Erfahrung, unter anderem bei Valora und Raiffeisen.",
       "punkte": [
-        "Thomas Eisele weiss laut SRF noch nicht genau, wie sein Amt aussehen wird.",
-        "Laut NZZ haben beide Manager eine Vergangenheit bei Valora und Raiffeisen.",
-        "Die Führung folgt auf die Fusion der Regionalgenossenschaften, die Migros wird danach eine andere sein als heute."
+        "Thomas Eisele weiss noch nicht, wie sein Amt genau aussehen wird.",
+        "Die Führung folgt auf die Fusion der Regionalgenossenschaften.",
+        "Die Migros unter dem neuen Duo soll eine andere sein als heute."
       ],
       "einordnung": "",
       "zahl": null,
@@ -29,14 +29,46 @@
       "feed_fehler": {}
     },
     {
+      "id": "wirtschaft_global",
+      "name": "Wirtschaft global",
+      "titel": "US-Kongress beschränkt Chip-Exporte nach China",
+      "kurz": "Der US-Kongress hat ein Gesetz verabschiedet, das den Export modernster KI-Chips nach China stark einschränkt. Begründet wird es mit der nationalen Sicherheit. Chip-Aktien gaben nach.",
+      "punkte": [
+        "China und die Europäische Kommission kritisieren das Gesetz.",
+        "Chinas Handelsministerium kündigt Gegenmassnahmen an, falls die USA daran festhalten.",
+        "Laut NZZ richtet sich das Gesetz gegen Nvidia. Auch Unternehmen in Europa könnten betroffen sein."
+      ],
+      "einordnung": "Die Texte nennen die Schweiz nicht direkt. Sie halten aber fest, dass auch europäische Unternehmen betroffen sein könnten. Zudem könnten die Handelsspannungen zwischen den USA und China wieder zunehmen.",
+      "zahl": null,
+      "quellen": [
+        {
+          "name": "FT",
+          "titel": "Chip stocks fall on US export curbs",
+          "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1"
+        },
+        {
+          "name": "BBC",
+          "titel": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NZZ",
+          "titel": "«Das Gesetz richtet sich gegen Nvidia»: Der amerikanische Kongress nimmt den wichtigsten Chipkonzern der Welt an die Kandare",
+          "link": "https://www.nzz.ch/wirtschaft/das-gesetz-richtet-sich-gegen-nvidia-der-us-senat-nimmt-den-wichtigsten-chip-konzern-der-welt-an-die-kandare-ld.10098412"
+        }
+      ],
+      "bestaetigt": 3,
+      "feed_fehler": {}
+    },
+    {
       "id": "tierwelt",
       "name": "Tierwelt",
       "titel": "Neue Spitzmaus in Colorado entdeckt",
-      "kurz": "In den San Juan Mountains im Südwesten Colorados haben Forschende eine neue Spitzmausart beschrieben. Es ist das erste neue Landsäugetier der USA seit 1938.",
+      "kurz": "In den San Juan Mountains im Südwesten Colorados haben Forschende die Miipʉvʉchi-Spitzmaus beschrieben. Es ist das erste neu benannte Landsäugetier der USA seit 1938.",
       "punkte": [
-        "Die Miipʉvʉchi-Spitzmaus ist daumengross und wiegt weniger als eine amerikanische Nickel-Münze.",
-        "Ihr Name stammt vom Wort der Ute für «winzig», ausgewählt von Kultur- und Sprachexperten der Southern Ute.",
-        "Bisher wurden nur neun Tiere an zwei Orten auf der Haycamp Mesa gefunden, trotz mehr als 125 000 Fallennächten."
+        "Die daumengrosse Spitzmaus wiegt weniger als ein amerikanischer Nickel. Ihr Name stammt vom Ute-Wort für «winzig», ausgewählt von Fachleuten der Southern Ute für Kultur und Sprache.",
+        "Bisher sind nur neun Tiere an zwei Orten auf der Haycamp Mesa aufgetaucht, trotz mehr als 125 000 Fallennächten.",
+        "Laut Spiegel geht es den Tieren gut, weil Menschen in dieser Gegend normalerweise weit weg sind."
       ],
       "einordnung": "",
       "zahl": {
@@ -62,13 +94,13 @@
       "id": "sport",
       "name": "Sport",
       "titel": "Meillard gewinnt Nachtslalom in Alta Badia",
-      "kurz": "Loïc Meillard gewinnt den ersten Nachtslalom von Alta Badia. Der Neuenburger liegt vor Clément Noël und Eduard Hallberg.",
+      "kurz": "Loïc Meillard gewinnt den ersten Nachtslalom von Alta Badia auf der Gran Risa. Er liegt vor Clément Noël und Eduard Hallberg.",
       "punkte": [
-        "Meillard setzt sich laut SRF überlegen durch.",
-        "Ramon Zenhäusern wird Achter, auch Tanguy Nef und Daniel Yule fahren stark.",
-        "Lucas Pinheiro Braathen fällt im zweiten Lauf nach Top-Zwischenzeiten zurück."
+        "Vier Schweizer fahren in die Top 12, Ramon Zenhäusern wird Achter.",
+        "Auch Tanguy Nef und Daniel Yule zeigen starke Rennen.",
+        "Lucas Pinheiro Braathen fällt im zweiten Lauf nach guten Zwischenzeiten zurück."
       ],
-      "einordnung": "Für die Schweiz ist es ein guter Abend im Slalom. Vier Schweizer fahren in die Top 12, angeführt vom Sieger Meillard.",
+      "einordnung": "Für den Schweizer Slalom ist es ein starker Abend. Das Team von Swiss-Ski zeigt sich breit aufgestellt, nicht nur der Sieger überzeugt. Zenhäusern fällt besonders auf, weil er nach dem Rauswurf aus den Kadern wieder vorne mitfährt.",
       "zahl": {
         "wert": "4",
         "label": "Schweizer in den Top 12"
@@ -83,9 +115,14 @@
           "name": "SRF",
           "titel": "4 Schweizer in den Top 12 – Meillard gewinnt Nachtslalom in Alta Badia – Zenhäusern Achter",
           "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/4-schweizer-in-den-top-12-meillard-gewinnt-nachtslalom-in-alta-badia-zenhaeusern-achter"
+        },
+        {
+          "name": "Tages-Anzeiger",
+          "titel": "Nacht-Slalom in Alta Badia: Die Schweizer brillieren – und Ramon Zenhäusern verblüfft nach dem Rauswurf aus den Kadern alle",
+          "link": "https://www.tagesanzeiger.ch/slalom-alta-badia-gewinnt-pinheiro-braathen-erneut-live-948415920919"
         }
       ],
-      "bestaetigt": 2,
+      "bestaetigt": 3,
       "feed_fehler": {}
     }
   ]

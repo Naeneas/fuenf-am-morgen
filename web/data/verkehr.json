@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-22T11:17+00:00",
+  "stand": "2026-12-22T12:02+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
   "zaehler": {
     "baustellen": 11,
-    "sperrungen": 2,
+    "sperrungen": 1,
     "staus": 1,
     "neu": 0
   },
@@ -120,16 +120,6 @@
     },
     {
       "typ": "sperrung",
-      "ort": "A3",
-      "was": "Einfahrt gesperrt Dauer:  voraussichtlich bis 22.12.2026 12:00",
-      "verkehr": "",
-      "von": "2026-12-22",
-      "bis": null,
-      "neu": false,
-      "quelle": "ASTRA / Viasuisse"
-    },
-    {
-      "typ": "sperrung",
       "ort": "A3 Richterswil – Wädenswil",
       "was": "Strecke gesperrt Ursache: Unfall Dauer:  voraussichtlich bis 22.12.2026 12:10 Empfehlung: eine lokale Umleitung ist eingerichtet",
       "verkehr": "",
@@ -157,8 +147,8 @@
     },
     "astra": {
       "ok": true,
-      "anzahl": 10,
-      "info": "274 Meldungen CH, 29 auf der A3, 10 auf eurer Strecke"
+      "anzahl": 9,
+      "info": "276 Meldungen CH, 28 auf der A3, 9 auf eurer Strecke"
     }
   }
 }
