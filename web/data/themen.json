@@ -1,63 +1,28 @@
 {
-  "stand": "2026-12-21T12:18+00:00",
+  "stand": "2026-12-22T11:17+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Thomas Eisele wird neuer Migros-CEO",
-      "kurz": "Die Migros ernennt Thomas Eisele per 1. Juli 2027 zum CEO des Migros-Genossenschafts-Bundes. Er folgt auf Mario Irminger.",
+      "titel": "Neue Führung bei der Migros",
+      "kurz": "Thomas Eisele wird neuer CEO der Migros, Martin Lutz übernimmt die Leitung der Supermärkte. Beide sind interne Manager mit externer Erfahrung.",
       "punkte": [
-        "Eisele ist seit 2024 Transformationschef der Migros.",
-        "Martin Lutz übernimmt die Supermarkt AG.",
-        "Beide sind interne Manager."
-      ],
-      "einordnung": "",
-      "zahl": {
-        "wert": "1. Juli 2027",
-        "label": "Amtsantritt von Thomas Eisele als CEO"
-      },
-      "quellen": [
-        {
-          "name": "SRF",
-          "titel": "Nachfolger von Mario Irminger – Migros ernennt Thomas Eisele zum neuen CEO",
-          "link": "https://www.srf.ch/news/wirtschaft/nachfolger-von-mario-irminger-migros-ernennt-thomas-eisele-zum-neuen-ceo"
-        },
-        {
-          "name": "NZZ",
-          "titel": "Neues Führungsduo für die Migros: Thomas Eisele wird CEO, Martin Lutz übernimmt die Supermarkt AG",
-          "link": "https://www.nzz.ch/wirtschaft/neues-fuehrungsduo-fuer-die-migros-thomas-eisele-wird-ceo-martin-lutz-uebernimmt-die-supermarkt-ag-ld.10098446"
-        },
-        {
-          "name": "Tages-Anzeiger",
-          "titel": "Nachfolger von Mario Irminger: Migros ernennt Thomas Eisele zum Chef der geplanten Gruppengenossenschaft",
-          "link": "https://www.tagesanzeiger.ch/migros-thomas-eisele-wird-2027-neuer-mgb-ceo-878365485513"
-        }
-      ],
-      "bestaetigt": 3,
-      "feed_fehler": {}
-    },
-    {
-      "id": "wirtschaft_global",
-      "name": "Wirtschaft global",
-      "titel": "Kering schreibt Valentino-Beteiligung ab",
-      "kurz": "Der Gucci-Besitzer Kering schreibt den Wert seiner Beteiligung an Valentino ab. Laut Handelsblatt zehrt die Abschreibung den Gewinn des Konzerns auf.",
-      "punkte": [
-        "Kering besitzt eine Option, den Rest des italienischen Modelabels zu kaufen.",
-        "Der Konzern will die Bewertung dieser Option überprüfen.",
-        "Die Abschreibung belastet das Ergebnis stark."
+        "Thomas Eisele weiss laut SRF noch nicht genau, wie sein Amt aussehen wird.",
+        "Laut NZZ haben beide Manager eine Vergangenheit bei Valora und Raiffeisen.",
+        "Die Führung folgt auf die Fusion der Regionalgenossenschaften, die Migros wird danach eine andere sein als heute."
       ],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
-          "name": "FT",
-          "titel": "Kering writes down stake in Valentino",
-          "link": "https://www.ft.com/content/b4bc66cf-669d-433a-b773-5342d13069bf?syn-25a6b1a6=1"
+          "name": "SRF",
+          "titel": "Führungswechsel bei der Migros – Keine Sonntagsfahrt für den neuen Migros-Chef",
+          "link": "https://www.srf.ch/news/wirtschaft/fuehrungswechsel-bei-der-migros-keine-sonntagsfahrt-fuer-den-neuen-migros-chef"
         },
         {
-          "name": "Handelsblatt",
-          "titel": "+++ Geschäftszahlen +++: Abschreibung auf Valentino frisst Kering-Gewinn auf",
-          "link": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-abschreibung-auf-valentino-frisst-kering-gewinn-auf/24098412.html"
+          "name": "NZZ",
+          "titel": "Neue Migros-Chefs: Ein Führungsduo mit Valora- und Raiffeisen-Vergangenheit soll den Händler auf Erfolg trimmen",
+          "link": "https://www.nzz.ch/wirtschaft/neues-fuehrungsduo-fuer-die-migros-thomas-eisele-wird-ceo-martin-lutz-uebernimmt-die-supermarkt-ag-ld.10098446"
         }
       ],
       "bestaetigt": 2,
@@ -66,47 +31,58 @@
     {
       "id": "tierwelt",
       "name": "Tierwelt",
-      "fakt": true,
-      "titel": "Flamingos sind rosa vom Essen",
-      "kurz": "Frisch geschlüpfte Flamingos sind grau. Die rosa Farbe kommt von Farbstoffen in Algen und Krebstierchen, die sie fressen.",
-      "punkte": [],
+      "titel": "Neue Spitzmaus in Colorado entdeckt",
+      "kurz": "In den San Juan Mountains im Südwesten Colorados haben Forschende eine neue Spitzmausart beschrieben. Es ist das erste neue Landsäugetier der USA seit 1938.",
+      "punkte": [
+        "Die Miipʉvʉchi-Spitzmaus ist daumengross und wiegt weniger als eine amerikanische Nickel-Münze.",
+        "Ihr Name stammt vom Wort der Ute für «winzig», ausgewählt von Kultur- und Sprachexperten der Southern Ute.",
+        "Bisher wurden nur neun Tiere an zwei Orten auf der Haycamp Mesa gefunden, trotz mehr als 125 000 Fallennächten."
+      ],
       "einordnung": "",
-      "zahl": null,
+      "zahl": {
+        "wert": "88 Jahre",
+        "label": "seit dem letzten neu beschriebenen Landsäugetier der USA"
+      },
       "quellen": [
         {
-          "name": "Wikipedia",
-          "titel": "Flamingos",
-          "link": "https://de.wikipedia.org/w/index.php?search=Flamingos"
+          "name": "Mongabay",
+          "titel": "Tiny Colorado shrew is the first new US land mammal named in 88 years",
+          "link": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/"
+        },
+        {
+          "name": "Spiegel",
+          "titel": "USA: Forschende entdecken bisher unbekannte Spitzmaus in Colorado",
+          "link": "https://www.spiegel.de/wissenschaft/natur/usa-forschende-entdecken-bisher-unbekannte-spitzmaus-in-colorado-a-895c212f-b409-4339-a175-ad7c52964d42#ref=rss"
         }
       ],
-      "bestaetigt": 0,
+      "bestaetigt": 2,
       "feed_fehler": {}
     },
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Meillard wieder Zweiter in Alta Badia",
-      "kurz": "Loïc Meillard wird im Riesenslalom von Alta Badia Zweiter hinter Lucas Pinheiro Braathen. Es ist sein fünfter Podestplatz in dieser Saison.",
+      "titel": "Meillard gewinnt Nachtslalom in Alta Badia",
+      "kurz": "Loïc Meillard gewinnt den ersten Nachtslalom von Alta Badia. Der Neuenburger liegt vor Clément Noël und Eduard Hallberg.",
       "punkte": [
-        "Pinheiro Braathen gewinnt auch den zweiten Riesenslalom in Serie und verhindert so Meillards ersten Saisonsieg.",
-        "Meillard fährt trotz Virus so konstant wie nie zu Beginn einer Saison.",
-        "Gesundheitlich geht es bei ihm aufwärts."
+        "Meillard setzt sich laut SRF überlegen durch.",
+        "Ramon Zenhäusern wird Achter, auch Tanguy Nef und Daniel Yule fahren stark.",
+        "Lucas Pinheiro Braathen fällt im zweiten Lauf nach Top-Zwischenzeiten zurück."
       ],
-      "einordnung": "Der Walliser gehört im Riesenslalom zur Spitze und ist ein Name, auf den man in den nächsten Rennen achten kann. Ein erster Saisonsieg liegt offenbar nicht weit weg.",
+      "einordnung": "Für die Schweiz ist es ein guter Abend im Slalom. Vier Schweizer fahren in die Top 12, angeführt vom Sieger Meillard.",
       "zahl": {
-        "wert": "5",
-        "label": "Podestplätze für Meillard in dieser Saison"
+        "wert": "4",
+        "label": "Schweizer in den Top 12"
       },
       "quellen": [
         {
           "name": "NZZ",
-          "titel": "Loïc Meillard schafft es in Alta Badia schon wieder aufs Podest – trotz Virus fährt er so konstant wie nie zu Beginn einer Saison",
-          "link": "https://www.nzz.ch/sport/ski/meillard-im-riesenslalom-von-alta-badia-erneut-nur-von-braathen-geschlagen-ld.10098072"
+          "titel": "Loïc Meillard gewinnt den ersten Nachtslalom von Alta Badia",
+          "link": "https://www.nzz.ch/sport/loic-meillard-gewinnt-den-nachtslalom-von-alta-badia-ld.10099078"
         },
         {
           "name": "SRF",
-          "titel": "Riesenslalom in Alta Badia – Einzig Pinheiro Braathen stellt Meillard in den Schatten",
-          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-alta-badia-einzig-pinheiro-braathen-stellt-meillard-in-den-schatten"
+          "titel": "4 Schweizer in den Top 12 – Meillard gewinnt Nachtslalom in Alta Badia – Zenhäusern Achter",
+          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/4-schweizer-in-den-top-12-meillard-gewinnt-nachtslalom-in-alta-badia-zenhaeusern-achter"
         }
       ],
       "bestaetigt": 2,
