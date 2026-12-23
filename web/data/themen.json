@@ -1,28 +1,15 @@
 {
-  "stand": "2026-12-23T11:20+00:00",
+  "stand": "2026-12-23T11:47+00:00",
   "themen": [
-    {
-      "id": "wirtschaft_ch",
-      "name": "Wirtschaft Schweiz",
-      "leer": true,
-      "titel": "Heute nichts doppelt Bestätigtes",
-      "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
-      "punkte": [],
-      "einordnung": "",
-      "zahl": null,
-      "quellen": [],
-      "bestaetigt": 0,
-      "feed_fehler": {}
-    },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Streit um US-Chipkontrollen verschärft sich",
-      "kurz": "Die USA wollen den Chipverkauf nach China einschränken. Experten zweifeln, ob sich das durchsetzen lässt, in Europa gibt es Kritik, und China erwägt offenbar ein Exportverbot für Seltene Erden.",
+      "titel": "Neue US-Chipkontrollen sorgen für Streit",
+      "kurz": "Die USA wollen den Chiphandel mit China stärker einschränken. Experten zweifeln, ob sich das durchsetzen lässt, in Europa gibt es Kritik, und China erwägt offenbar ein Exportverbot für Seltene Erden.",
       "punkte": [
-        "Experten warnen, dass bestehende Schlupflöcher und Probleme beim Zoll die US-Kontrollen untergraben dürften.",
-        "Washington will beeinflussen, wie europäische Firmen mit Drittstaaten umgehen. Die EU könnte eine «Abschreckungswaffe» einsetzen, will aber zuerst verhandeln.",
-        "China erwägt laut Handelsblatt offenbar ein Exportverbot für Seltene Erden."
+        "Experten sehen Schlupflöcher und Zollprobleme, die die US-Kontrollen schwächen dürften.",
+        "Washington will beeinflussen, wie europäische Firmen mit Drittstaaten umgehen. Die EU will zuerst verhandeln und könnte später eine Art «Abschreckungswaffe» einsetzen.",
+        "China erwägt offenbar ein Exportverbot für Seltene Erden und möchte Kontrollen auf ausländische Chipfertigungsanlagen ausdehnen."
       ],
       "einordnung": "",
       "zahl": null,
@@ -68,17 +55,17 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Rast Zweite im Nachtslalom von Courchevel",
-      "kurz": "Lara Colturi gewinnt den Nachtslalom in Courchevel. Die Schweizerin Camille Rast fährt auf Rang 2.",
+      "titel": "Rast wird Zweite im Nachtslalom",
+      "kurz": "Camille Rast fährt beim Nachtslalom in Courchevel auf Rang 2. Den Sieg holt sich die 22-jährige Albanerin Lara Colturi.",
       "punkte": [
-        "Die 22-jährige Albanerin Lara Colturi setzt sich gegen die Konkurrenz durch.",
-        "Camille Rast belegt den zweiten Platz.",
-        "Selina Egloff verbessert sich im zweiten Lauf um 17 Plätze und erzielt ein Bestresultat."
+        "Lara Colturi gewinnt den Nachtslalom von Courchevel.",
+        "Camille Rast belegt als beste Schweizerin Rang 2.",
+        "Selina Egloff verbessert sich im 2. Lauf um 17 Plätze und erzielt ein Bestresultat."
       ],
-      "einordnung": "Für die Schweiz ist es ein starker Abend: Rast steht auf dem Podest, und Egloff holt mit ihrer Aufholjagd ein persönliches Bestresultat.",
+      "einordnung": "Für die Schweiz ist es ein starker Abend: Camille Rast steht auf dem Podest. Selina Egloff kommt mit einem Bestresultat und einer klaren Steigerung im zweiten Lauf dazu.",
       "zahl": {
         "wert": "17",
-        "label": "Plätze gutgemacht von Selina Egloff im 2. Lauf"
+        "label": "Plätze gewinnt Selina Egloff im 2. Lauf"
       },
       "quellen": [
         {
