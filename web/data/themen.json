@@ -1,33 +1,64 @@
 {
-  "stand": "2026-12-23T11:47+00:00",
+  "stand": "2026-12-24T11:19+00:00",
   "themen": [
     {
-      "id": "wirtschaft_global",
-      "name": "Wirtschaft global",
-      "titel": "Neue US-Chipkontrollen sorgen für Streit",
-      "kurz": "Die USA wollen den Chiphandel mit China stärker einschränken. Experten zweifeln, ob sich das durchsetzen lässt, in Europa gibt es Kritik, und China erwägt offenbar ein Exportverbot für Seltene Erden.",
+      "id": "wirtschaft_ch",
+      "name": "Wirtschaft Schweiz",
+      "titel": "USA und China verlängern Zollpause",
+      "kurz": "Die USA und China verlängern ihr Stillhalteabkommen im Zollstreit um sechs Monate. Beide Seiten verschaffen sich damit mehr Zeit.",
       "punkte": [
-        "Experten sehen Schlupflöcher und Zollprobleme, die die US-Kontrollen schwächen dürften.",
-        "Washington will beeinflussen, wie europäische Firmen mit Drittstaaten umgehen. Die EU will zuerst verhandeln und könnte später eine Art «Abschreckungswaffe» einsetzen.",
-        "China erwägt offenbar ein Exportverbot für Seltene Erden und möchte Kontrollen auf ausländische Chipfertigungsanlagen ausdehnen."
+        "Die Pause im Zollstreit läuft ein weiteres halbes Jahr.",
+        "Die Vereinbarung gilt als Handelsfrieden auf Zeit, nicht als dauerhafte Lösung."
       ],
       "einordnung": "",
-      "zahl": null,
+      "zahl": {
+        "wert": "6 Monate",
+        "label": "Verlängerung des Stillhalteabkommens"
+      },
       "quellen": [
         {
-          "name": "BBC",
-          "titel": "Why new US chip controls will be all but impossible to enforce",
-          "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+          "name": "SRF",
+          "titel": "Handelsfrieden auf Zeit – China und USA verlängern Zollpause",
+          "link": "https://www.srf.ch/news/international/handelsfrieden-auf-zeit-china-und-usa-verlaengern-zollpause"
         },
         {
           "name": "NZZ",
-          "titel": "«Die USA überschreiten eine rote Linie»: Europäer empören sich über amerikanische Chipkontrollen – mit Gegenmassnahmen will die EU aber noch zuwarten",
-          "link": "https://www.nzz.ch/wirtschaft/die-usa-ueberschreiten-eine-rote-linie-europaeer-empoeren-sich-ueber-amerikanische-chipkontrollen-mit-gegenmassnahmen-will-die-eu-aber-noch-zuwarten-ld.10099713"
+          "titel": "DIE NEUESTEN ENTWICKLUNGEN - Handelsstreit: USA und China verlängern Stillhalteabkommen um weitere sechs Monate",
+          "link": "https://www.nzz.ch/wirtschaft/trump-und-zoelle-aktuelle-news-und-hintergruende-ld.1869433"
+        }
+      ],
+      "bestaetigt": 2,
+      "feed_fehler": {}
+    },
+    {
+      "id": "wirtschaft_global",
+      "name": "Wirtschaft global",
+      "titel": "USA und China verlängern Zollpause",
+      "kurz": "Die USA und China verlängern ihre Handelspause um sechs Monate, bis zum 10. Juli 2027. Zusätzliche Zölle und verschärfte Exportkontrollen bleiben vorerst ausgesetzt.",
+      "punkte": [
+        "Beide Länder gewinnen Zeit für weitere Verhandlungen.",
+        "Gleichzeitig prüft Präsident Trump strengere Chip-Beschränkungen, die Peking kritisiert."
+      ],
+      "einordnung": "",
+      "zahl": {
+        "wert": "10. Juli 2027",
+        "label": "Ende der verlängerten Handelspause"
+      },
+      "quellen": [
+        {
+          "name": "BBC",
+          "titel": "US and China agree to extend trade truce by six months",
+          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NZZ",
+          "titel": "DIE NEUESTEN ENTWICKLUNGEN - Handelsstreit: USA und China verlängern Stillhalteabkommen um weitere sechs Monate",
+          "link": "https://www.nzz.ch/wirtschaft/trump-und-zoelle-aktuelle-news-und-hintergruende-ld.1869433"
         },
         {
           "name": "Handelsblatt",
-          "titel": "Handel: China erwägt im Chipstreit mit USA offenbar Exportverbot für Seltene Erden",
-          "link": "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html"
+          "titel": "Zollstreit: USA und China verlängern Pause im Zollstreit um sechs Monate",
+          "link": "https://www.handelsblatt.com/politik/international/zollstreit-usa-und-china-verlaengern-pause-im-zollstreit-um-sechs-monate/100280069.html"
         }
       ],
       "bestaetigt": 3,
@@ -37,49 +68,19 @@
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Bienen tanzen sich den Weg",
-      "kurz": "Honigbienen zeigen einander mit dem Schwänzeltanz, in welcher Richtung und wie weit entfernt Futter liegt.",
+      "titel": "Jedes Zebra ist ein Einzelstück",
+      "kurz": "Das Streifenmuster ist bei jedem Zebra anders, ähnlich wie ein Fingerabdruck beim Menschen.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Schwänzeltanz",
-          "link": "https://de.wikipedia.org/w/index.php?search=Schw%C3%A4nzeltanz"
+          "titel": "Zebras",
+          "link": "https://de.wikipedia.org/w/index.php?search=Zebras"
         }
       ],
       "bestaetigt": 0,
-      "feed_fehler": {}
-    },
-    {
-      "id": "sport",
-      "name": "Sport",
-      "titel": "Rast wird Zweite im Nachtslalom",
-      "kurz": "Camille Rast fährt beim Nachtslalom in Courchevel auf Rang 2. Den Sieg holt sich die 22-jährige Albanerin Lara Colturi.",
-      "punkte": [
-        "Lara Colturi gewinnt den Nachtslalom von Courchevel.",
-        "Camille Rast belegt als beste Schweizerin Rang 2.",
-        "Selina Egloff verbessert sich im 2. Lauf um 17 Plätze und erzielt ein Bestresultat."
-      ],
-      "einordnung": "Für die Schweiz ist es ein starker Abend: Camille Rast steht auf dem Podest. Selina Egloff kommt mit einem Bestresultat und einer klaren Steigerung im zweiten Lauf dazu.",
-      "zahl": {
-        "wert": "17",
-        "label": "Plätze gewinnt Selina Egloff im 2. Lauf"
-      },
-      "quellen": [
-        {
-          "name": "NZZ",
-          "titel": "Lara Colturi gewinnt den Nachtslalom von Courchevel. Die Schweizerin Camille Rast erreicht den zweiten Platz",
-          "link": "https://www.nzz.ch/sport/lara-colturi-gewinnt-den-nachtslalom-von-courchevel-die-schweizerin-camille-rast-erreicht-den-zweiten-platz-ld.10099972"
-        },
-        {
-          "name": "SRF",
-          "titel": "Frauen-Slalom in Courchevel – Rast bei Colturis Gala-Auftritt Zweite – Bestresultat für Egloff",
-          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/frauen-slalom-in-courchevel-rast-bei-colturis-gala-auftritt-zweite-bestresultat-fuer-egloff"
-        }
-      ],
-      "bestaetigt": 2,
       "feed_fehler": {}
     }
   ]
