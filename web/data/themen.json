@@ -1,14 +1,15 @@
 {
-  "stand": "2026-12-24T11:19+00:00",
+  "stand": "2026-12-24T11:55+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
       "titel": "USA und China verlängern Zollpause",
-      "kurz": "Die USA und China verlängern ihr Stillhalteabkommen im Zollstreit um sechs Monate. Beide Seiten verschaffen sich damit mehr Zeit.",
+      "kurz": "Peking und Washington geben sich im Zollstreit weitere sechs Monate Zeit. Das Stillhalteabkommen wird damit verlängert.",
       "punkte": [
-        "Die Pause im Zollstreit läuft ein weiteres halbes Jahr.",
-        "Die Vereinbarung gilt als Handelsfrieden auf Zeit, nicht als dauerhafte Lösung."
+        "Das Stillhalteabkommen zwischen den USA und China läuft um sechs Monate länger.",
+        "Der Zollstreit ist damit nicht beigelegt, sondern vertagt.",
+        "Die Zölle des amerikanischen Präsidenten sorgen weltweit weiter für Turbulenzen."
       ],
       "einordnung": "",
       "zahl": {
@@ -34,15 +35,16 @@
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
       "titel": "USA und China verlängern Zollpause",
-      "kurz": "Die USA und China verlängern ihre Handelspause um sechs Monate, bis zum 10. Juli 2027. Zusätzliche Zölle und verschärfte Exportkontrollen bleiben vorerst ausgesetzt.",
+      "kurz": "Die USA und China verlängern ihr Stillhalteabkommen im Handelsstreit um sechs Monate. Asiens Börsen reagieren mit Kursgewinnen.",
       "punkte": [
-        "Beide Länder gewinnen Zeit für weitere Verhandlungen.",
-        "Gleichzeitig prüft Präsident Trump strengere Chip-Beschränkungen, die Peking kritisiert."
+        "Nikkei und Topix profitieren von der verlängerten Zollpause.",
+        "Trump prüft strengere Chip-Beschränkungen, Peking kritisiert das.",
+        "China droht mit Exportkontrollen für Seltene Erden."
       ],
       "einordnung": "",
       "zahl": {
-        "wert": "10. Juli 2027",
-        "label": "Ende der verlängerten Handelspause"
+        "wert": "sechs Monate",
+        "label": "Verlängerung der Zollpause zwischen USA und China"
       },
       "quellen": [
         {
@@ -57,8 +59,8 @@
         },
         {
           "name": "Handelsblatt",
-          "titel": "Zollstreit: USA und China verlängern Pause im Zollstreit um sechs Monate",
-          "link": "https://www.handelsblatt.com/politik/international/zollstreit-usa-und-china-verlaengern-pause-im-zollstreit-um-sechs-monate/100280069.html"
+          "titel": "Nikkei und Topix: Asien-Börsen nach verlängertem Handelsabkommen zwischen USA und China im Aufwind",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asien-boersen-nach-verlaengertem-handelsabkommen-im-aufwind/100280118.html"
         }
       ],
       "bestaetigt": 3,
@@ -81,6 +83,33 @@
         }
       ],
       "bestaetigt": 0,
+      "feed_fehler": {}
+    },
+    {
+      "id": "sport",
+      "name": "Sport",
+      "titel": "Tanguy Nef bestätigt mit erneutem Podest",
+      "kurz": "Der Genfer Tanguy Nef fährt beim Nachtslalom in Madonna di Campiglio aufs Podest. Er bestätigt damit prompt seinen Erfolg als Weltcup-Podestfahrer.",
+      "punkte": [
+        "Der Franzose Paco Rassat gewinnt den letzten Slalom des Jahres.",
+        "Nef über seinen zweiten Lauf: «Es gab nur einen Gang für den 2. Lauf».",
+        "Loïc Meillard scheidet aus. Nef hat laut SRF schon neue Ziele."
+      ],
+      "einordnung": "Für Ski-Fans in der Schweiz ist das ein guter Abschluss des Slalom-Jahres. Mit Nef zeigt ein Romand, dass sein Podestplatz im Weltcup kein Zufall war. Meillards Ausfall bleibt der kleine Dämpfer des Abends.",
+      "zahl": null,
+      "quellen": [
+        {
+          "name": "NZZ",
+          "titel": "Tanguy Nef fährt beim Nachtslalom von Madonna di Campiglio aufs Podest – Meillard scheidet aus",
+          "link": "https://www.nzz.ch/sport/ski/tanguy-nef-faehrt-beim-nachtslalom-von-madonna-di-campiglio-aufs-podest-meillard-scheidet-aus-ld.10100723"
+        },
+        {
+          "name": "SRF",
+          "titel": "Genfer beschenkt sich selbst – Nef: «Es gab nur einen Gang für den 2. Lauf»",
+          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/genfer-beschenkt-sich-selbst-nef-es-gab-nur-einen-gang-fuer-den-2-lauf"
+        }
+      ],
+      "bestaetigt": 2,
       "feed_fehler": {}
     }
   ]
