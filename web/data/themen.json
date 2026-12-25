@@ -1,65 +1,46 @@
 {
-  "stand": "2026-12-25T11:26+00:00",
+  "stand": "2026-12-25T11:46+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "USA und China verlängern Zollpause",
-      "kurz": "Die USA und China verlängern ihr Stillhalteabkommen im Zollstreit um weitere sechs Monate. Beide Seiten verschaffen sich damit mehr Zeit.",
-      "punkte": [
-        "Die Zollpause zwischen Peking und Washington läuft ein halbes Jahr länger.",
-        "Die Zölle des amerikanischen Präsidenten sorgen weltweit weiter für Turbulenzen."
-      ],
+      "leer": true,
+      "titel": "Heute nichts doppelt Bestätigtes",
+      "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
+      "punkte": [],
       "einordnung": "",
-      "zahl": {
-        "wert": "6 Monate",
-        "label": "Verlängerung der Zollpause zwischen USA und China"
-      },
-      "quellen": [
-        {
-          "name": "SRF",
-          "titel": "Handelsfrieden auf Zeit – China und USA verlängern Zollpause",
-          "link": "https://www.srf.ch/news/international/handelsfrieden-auf-zeit-china-und-usa-verlaengern-zollpause"
-        },
-        {
-          "name": "NZZ",
-          "titel": "DIE NEUESTEN ENTWICKLUNGEN - Handelsstreit: USA und China verlängern Stillhalteabkommen um weitere sechs Monate",
-          "link": "https://www.nzz.ch/wirtschaft/trump-und-zoelle-aktuelle-news-und-hintergruende-ld.1869433"
-        }
-      ],
-      "bestaetigt": 2,
+      "zahl": null,
+      "quellen": [],
+      "bestaetigt": 0,
       "feed_fehler": {}
     },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Imperial Brands steht vor Übernahme",
-      "kurz": "Der Verwaltungsrat von Imperial Brands tendiert dazu, die Offerte von Altria und Japan Tobacco zu empfehlen. Der Tabakkonzern würde damit die Londoner Börse verlassen, das Volumen liegt bei rund 30 Milliarden Pfund.",
+      "titel": "Trump will KI-Chip-Gesetz unterzeichnen",
+      "kurz": "US-Präsident Trump will ein Gesetz mit strengeren Kontrollen für Chipexporte nach China nicht blockieren. China kritisiert das scharf und erwägt eigene Exportbeschränkungen.",
       "punkte": [
-        "Es ist bereits die fünfte Offerte, frühere Angebote hatte Imperial Brands mehrmals abgelehnt.",
-        "Die Bieter haben bis zum 15. Januar Zeit für ein verbindliches Angebot.",
-        "Imperial Brands gehören unter anderem Davidoff-Zigaretten und Blu Vapes. Der Konzern wäre das nächste grosse Unternehmen, das den FTSE 100 verlässt."
+        "Der US-Kongress hat den Entwurf einstimmig gebilligt und will bei der Ausfuhr von Hochleistungschips stärker mitreden.",
+        "Trump will kein Veto einlegen, obwohl das Gesetz laut ihm «viele Probleme» verursachen wird. Der Handelsfriede gilt als fragil.",
+        "Laut Reuters erwägt Peking Exportbeschränkungen für Seltene Erden."
       ],
       "einordnung": "",
-      "zahl": {
-        "wert": "£30bn",
-        "label": "Volumen der geplanten Übernahme"
-      },
+      "zahl": null,
       "quellen": [
         {
-          "name": "BBC",
-          "titel": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-          "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+          "name": "Spiegel",
+          "titel": "Donald Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+          "link": "https://www.spiegel.de/wirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-a-e6a9fa74-b795-43f6-ab8f-3dffe3045c30#ref=rss"
         },
         {
-          "name": "Spiegel",
-          "titel": "Tabakindustrie: Marlboro-Konzern will Gauloises-Mutter kaufen",
-          "link": "https://www.spiegel.de/wirtschaft/unternehmen/tabakindustrie-marlboro-konzern-will-gauloises-mutter-kaufen-a-773942fa-91cd-44a8-b21b-fc482196ec46#ref=rss"
+          "name": "FT",
+          "titel": "Trump set to impose export controls on AI chips to China",
+          "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1"
         },
         {
           "name": "Handelsblatt",
-          "titel": "Tabakbranche: Fünfte Offerte für Gauloises – Mega-Deal rückt näher",
-          "link": "https://www.handelsblatt.com/unternehmen/industrie/tabakbranche-fuenfte-offerte-fuer-gauloises-mega-deal-rueckt-naeher/100280169.html"
+          "titel": "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+          "link": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html"
         }
       ],
       "bestaetigt": 3,
