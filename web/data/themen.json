@@ -1,20 +1,19 @@
 {
-  "stand": "2026-12-24T11:55+00:00",
+  "stand": "2026-12-25T11:26+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
       "titel": "USA und China verlängern Zollpause",
-      "kurz": "Peking und Washington geben sich im Zollstreit weitere sechs Monate Zeit. Das Stillhalteabkommen wird damit verlängert.",
+      "kurz": "Die USA und China verlängern ihr Stillhalteabkommen im Zollstreit um weitere sechs Monate. Beide Seiten verschaffen sich damit mehr Zeit.",
       "punkte": [
-        "Das Stillhalteabkommen zwischen den USA und China läuft um sechs Monate länger.",
-        "Der Zollstreit ist damit nicht beigelegt, sondern vertagt.",
+        "Die Zollpause zwischen Peking und Washington läuft ein halbes Jahr länger.",
         "Die Zölle des amerikanischen Präsidenten sorgen weltweit weiter für Turbulenzen."
       ],
       "einordnung": "",
       "zahl": {
         "wert": "6 Monate",
-        "label": "Verlängerung des Stillhalteabkommens"
+        "label": "Verlängerung der Zollpause zwischen USA und China"
       },
       "quellen": [
         {
@@ -34,33 +33,33 @@
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "USA und China verlängern Zollpause",
-      "kurz": "Die USA und China verlängern ihr Stillhalteabkommen im Handelsstreit um sechs Monate. Asiens Börsen reagieren mit Kursgewinnen.",
+      "titel": "Imperial Brands steht vor Übernahme",
+      "kurz": "Der Verwaltungsrat von Imperial Brands tendiert dazu, die Offerte von Altria und Japan Tobacco zu empfehlen. Der Tabakkonzern würde damit die Londoner Börse verlassen, das Volumen liegt bei rund 30 Milliarden Pfund.",
       "punkte": [
-        "Nikkei und Topix profitieren von der verlängerten Zollpause.",
-        "Trump prüft strengere Chip-Beschränkungen, Peking kritisiert das.",
-        "China droht mit Exportkontrollen für Seltene Erden."
+        "Es ist bereits die fünfte Offerte, frühere Angebote hatte Imperial Brands mehrmals abgelehnt.",
+        "Die Bieter haben bis zum 15. Januar Zeit für ein verbindliches Angebot.",
+        "Imperial Brands gehören unter anderem Davidoff-Zigaretten und Blu Vapes. Der Konzern wäre das nächste grosse Unternehmen, das den FTSE 100 verlässt."
       ],
       "einordnung": "",
       "zahl": {
-        "wert": "sechs Monate",
-        "label": "Verlängerung der Zollpause zwischen USA und China"
+        "wert": "£30bn",
+        "label": "Volumen der geplanten Übernahme"
       },
       "quellen": [
         {
           "name": "BBC",
-          "titel": "US and China agree to extend trade truce by six months",
-          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+          "titel": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "NZZ",
-          "titel": "DIE NEUESTEN ENTWICKLUNGEN - Handelsstreit: USA und China verlängern Stillhalteabkommen um weitere sechs Monate",
-          "link": "https://www.nzz.ch/wirtschaft/trump-und-zoelle-aktuelle-news-und-hintergruende-ld.1869433"
+          "name": "Spiegel",
+          "titel": "Tabakindustrie: Marlboro-Konzern will Gauloises-Mutter kaufen",
+          "link": "https://www.spiegel.de/wirtschaft/unternehmen/tabakindustrie-marlboro-konzern-will-gauloises-mutter-kaufen-a-773942fa-91cd-44a8-b21b-fc482196ec46#ref=rss"
         },
         {
           "name": "Handelsblatt",
-          "titel": "Nikkei und Topix: Asien-Börsen nach verlängertem Handelsabkommen zwischen USA und China im Aufwind",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asien-boersen-nach-verlaengertem-handelsabkommen-im-aufwind/100280118.html"
+          "titel": "Tabakbranche: Fünfte Offerte für Gauloises – Mega-Deal rückt näher",
+          "link": "https://www.handelsblatt.com/unternehmen/industrie/tabakbranche-fuenfte-offerte-fuer-gauloises-mega-deal-rueckt-naeher/100280169.html"
         }
       ],
       "bestaetigt": 3,
@@ -70,16 +69,16 @@
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Jedes Zebra ist ein Einzelstück",
-      "kurz": "Das Streifenmuster ist bei jedem Zebra anders, ähnlich wie ein Fingerabdruck beim Menschen.",
+      "titel": "Murmeltiere schlafen ein halbes Jahr",
+      "kurz": "Alpenmurmeltiere halten bis zu sechs Monate Winterschlaf. Dabei sinken Herzschlag und Körpertemperatur stark ab, so sparen sie Energie.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Zebras",
-          "link": "https://de.wikipedia.org/w/index.php?search=Zebras"
+          "titel": "Alpenmurmeltier",
+          "link": "https://de.wikipedia.org/w/index.php?search=Alpenmurmeltier"
         }
       ],
       "bestaetigt": 0,
@@ -88,28 +87,20 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Tanguy Nef bestätigt mit erneutem Podest",
-      "kurz": "Der Genfer Tanguy Nef fährt beim Nachtslalom in Madonna di Campiglio aufs Podest. Er bestätigt damit prompt seinen Erfolg als Weltcup-Podestfahrer.",
-      "punkte": [
-        "Der Franzose Paco Rassat gewinnt den letzten Slalom des Jahres.",
-        "Nef über seinen zweiten Lauf: «Es gab nur einen Gang für den 2. Lauf».",
-        "Loïc Meillard scheidet aus. Nef hat laut SRF schon neue Ziele."
-      ],
-      "einordnung": "Für Ski-Fans in der Schweiz ist das ein guter Abschluss des Slalom-Jahres. Mit Nef zeigt ein Romand, dass sein Podestplatz im Weltcup kein Zufall war. Meillards Ausfall bleibt der kleine Dämpfer des Abends.",
+      "fakt": true,
+      "titel": "Hornussen ist typisch Schweiz",
+      "kurz": "Beim Hornussen schlägt eine Mannschaft den «Nouss» weit ins Feld, die andere versucht, ihn mit Schindeln abzufangen. Den Sport gibt es fast nur in der Schweiz.",
+      "punkte": [],
+      "einordnung": "",
       "zahl": null,
       "quellen": [
         {
-          "name": "NZZ",
-          "titel": "Tanguy Nef fährt beim Nachtslalom von Madonna di Campiglio aufs Podest – Meillard scheidet aus",
-          "link": "https://www.nzz.ch/sport/ski/tanguy-nef-faehrt-beim-nachtslalom-von-madonna-di-campiglio-aufs-podest-meillard-scheidet-aus-ld.10100723"
-        },
-        {
-          "name": "SRF",
-          "titel": "Genfer beschenkt sich selbst – Nef: «Es gab nur einen Gang für den 2. Lauf»",
-          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/genfer-beschenkt-sich-selbst-nef-es-gab-nur-einen-gang-fuer-den-2-lauf"
+          "name": "Wikipedia",
+          "titel": "Hornussen",
+          "link": "https://de.wikipedia.org/w/index.php?search=Hornussen"
         }
       ],
-      "bestaetigt": 2,
+      "bestaetigt": 0,
       "feed_fehler": {}
     }
   ]
