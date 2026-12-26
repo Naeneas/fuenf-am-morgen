@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-25T11:46+00:00",
+  "stand": "2026-12-26T10:54+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
@@ -17,49 +17,44 @@
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Trump will KI-Chip-Gesetz unterzeichnen",
-      "kurz": "US-Präsident Trump will ein Gesetz mit strengeren Kontrollen für Chipexporte nach China nicht blockieren. China kritisiert das scharf und erwägt eigene Exportbeschränkungen.",
+      "titel": "Neues US-Chipgesetz verschärft Streit mit China",
+      "kurz": "US-Präsident Trump will ein Gesetz unterzeichnen, das die Exporte von KI-Chips strenger kontrolliert. China kritisiert das scharf, warnt vor wirtschaftlichem Chaos und erwägt eigene Exportbeschränkungen.",
       "punkte": [
-        "Der US-Kongress hat den Entwurf einstimmig gebilligt und will bei der Ausfuhr von Hochleistungschips stärker mitreden.",
-        "Trump will kein Veto einlegen, obwohl das Gesetz laut ihm «viele Probleme» verursachen wird. Der Handelsfriede gilt als fragil.",
-        "Laut Reuters erwägt Peking Exportbeschränkungen für Seltene Erden."
+        "Das Gesetz sieht strengere Kontrollen für den Export von Chips vor.",
+        "China erwägt Gegenmassnahmen in Form eigener Exportbeschränkungen.",
+        "Trump räumte laut BBC ein, das Gesetz könne wahrscheinlich einen Handelskrieg in grossem Ausmass auslösen."
       ],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
+          "name": "BBC",
+          "titel": "China warns of global economic chaos over US chip law",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "name": "Spiegel",
           "titel": "Donald Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
           "link": "https://www.spiegel.de/wirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-a-e6a9fa74-b795-43f6-ab8f-3dffe3045c30#ref=rss"
-        },
-        {
-          "name": "FT",
-          "titel": "Trump set to impose export controls on AI chips to China",
-          "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1"
-        },
-        {
-          "name": "Handelsblatt",
-          "titel": "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
-          "link": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html"
         }
       ],
-      "bestaetigt": 3,
+      "bestaetigt": 2,
       "feed_fehler": {}
     },
     {
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Murmeltiere schlafen ein halbes Jahr",
-      "kurz": "Alpenmurmeltiere halten bis zu sechs Monate Winterschlaf. Dabei sinken Herzschlag und Körpertemperatur stark ab, so sparen sie Energie.",
+      "titel": "Der Blauwal ist das grösste Tier aller Zeiten",
+      "kurz": "Der Blauwal ist nach heutigem Wissen das grösste Tier, das je gelebt hat, grösser als jeder bekannte Dinosaurier.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Alpenmurmeltier",
-          "link": "https://de.wikipedia.org/w/index.php?search=Alpenmurmeltier"
+          "titel": "Blauwal",
+          "link": "https://de.wikipedia.org/w/index.php?search=Blauwal"
         }
       ],
       "bestaetigt": 0,
@@ -68,20 +63,31 @@
     {
       "id": "sport",
       "name": "Sport",
-      "fakt": true,
-      "titel": "Hornussen ist typisch Schweiz",
-      "kurz": "Beim Hornussen schlägt eine Mannschaft den «Nouss» weit ins Feld, die andere versucht, ihn mit Schindeln abzufangen. Den Sport gibt es fast nur in der Schweiz.",
-      "punkte": [],
-      "einordnung": "",
-      "zahl": null,
+      "titel": "Langnau Tigers: Vom Beinahe-Konkurs zum Vorbild",
+      "kurz": "2009 standen die SCL Tigers kurz vor der Zahlungsunfähigkeit. Mit kleinen Schritten sind sie zum Vorzeigeunternehmen der Branche geworden und spielen nun erstmals am Spengler-Cup.",
+      "punkte": [
+        "Der Klub kommt aus einer der strukturschwächsten Regionen des Landes.",
+        "Selbst Konkurrenten sehen Langnau laut NZZ heute als Vorbild.",
+        "Der Spengler-Cup ist für den Dorfklub eine Premiere."
+      ],
+      "einordnung": "Der Fall zeigt, dass ein Klub aus einer wirtschaftlich schwächeren Region mit Geduld und kleinen Schritten wieder auf die Beine kommen kann. Die Texte nennen dafür keine Details, aber der Spengler-Cup-Auftritt ist der sichtbare Beleg dafür.",
+      "zahl": {
+        "wert": "2009",
+        "label": "Jahr, in dem die SCL Tigers kurz vor der Zahlungsunfähigkeit standen"
+      },
       "quellen": [
         {
-          "name": "Wikipedia",
-          "titel": "Hornussen",
-          "link": "https://de.wikipedia.org/w/index.php?search=Hornussen"
+          "name": "NZZ",
+          "titel": "Der Dorfklub Langnau hat sich neu erfunden und in die Moderne gerettet – heute dient dieses Eishockey-Kulturgut selbst Konkurrenten als Vorbild",
+          "link": "https://www.nzz.ch/sport/eishockey/der-dorfklub-langnau-hat-sich-neu-erfunden-und-in-die-moderne-gerettet-heute-dient-dieses-eishockey-kulturgut-selbst-konkurrenten-als-vorbild-ld.10099589"
+        },
+        {
+          "name": "Tages-Anzeiger",
+          "titel": "SCL Tigers am Spengler-Cup: «Wenn du in einem solchen Tal versagst, bist du erledigt»",
+          "link": "https://www.tagesanzeiger.ch/scl-tigers-wie-langnau-zum-vorzeigeclub-wurde-255618129153"
         }
       ],
-      "bestaetigt": 0,
+      "bestaetigt": 2,
       "feed_fehler": {}
     }
   ]
