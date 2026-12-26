@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-26T10:54+00:00",
+  "stand": "2026-12-26T11:14+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
   "zaehler": {
     "baustellen": 11,
@@ -138,7 +138,7 @@
     "astra": {
       "ok": true,
       "anzahl": 8,
-      "info": "271 Meldungen CH, 28 auf der A3, 8 auf eurer Strecke"
+      "info": "273 Meldungen CH, 28 auf der A3, 8 auf eurer Strecke"
     }
   }
 }

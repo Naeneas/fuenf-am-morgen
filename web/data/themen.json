@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-26T10:54+00:00",
+  "stand": "2026-12-26T11:14+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
@@ -17,12 +17,12 @@
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Neues US-Chipgesetz verschärft Streit mit China",
-      "kurz": "US-Präsident Trump will ein Gesetz unterzeichnen, das die Exporte von KI-Chips strenger kontrolliert. China kritisiert das scharf, warnt vor wirtschaftlichem Chaos und erwägt eigene Exportbeschränkungen.",
+      "titel": "China reagiert scharf auf US-Chipgesetz",
+      "kurz": "US-Präsident Trump will ein Gesetz unterzeichnen, das die Exporte von KI-Chips strenger kontrolliert. China kritisiert das scharf und warnt vor wirtschaftlichem Chaos.",
       "punkte": [
-        "Das Gesetz sieht strengere Kontrollen für den Export von Chips vor.",
-        "China erwägt Gegenmassnahmen in Form eigener Exportbeschränkungen.",
-        "Trump räumte laut BBC ein, das Gesetz könne wahrscheinlich einen Handelskrieg in grossem Ausmass auslösen."
+        "China erwägt eigene Exportbeschränkungen als Gegenmassnahme.",
+        "Trump räumte laut BBC ein, das Gesetz werde wahrscheinlich einen grossen Handelskrieg auslösen, \"und Schlimmeres\".",
+        "Eine Waffenruhe im Handelsstreit scheint damit fraglich."
       ],
       "einordnung": "",
       "zahl": null,
@@ -63,31 +63,36 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Langnau Tigers: Vom Beinahe-Konkurs zum Vorbild",
-      "kurz": "2009 standen die SCL Tigers kurz vor der Zahlungsunfähigkeit. Mit kleinen Schritten sind sie zum Vorzeigeunternehmen der Branche geworden und spielen nun erstmals am Spengler-Cup.",
+      "titel": "LeBron und Bronny stehen sich gegenüber",
+      "kurz": "Zum ersten Mal spielen in der NBA ein Vater und sein Sohn gegeneinander. Beim Duell zwischen LeBron und Bronny James gewinnt der Vater klar.",
       "punkte": [
-        "Der Klub kommt aus einer der strukturschwächsten Regionen des Landes.",
-        "Selbst Konkurrenten sehen Langnau laut NZZ heute als Vorbild.",
-        "Der Spengler-Cup ist für den Dorfklub eine Premiere."
+        "Das Spiel zwischen Lakers und 76ers ist das erste NBA-Duell von Vater und Sohn.",
+        "LeBron James, bald 42, setzt sich gegen den 22-jährigen Bronny durch.",
+        "Gegen Schluss hält Bronny seinen Vater in Schach."
       ],
-      "einordnung": "Der Fall zeigt, dass ein Klub aus einer wirtschaftlich schwächeren Region mit Geduld und kleinen Schritten wieder auf die Beine kommen kann. Die Texte nennen dafür keine Details, aber der Spengler-Cup-Auftritt ist der sichtbare Beleg dafür.",
+      "einordnung": "",
       "zahl": {
-        "wert": "2009",
-        "label": "Jahr, in dem die SCL Tigers kurz vor der Zahlungsunfähigkeit standen"
+        "wert": "22",
+        "label": "Jahre alt ist Bronny James"
       },
       "quellen": [
         {
-          "name": "NZZ",
-          "titel": "Der Dorfklub Langnau hat sich neu erfunden und in die Moderne gerettet – heute dient dieses Eishockey-Kulturgut selbst Konkurrenten als Vorbild",
-          "link": "https://www.nzz.ch/sport/eishockey/der-dorfklub-langnau-hat-sich-neu-erfunden-und-in-die-moderne-gerettet-heute-dient-dieses-eishockey-kulturgut-selbst-konkurrenten-als-vorbild-ld.10099589"
+          "name": "BBC",
+          "titel": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+          "link": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "SRF",
+          "titel": "Lakers vs. 76ers in der NBA – LeBron vs. Bronny: Der Superstar gewinnt das Vater-Sohn-Duell",
+          "link": "https://www.srf.ch/sport/mehr-sport/basketball/lakers-vs-76ers-in-der-nba-lebron-vs-bronny-der-superstar-gewinnt-das-vater-sohn-duell"
         },
         {
           "name": "Tages-Anzeiger",
-          "titel": "SCL Tigers am Spengler-Cup: «Wenn du in einem solchen Tal versagst, bist du erledigt»",
-          "link": "https://www.tagesanzeiger.ch/scl-tigers-wie-langnau-zum-vorzeigeclub-wurde-255618129153"
+          "titel": "LeBron James vs. Bronny: Der bald 42-jährige Vater zeigt dem 22-jährigen Sohn den Meister",
+          "link": "https://www.tagesanzeiger.ch/lebron-james-sieg-gegen-sohn-bronny-und-die-lakers-149940170836"
         }
       ],
-      "bestaetigt": 2,
+      "bestaetigt": 3,
       "feed_fehler": {}
     }
   ]
