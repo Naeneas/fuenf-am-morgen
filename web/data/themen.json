@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-27T11:03+00:00",
+  "stand": "2026-12-27T11:25+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
@@ -17,17 +17,17 @@
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Chinas Autobauer: Gewinne brechen ein",
-      "kurz": "Chinas Autohersteller exportieren so viele Autos wie nie zuvor. Ihre Gewinne sind trotzdem um fast 30 Prozent gefallen.",
+      "titel": "Chinas Autobranche: Gewinne brechen ein",
+      "kurz": "Chinas Autohersteller exportieren so viele Autos wie nie zuvor. Trotzdem sind ihre Gewinne deutlich gesunken, laut Handelsblatt um fast 30 Prozent.",
       "punkte": [
-        "Die Exporte, auch von E-Autos, sind hoch.",
-        "Auf dem Heimatmarkt steckt die Branche laut Handelsblatt in einer tiefen Krise.",
-        "Das zeigt sich deutlich in den Bilanzen."
+        "Die Exporte, auch von E-Autos, liegen auf einem Rekordniveau.",
+        "Auf dem chinesischen Heimatmarkt steckt die Branche in einer tiefen Krise.",
+        "Das zeigt sich deutlich in den Bilanzen der Hersteller."
       ],
       "einordnung": "",
       "zahl": {
         "wert": "fast 30 Prozent",
-        "label": "Gewinneinbruch in Chinas Autobranche"
+        "label": "Gewinnrückgang in Chinas Autobranche"
       },
       "quellen": [
         {
