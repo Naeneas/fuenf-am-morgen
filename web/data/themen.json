@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-26T11:14+00:00",
+  "stand": "2026-12-27T11:03+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
@@ -17,25 +17,28 @@
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "China reagiert scharf auf US-Chipgesetz",
-      "kurz": "US-Präsident Trump will ein Gesetz unterzeichnen, das die Exporte von KI-Chips strenger kontrolliert. China kritisiert das scharf und warnt vor wirtschaftlichem Chaos.",
+      "titel": "Chinas Autobauer: Gewinne brechen ein",
+      "kurz": "Chinas Autohersteller exportieren so viele Autos wie nie zuvor. Ihre Gewinne sind trotzdem um fast 30 Prozent gefallen.",
       "punkte": [
-        "China erwägt eigene Exportbeschränkungen als Gegenmassnahme.",
-        "Trump räumte laut BBC ein, das Gesetz werde wahrscheinlich einen grossen Handelskrieg auslösen, \"und Schlimmeres\".",
-        "Eine Waffenruhe im Handelsstreit scheint damit fraglich."
+        "Die Exporte, auch von E-Autos, sind hoch.",
+        "Auf dem Heimatmarkt steckt die Branche laut Handelsblatt in einer tiefen Krise.",
+        "Das zeigt sich deutlich in den Bilanzen."
       ],
       "einordnung": "",
-      "zahl": null,
+      "zahl": {
+        "wert": "fast 30 Prozent",
+        "label": "Gewinneinbruch in Chinas Autobranche"
+      },
       "quellen": [
         {
-          "name": "BBC",
-          "titel": "China warns of global economic chaos over US chip law",
-          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+          "name": "Spiegel",
+          "titel": "China: Gewinne der Autohersteller brechen trotz hoher E-Auto-Exporte ein",
+          "link": "https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein-a-fa484f40-8622-41cb-8cb7-51eb9afc6ffb#ref=rss"
         },
         {
-          "name": "Spiegel",
-          "titel": "Donald Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
-          "link": "https://www.spiegel.de/wirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-a-e6a9fa74-b795-43f6-ab8f-3dffe3045c30#ref=rss"
+          "name": "Handelsblatt",
+          "titel": "Konjunktur: Gewinne in Chinas Autobranche brechen um fast 30 Prozent ein",
+          "link": "https://www.handelsblatt.com/politik/international/konjunktur-gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein/100280416.html"
         }
       ],
       "bestaetigt": 2,
@@ -45,54 +48,19 @@
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Der Blauwal ist das grösste Tier aller Zeiten",
-      "kurz": "Der Blauwal ist nach heutigem Wissen das grösste Tier, das je gelebt hat, grösser als jeder bekannte Dinosaurier.",
+      "titel": "Kaiserpinguin-Väter brüten auf den Füssen",
+      "kurz": "Das Männchen trägt das Ei rund zwei Monate auf den Füssen, mitten im antarktischen Winter, und frisst in dieser Zeit nichts.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Blauwal",
-          "link": "https://de.wikipedia.org/w/index.php?search=Blauwal"
+          "titel": "Kaiserpinguin",
+          "link": "https://de.wikipedia.org/w/index.php?search=Kaiserpinguin"
         }
       ],
       "bestaetigt": 0,
-      "feed_fehler": {}
-    },
-    {
-      "id": "sport",
-      "name": "Sport",
-      "titel": "LeBron und Bronny stehen sich gegenüber",
-      "kurz": "Zum ersten Mal spielen in der NBA ein Vater und sein Sohn gegeneinander. Beim Duell zwischen LeBron und Bronny James gewinnt der Vater klar.",
-      "punkte": [
-        "Das Spiel zwischen Lakers und 76ers ist das erste NBA-Duell von Vater und Sohn.",
-        "LeBron James, bald 42, setzt sich gegen den 22-jährigen Bronny durch.",
-        "Gegen Schluss hält Bronny seinen Vater in Schach."
-      ],
-      "einordnung": "",
-      "zahl": {
-        "wert": "22",
-        "label": "Jahre alt ist Bronny James"
-      },
-      "quellen": [
-        {
-          "name": "BBC",
-          "titel": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-          "link": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "SRF",
-          "titel": "Lakers vs. 76ers in der NBA – LeBron vs. Bronny: Der Superstar gewinnt das Vater-Sohn-Duell",
-          "link": "https://www.srf.ch/sport/mehr-sport/basketball/lakers-vs-76ers-in-der-nba-lebron-vs-bronny-der-superstar-gewinnt-das-vater-sohn-duell"
-        },
-        {
-          "name": "Tages-Anzeiger",
-          "titel": "LeBron James vs. Bronny: Der bald 42-jährige Vater zeigt dem 22-jährigen Sohn den Meister",
-          "link": "https://www.tagesanzeiger.ch/lebron-james-sieg-gegen-sohn-bronny-und-die-lakers-149940170836"
-        }
-      ],
-      "bestaetigt": 3,
       "feed_fehler": {}
     }
   ]
