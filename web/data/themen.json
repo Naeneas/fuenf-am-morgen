@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-27T11:25+00:00",
+  "stand": "2026-12-28T12:56+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
@@ -17,28 +17,25 @@
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Chinas Autobranche: Gewinne brechen ein",
-      "kurz": "Chinas Autohersteller exportieren so viele Autos wie nie zuvor. Trotzdem sind ihre Gewinne deutlich gesunken, laut Handelsblatt um fast 30 Prozent.",
+      "titel": "Trump unterschreibt KI-Chip-Gesetz nicht",
+      "kurz": "Trump will das Gesetz mit strengen Exportgrenzen für KI-Chips nicht unterschreiben. Er lässt es aber ohne seine Unterschrift weiterlaufen, es soll also trotzdem Gesetz werden.",
       "punkte": [
-        "Die Exporte, auch von E-Autos, liegen auf einem Rekordniveau.",
-        "Auf dem chinesischen Heimatmarkt steckt die Branche in einer tiefen Krise.",
-        "Das zeigt sich deutlich in den Bilanzen der Hersteller."
+        "Trump sagt, das Gesetz würde das Verhältnis der USA zu China beschädigen.",
+        "Er bezeichnet es als schlecht und gefährlich für die USA.",
+        "Zuvor hatte er zugesagt, das Gesetz zu unterzeichnen."
       ],
       "einordnung": "",
-      "zahl": {
-        "wert": "fast 30 Prozent",
-        "label": "Gewinnrückgang in Chinas Autobranche"
-      },
+      "zahl": null,
       "quellen": [
         {
-          "name": "Spiegel",
-          "titel": "China: Gewinne der Autohersteller brechen trotz hoher E-Auto-Exporte ein",
-          "link": "https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein-a-fa484f40-8622-41cb-8cb7-51eb9afc6ffb#ref=rss"
+          "name": "BBC",
+          "titel": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Handelsblatt",
-          "titel": "Konjunktur: Gewinne in Chinas Autobranche brechen um fast 30 Prozent ein",
-          "link": "https://www.handelsblatt.com/politik/international/konjunktur-gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein/100280416.html"
+          "name": "FT",
+          "titel": "Trump will not sign China export controls bill but says it will become law",
+          "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1"
         }
       ],
       "bestaetigt": 2,
@@ -48,19 +45,51 @@
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Kaiserpinguin-Väter brüten auf den Füssen",
-      "kurz": "Das Männchen trägt das Ei rund zwei Monate auf den Füssen, mitten im antarktischen Winter, und frisst in dieser Zeit nichts.",
+      "titel": "Bärtierchen sind fast unzerstörbar",
+      "kurz": "Die winzigen Bärtierchen überleben Austrocknung, extreme Kälte und haben 2007 sogar einen Ausflug ins Vakuum des Weltalls überstanden.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Kaiserpinguin",
-          "link": "https://de.wikipedia.org/w/index.php?search=Kaiserpinguin"
+          "titel": "Bärtierchen",
+          "link": "https://de.wikipedia.org/w/index.php?search=B%C3%A4rtierchen"
         }
       ],
       "bestaetigt": 0,
+      "feed_fehler": {}
+    },
+    {
+      "id": "sport",
+      "name": "Sport",
+      "titel": "Odermatt gewinnt Abfahrt in Bormio",
+      "kurz": "Marco Odermatt gewinnt zum ersten Mal die Abfahrt auf der Stelvio in Bormio. Alexis Monney wird Dritter, es gibt also zwei Schweizer auf dem Podest.",
+      "punkte": [
+        "Für Odermatt ist es der erste Sieg auf der Stelvio. Er reagiert laut Tages-Anzeiger ungewohnt emotional.",
+        "Alexis Monney fährt als Dritter aufs Podest. Laut SRF fühlt er sich in Bormio erneut wohl.",
+        "Franjo von Allmen tut sich schwer und sucht laut Tages-Anzeiger nach Antworten."
+      ],
+      "einordnung": "",
+      "zahl": null,
+      "quellen": [
+        {
+          "name": "SRF",
+          "titel": "Abfahrt in Bormio – Odermatt schliesst Bormio-Lücke – Stelvio-Spezialist Monney 3.",
+          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/abfahrt-in-bormio-odermatt-schliesst-bormio-luecke-stelvio-spezialist-monney-3"
+        },
+        {
+          "name": "NZZ",
+          "titel": "Marco Odermatt gewinnt die Abfahrt in Bormio",
+          "link": "https://www.nzz.ch/sport/ski/marco-odermatt-gewinnt-die-abfahrt-in-bormio-ld.10102861"
+        },
+        {
+          "name": "Tages-Anzeiger",
+          "titel": "Historischer Sieg in Bormio: Odermatt kämpft mit den Tränen – von Allmen sucht Antworten",
+          "link": "https://www.tagesanzeiger.ch/abfahrt-in-bormio-im-ticker-odermatt-gegen-von-allmen-353975419569"
+        }
+      ],
+      "bestaetigt": 3,
       "feed_fehler": {}
     }
   ]

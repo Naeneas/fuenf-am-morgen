@@ -1,10 +1,10 @@
 {
-  "stand": "2026-12-27T11:25+00:00",
+  "stand": "2026-12-28T12:56+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
   "zaehler": {
     "baustellen": 11,
     "sperrungen": 0,
-    "staus": 1,
+    "staus": 0,
     "neu": 0
   },
   "meldungen": [
@@ -117,16 +117,6 @@
       "bis": null,
       "neu": false,
       "quelle": "ASTRA / Viasuisse"
-    },
-    {
-      "typ": "stau",
-      "ort": "A3 Bilten – Reichenburg",
-      "was": "Stau Ursache: Verkehrsüberlastung",
-      "verkehr": "",
-      "von": "2026-12-27",
-      "bis": null,
-      "neu": false,
-      "quelle": "ASTRA / Viasuisse"
     }
   ],
   "quellen": {
@@ -137,8 +127,8 @@
     },
     "astra": {
       "ok": true,
-      "anzahl": 8,
-      "info": "270 Meldungen CH, 27 auf der A3, 8 auf eurer Strecke"
+      "anzahl": 7,
+      "info": "260 Meldungen CH, 28 auf der A3, 7 auf eurer Strecke"
     }
   }
 }
