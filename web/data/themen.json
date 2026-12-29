@@ -1,31 +1,58 @@
 {
-  "stand": "2026-12-28T13:40+00:00",
+  "stand": "2026-12-29T12:15+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Zuchtlachs frisst vermehrt Hühnermehl",
-      "kurz": "Fischmehl wird knapper und teurer. Deshalb füttert die Lachsbranche zunehmend Abfälle aus der Geflügelproduktion.",
+      "titel": "Post stellt 38 Millionen Pakete zu",
+      "kurz": "Zwischen Anfang November und Weihnachten stellt die Schweizerische Post rund 38 Millionen Pakete zu. Dafür hat sie Personal aufgestockt und über 650 zusätzliche Fahrzeuge eingesetzt.",
       "punkte": [
-        "Fünf von sechs konsumierten Lachsen stammen aus Zuchten.",
-        "Das Futter für Lachs wird immer teurer.",
-        "Schlachtabfälle der Geflügelindustrie gelten als mögliche Lösung."
+        "Spitzentag ist der 15. Dezember mit 1,3 Millionen verarbeiteten Paketen",
+        "Die Post stockte ihr Personal auf",
+        "Über 650 zusätzliche Fahrzeuge im Einsatz"
       ],
-      "einordnung": "Wer Zuchtlachs isst, hat ein Tier auf dem Teller, das womöglich Hühnermehl gefressen hat. Auf der Packung dürfte das kaum zu erkennen sein. Ob sich die Methode durchsetzt, lassen die Texte offen.",
+      "einordnung": "",
       "zahl": {
-        "wert": "Fünf von sechs",
-        "label": "konsumierten Lachsen stammen aus Zuchten"
+        "wert": "38 Millionen",
+        "label": "Pakete zwischen Anfang November und Weihnachten"
       },
       "quellen": [
         {
           "name": "SRF",
-          "titel": "Teures Fischfutter – Darum werden Lachse neu mit Geflügel gefüttert",
-          "link": "https://www.srf.ch/news/wirtschaft/teures-fischfutter-darum-werden-lachse-neu-mit-gefluegel-gefuettert"
+          "titel": "Weihnachtsstress – Post verarbeitet im Weihnachtsgeschäft 38 Millionen Pakete",
+          "link": "https://www.srf.ch/news/schweiz/weihnachtsstress-post-verarbeitet-im-weihnachtsgeschaeft-38-millionen-pakete"
         },
         {
           "name": "Tages-Anzeiger",
-          "titel": "Das Huhn im Fisch: Der Lachs auf Ihrem Silvesterbrötli frass womöglich Hühnermehl",
-          "link": "https://www.tagesanzeiger.ch/lachs-aus-aquakultur-huehnermehl-statt-fischfutter-917892489172"
+          "titel": "650 zusätzliche Fahrzeuge: Post verarbeitet im Weihnachtsgeschäft 38 Millionen Pakete",
+          "link": "https://www.tagesanzeiger.ch/post-stellt-im-weihnachtsgeschaeft-38-millionen-pakete-zu-962238409181"
+        }
+      ],
+      "bestaetigt": 2,
+      "feed_fehler": {}
+    },
+    {
+      "id": "wirtschaft_global",
+      "name": "Wirtschaft global",
+      "titel": "Trump lässt KI-Chip-Gesetz ohne Unterschrift passieren",
+      "kurz": "Trump will das Gesetz zu strengeren Exportgrenzen für KI-Chips nicht unterzeichnen, lässt es aber trotzdem weiterlaufen. Peking kündigt Gegenmassnahmen an, falls die USA Technologieexporte weiter beschränken.",
+      "punkte": [
+        "Trump sagt, das Gesetz würde das Verhältnis der USA zu China beschädigen.",
+        "Laut NZZ eröffnet die sogenannte «Lex Nvidia» eine neue Front im Konflikt zwischen den USA und China.",
+        "Europa könnte laut NZZ ins Kreuzfeuer geraten."
+      ],
+      "einordnung": "Für die Schweiz ist direkt noch nichts beschlossen. Die NZZ hält aber fest, dass Europa in den Streit hineingezogen werden könnte. Wie stark, geht aus den Texten nicht hervor.",
+      "zahl": null,
+      "quellen": [
+        {
+          "name": "BBC",
+          "titel": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NZZ",
+          "titel": "Die «Lex Nvidia» eröffnet im Konflikt zwischen den USA und China eine neue Front",
+          "link": "https://www.nzz.ch/pro/die-lex-nvidia-eroeffnet-im-konflikt-zwischen-den-usa-und-china-eine-neue-front-ld.10102703"
         }
       ],
       "bestaetigt": 2,
@@ -35,16 +62,16 @@
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Bärtierchen sind fast unzerstörbar",
-      "kurz": "Die winzigen Bärtierchen überleben Austrocknung, extreme Kälte und haben 2007 sogar einen Ausflug ins Vakuum des Weltalls überstanden.",
+      "titel": "Schnecken haben Tausende Zähne",
+      "kurz": "Auf ihrer Raspelzunge sitzen bei vielen Schneckenarten Tausende winzige Zähnchen, mit denen sie Pflanzen abraspeln.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Bärtierchen",
-          "link": "https://de.wikipedia.org/w/index.php?search=B%C3%A4rtierchen"
+          "titel": "Radula",
+          "link": "https://de.wikipedia.org/w/index.php?search=Radula"
         }
       ],
       "bestaetigt": 0,
@@ -53,33 +80,31 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Odermatt gewinnt Abfahrt in Bormio",
-      "kurz": "Marco Odermatt hat zum ersten Mal die Abfahrt auf der Stelvio in Bormio gewonnen. Alexis Monney wurde Dritter, damit standen zwei Schweizer auf dem Podest.",
+      "titel": "Odermatt gewinnt die Abfahrt in Bormio",
+      "kurz": "Marco Odermatt hat zum ersten Mal die Abfahrt in Bormio auf der Stelvio gewonnen. Danach wurde er emotional.",
       "punkte": [
-        "Für Odermatt ist es der erste Sieg auf der legendären Stelvio-Piste.",
-        "Laut Tages-Anzeiger reagierte er ungewohnt emotional und kämpfte mit den Tränen.",
-        "Monney fühlt sich in Bormio erneut wohl. Franjo von Allmen tat sich dagegen schwer."
+        "Der Sieg ist die Revanche für die Olympischen Spiele auf der Stelvio, wo Franjo von Allmen gewonnen hatte.",
+        "Von Allmen wurde diesmal Zehnter.",
+        "Alexis Monney wurde Dritter und fühlt sich in Bormio erneut wohl."
       ],
-      "einordnung": "",
-      "zahl": null,
+      "einordnung": "Für die Schweiz gab es einen Sieg und einen dritten Platz auf einer der bekanntesten Abfahrtsstrecken. Für Odermatt schliesst sich in Bormio eine Lücke.",
+      "zahl": {
+        "wert": "3.",
+        "label": "Platz für Alexis Monney"
+      },
       "quellen": [
+        {
+          "name": "NZZ",
+          "titel": "Marco Odermatt gewinnt zum ersten Mal den Klassiker in Bormio. Und wird danach emotional",
+          "link": "https://www.nzz.ch/sport/ski/marco-odermatt-gewinnt-die-abfahrt-in-bormio-ld.10102861"
+        },
         {
           "name": "SRF",
           "titel": "Abfahrt in Bormio – Odermatt schliesst Bormio-Lücke – Stelvio-Spezialist Monney 3.",
           "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/abfahrt-in-bormio-odermatt-schliesst-bormio-luecke-stelvio-spezialist-monney-3"
-        },
-        {
-          "name": "NZZ",
-          "titel": "Marco Odermatt gewinnt die Abfahrt in Bormio",
-          "link": "https://www.nzz.ch/sport/ski/marco-odermatt-gewinnt-die-abfahrt-in-bormio-ld.10102861"
-        },
-        {
-          "name": "Tages-Anzeiger",
-          "titel": "Historischer Sieg in Bormio: Odermatt kämpft mit den Tränen – von Allmen sucht Antworten",
-          "link": "https://www.tagesanzeiger.ch/abfahrt-in-bormio-im-ticker-odermatt-gegen-von-allmen-353975419569"
         }
       ],
-      "bestaetigt": 3,
+      "bestaetigt": 2,
       "feed_fehler": {}
     }
   ]

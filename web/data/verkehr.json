@@ -1,10 +1,10 @@
 {
-  "stand": "2026-12-28T13:40+00:00",
+  "stand": "2026-12-29T12:15+00:00",
   "strecke": "Buttikon – Lachen – A3 – Zürich",
   "zaehler": {
     "baustellen": 7,
     "sperrungen": 0,
-    "staus": 0,
+    "staus": 1,
     "neu": 0
   },
   "meldungen": [
@@ -77,6 +77,16 @@
       "bis": null,
       "neu": false,
       "quelle": "ASTRA / Viasuisse"
+    },
+    {
+      "typ": "stau",
+      "ort": "A3 Niederurnen – Reichenburg",
+      "was": "stockender Verkehr Ursache: Verkehrsüberlastung",
+      "verkehr": "",
+      "von": "2026-12-29",
+      "bis": null,
+      "neu": false,
+      "quelle": "ASTRA / Viasuisse"
     }
   ],
   "quellen": {
@@ -86,8 +96,8 @@
     },
     "astra": {
       "ok": true,
-      "anzahl": 7,
-      "info": "261 Meldungen CH, 28 auf der A3, 7 auf eurer Strecke"
+      "anzahl": 8,
+      "info": "265 Meldungen CH, 29 auf der A3, 8 auf eurer Strecke"
     }
   }
 }
