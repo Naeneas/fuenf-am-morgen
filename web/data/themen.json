@@ -1,47 +1,30 @@
 {
-  "stand": "2026-12-29T12:15+00:00",
+  "stand": "2026-12-29T13:01+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Post stellt 38 Millionen Pakete zu",
-      "kurz": "Zwischen Anfang November und Weihnachten stellt die Schweizerische Post rund 38 Millionen Pakete zu. Dafür hat sie Personal aufgestockt und über 650 zusätzliche Fahrzeuge eingesetzt.",
-      "punkte": [
-        "Spitzentag ist der 15. Dezember mit 1,3 Millionen verarbeiteten Paketen",
-        "Die Post stockte ihr Personal auf",
-        "Über 650 zusätzliche Fahrzeuge im Einsatz"
-      ],
+      "leer": true,
+      "titel": "Heute nichts doppelt Bestätigtes",
+      "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
+      "punkte": [],
       "einordnung": "",
-      "zahl": {
-        "wert": "38 Millionen",
-        "label": "Pakete zwischen Anfang November und Weihnachten"
-      },
-      "quellen": [
-        {
-          "name": "SRF",
-          "titel": "Weihnachtsstress – Post verarbeitet im Weihnachtsgeschäft 38 Millionen Pakete",
-          "link": "https://www.srf.ch/news/schweiz/weihnachtsstress-post-verarbeitet-im-weihnachtsgeschaeft-38-millionen-pakete"
-        },
-        {
-          "name": "Tages-Anzeiger",
-          "titel": "650 zusätzliche Fahrzeuge: Post verarbeitet im Weihnachtsgeschäft 38 Millionen Pakete",
-          "link": "https://www.tagesanzeiger.ch/post-stellt-im-weihnachtsgeschaeft-38-millionen-pakete-zu-962238409181"
-        }
-      ],
-      "bestaetigt": 2,
+      "zahl": null,
+      "quellen": [],
+      "bestaetigt": 0,
       "feed_fehler": {}
     },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Trump lässt KI-Chip-Gesetz ohne Unterschrift passieren",
-      "kurz": "Trump will das Gesetz zu strengeren Exportgrenzen für KI-Chips nicht unterzeichnen, lässt es aber trotzdem weiterlaufen. Peking kündigt Gegenmassnahmen an, falls die USA Technologieexporte weiter beschränken.",
+      "titel": "Trump unterschreibt KI-Chip-Gesetz nicht",
+      "kurz": "Trump will das Gesetz mit strengen Grenzen für den Export von KI-Chips nicht unterzeichnen. Er lässt es aber ohne seine Unterschrift weiterlaufen, obwohl es seiner Ansicht nach das Verhältnis zu China belastet.",
       "punkte": [
-        "Trump sagt, das Gesetz würde das Verhältnis der USA zu China beschädigen.",
-        "Laut NZZ eröffnet die sogenannte «Lex Nvidia» eine neue Front im Konflikt zwischen den USA und China.",
-        "Europa könnte laut NZZ ins Kreuzfeuer geraten."
+        "Trump sagt, das Gesetz würde die Beziehung der USA zu China beschädigen.",
+        "Peking kündigt Gegenmassnahmen an, falls Washington Technologieexporte weiter beschränkt.",
+        "Laut NZZ könnte Europa in diesem Konflikt ins Kreuzfeuer geraten."
       ],
-      "einordnung": "Für die Schweiz ist direkt noch nichts beschlossen. Die NZZ hält aber fest, dass Europa in den Streit hineingezogen werden könnte. Wie stark, geht aus den Texten nicht hervor.",
+      "einordnung": "",
       "zahl": null,
       "quellen": [
         {
@@ -80,31 +63,36 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Odermatt gewinnt die Abfahrt in Bormio",
-      "kurz": "Marco Odermatt hat zum ersten Mal die Abfahrt in Bormio auf der Stelvio gewonnen. Danach wurde er emotional.",
+      "titel": "Drei Schweizer auf dem Podest in Bormio",
+      "kurz": "Raphael Haaser gewinnt den Super-G in Bormio. Dahinter stehen drei Schweizer auf dem Podest: Stefan Rogentin wird Zweiter, Marco Odermatt und Lenz Hächler teilen sich Rang drei.",
       "punkte": [
-        "Der Sieg ist die Revanche für die Olympischen Spiele auf der Stelvio, wo Franjo von Allmen gewonnen hatte.",
-        "Von Allmen wurde diesmal Zehnter.",
-        "Alexis Monney wurde Dritter und fühlt sich in Bormio erneut wohl."
+        "Stefan Rogentin fährt auf den zweiten Platz.",
+        "Marco Odermatt und Lenz Hächler teilen sich den dritten Rang.",
+        "Hächler startete mit Nummer 33 und fährt trotzdem aufs Podest."
       ],
-      "einordnung": "Für die Schweiz gab es einen Sieg und einen dritten Platz auf einer der bekanntesten Abfahrtsstrecken. Für Odermatt schliesst sich in Bormio eine Lücke.",
+      "einordnung": "Das Schweizer Team zeigt im Super-G eine starke Breite. Besonders Lenz Hächler macht auf sich aufmerksam: Mit hoher Startnummer ist ein Podestplatz nicht selbstverständlich.",
       "zahl": {
-        "wert": "3.",
-        "label": "Platz für Alexis Monney"
+        "wert": "33",
+        "label": "Startnummer von Lenz Hächler, der Dritter wurde"
       },
       "quellen": [
         {
-          "name": "NZZ",
-          "titel": "Marco Odermatt gewinnt zum ersten Mal den Klassiker in Bormio. Und wird danach emotional",
-          "link": "https://www.nzz.ch/sport/ski/marco-odermatt-gewinnt-die-abfahrt-in-bormio-ld.10102861"
+          "name": "SRF",
+          "titel": "Super-G in Bormio – Haaser feiert den Sieg – aber drei Schweizer sind auf dem Podest",
+          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/super-g-in-bormio-haaser-feiert-den-sieg-aber-drei-schweizer-sind-auf-dem-podest"
         },
         {
-          "name": "SRF",
-          "titel": "Abfahrt in Bormio – Odermatt schliesst Bormio-Lücke – Stelvio-Spezialist Monney 3.",
-          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/abfahrt-in-bormio-odermatt-schliesst-bormio-luecke-stelvio-spezialist-monney-3"
+          "name": "NZZ",
+          "titel": "Super-G in Bormio: Drei Schweizer auf dem Podest – aber ein Österreicher steht zuoberst",
+          "link": "https://www.nzz.ch/sport/ein-oesterreicher-vor-drei-schweizern-ld.10103737"
+        },
+        {
+          "name": "Tages-Anzeiger",
+          "titel": "Super-G in Bormio: Und dann kommt Hächler – das Schweizer Talent fährt überraschend aufs Podest",
+          "link": "https://www.tagesanzeiger.ch/kann-marco-odermatt-auf-der-stelvio-nachdoppeln-123199908658"
         }
       ],
-      "bestaetigt": 2,
+      "bestaetigt": 3,
       "feed_fehler": {}
     }
   ]
