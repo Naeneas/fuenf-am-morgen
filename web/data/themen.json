@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-29T13:01+00:00",
+  "stand": "2026-12-30T11:43+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
@@ -17,44 +17,30 @@
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Trump unterschreibt KI-Chip-Gesetz nicht",
-      "kurz": "Trump will das Gesetz mit strengen Grenzen für den Export von KI-Chips nicht unterzeichnen. Er lässt es aber ohne seine Unterschrift weiterlaufen, obwohl es seiner Ansicht nach das Verhältnis zu China belastet.",
-      "punkte": [
-        "Trump sagt, das Gesetz würde die Beziehung der USA zu China beschädigen.",
-        "Peking kündigt Gegenmassnahmen an, falls Washington Technologieexporte weiter beschränkt.",
-        "Laut NZZ könnte Europa in diesem Konflikt ins Kreuzfeuer geraten."
-      ],
+      "leer": true,
+      "titel": "Heute nichts doppelt Bestätigtes",
+      "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
+      "punkte": [],
       "einordnung": "",
       "zahl": null,
-      "quellen": [
-        {
-          "name": "BBC",
-          "titel": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NZZ",
-          "titel": "Die «Lex Nvidia» eröffnet im Konflikt zwischen den USA und China eine neue Front",
-          "link": "https://www.nzz.ch/pro/die-lex-nvidia-eroeffnet-im-konflikt-zwischen-den-usa-und-china-eine-neue-front-ld.10102703"
-        }
-      ],
-      "bestaetigt": 2,
+      "quellen": [],
+      "bestaetigt": 0,
       "feed_fehler": {}
     },
     {
       "id": "tierwelt",
       "name": "Tierwelt",
       "fakt": true,
-      "titel": "Schnecken haben Tausende Zähne",
-      "kurz": "Auf ihrer Raspelzunge sitzen bei vielen Schneckenarten Tausende winzige Zähnchen, mit denen sie Pflanzen abraspeln.",
+      "titel": "Krähen vergessen kein Gesicht",
+      "kurz": "Krähen können sich menschliche Gesichter über Jahre merken und warnen sogar Artgenossen vor Menschen, die ihnen etwas getan haben.",
       "punkte": [],
       "einordnung": "",
       "zahl": null,
       "quellen": [
         {
           "name": "Wikipedia",
-          "titel": "Radula",
-          "link": "https://de.wikipedia.org/w/index.php?search=Radula"
+          "titel": "Krähen",
+          "link": "https://de.wikipedia.org/w/index.php?search=Kr%C3%A4hen"
         }
       ],
       "bestaetigt": 0,
@@ -63,33 +49,33 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Drei Schweizer auf dem Podest in Bormio",
-      "kurz": "Raphael Haaser gewinnt den Super-G in Bormio. Dahinter stehen drei Schweizer auf dem Podest: Stefan Rogentin wird Zweiter, Marco Odermatt und Lenz Hächler teilen sich Rang drei.",
+      "titel": "Hächler fährt in Bormio aufs Podest",
+      "kurz": "Der Zuger Lenz Hächler wird im Super-G von Bormio Dritter, zum ersten Mal im Weltcup. Den Sieg holt sich der Österreicher Raphael Haaser.",
       "punkte": [
-        "Stefan Rogentin fährt auf den zweiten Platz.",
-        "Marco Odermatt und Lenz Hächler teilen sich den dritten Rang.",
-        "Hächler startete mit Nummer 33 und fährt trotzdem aufs Podest."
+        "Haaser gewinnt vor Stefan Rogentin. Hächler teilt sich Platz drei mit Marco Odermatt.",
+        "Drei Schweizer stehen auf dem Podest.",
+        "Hächler schreibt «Ein Traum wird wahr» und wäscht seine Startnummer in der Badewanne. Die Champagnerdusche im Zielraum hatte Folgen."
       ],
-      "einordnung": "Das Schweizer Team zeigt im Super-G eine starke Breite. Besonders Lenz Hächler macht auf sich aufmerksam: Mit hoher Startnummer ist ein Podestplatz nicht selbstverständlich.",
+      "einordnung": "Das Schweizer Team überzeugt in Bormio mit drei Podestplätzen. Mit dem 23-jährigen Hächler kommt dazu ein junger Fahrer neu in die Weltcup-Spitze.",
       "zahl": {
-        "wert": "33",
-        "label": "Startnummer von Lenz Hächler, der Dritter wurde"
+        "wert": "23",
+        "label": "Jahre alt ist Lenz Hächler"
       },
       "quellen": [
+        {
+          "name": "NZZ",
+          "titel": "Super-G in Bormio: Der Zuger Lenz Hächler fährt erstmals aufs Weltcup-Podest",
+          "link": "https://www.nzz.ch/sport/super-g-in-bormio-lenz-haechler-faehrt-erstmals-aufs-weltcup-podest-ld.10103737"
+        },
+        {
+          "name": "Tages-Anzeiger",
+          "titel": "Nach seinem Coup: «Ein Traum wird wahr», schreibt Lenz Hächler und wäscht seine Startnummer in der Badewanne",
+          "link": "https://www.tagesanzeiger.ch/lenz-haechler-platz-3-im-super-g-von-bormio-mit-odermatt-680234908209"
+        },
         {
           "name": "SRF",
           "titel": "Super-G in Bormio – Haaser feiert den Sieg – aber drei Schweizer sind auf dem Podest",
           "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/super-g-in-bormio-haaser-feiert-den-sieg-aber-drei-schweizer-sind-auf-dem-podest"
-        },
-        {
-          "name": "NZZ",
-          "titel": "Super-G in Bormio: Drei Schweizer auf dem Podest – aber ein Österreicher steht zuoberst",
-          "link": "https://www.nzz.ch/sport/ein-oesterreicher-vor-drei-schweizern-ld.10103737"
-        },
-        {
-          "name": "Tages-Anzeiger",
-          "titel": "Super-G in Bormio: Und dann kommt Hächler – das Schweizer Talent fährt überraschend aufs Podest",
-          "link": "https://www.tagesanzeiger.ch/kann-marco-odermatt-auf-der-stelvio-nachdoppeln-123199908658"
         }
       ],
       "bestaetigt": 3,
