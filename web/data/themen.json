@@ -1,71 +1,131 @@
 {
-  "stand": "2026-12-30T12:14+00:00",
+  "stand": "2026-12-30T17:58+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "leer": true,
-      "titel": "Heute nichts doppelt Bestätigtes",
-      "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
-      "punkte": [],
+      "titel": "Cyberangriff auf Mobiliar: 700'000 Kunden betroffen",
+      "kurz": "Bei einem Cyberangriff auf den Versicherer Mobiliar Anfang Dezember sind Daten von rund 700'000 Kunden offengelegt worden. Der Tages-Anzeiger spricht von entwendeten Kundendaten.",
+      "punkte": [
+        "Der Angriff fand Anfang Dezember statt.",
+        "Betroffen sind knapp 700'000 Kunden.",
+        "Welche Daten genau betroffen sind, steht in den Texten nicht."
+      ],
       "einordnung": "",
-      "zahl": null,
-      "quellen": [],
-      "bestaetigt": 0,
+      "zahl": {
+        "wert": "700'000",
+        "label": "Mobiliar-Kunden von der Cyberattacke betroffen"
+      },
+      "quellen": [
+        {
+          "name": "cash",
+          "titel": "Mobiliar: Knapp 700'000 Kunden von Cyberattacke betroffen",
+          "link": "https://www.cash.ch/news/top-news/mobiliar-knapp-700000-kunden-von-cyberattacke-betroffen-995538"
+        },
+        {
+          "name": "Tages-Anzeiger",
+          "titel": "30. Dezember 2026: Das Wichtigste des Tages",
+          "link": "https://www.tagesanzeiger.ch/30-dezember-2026-das-wichtigste-des-tages-888687757652"
+        }
+      ],
+      "bestaetigt": 2,
+      "feed_fehler": {
+        "Blick": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": "wirtschaft_global",
+      "name": "Wirtschaft global",
+      "titel": "Kering-Chef entschuldigt sich für Kundenaussagen",
+      "kurz": "Luca de Meo, Chef des Gucci-Mutterkonzerns Kering, hat sich entschuldigt. In einem Video einer internen Versammlung hatte er die besten Kunden der Marke abfällig beschrieben.",
+      "punkte": [
+        "Laut BBC und FT verglich er Grosskunden mit Kühen, die man melkt. Die FT nennt ausserdem die Wörter «Verrückte» für Kunden und «depressiv» für Mitarbeitende.",
+        "Kering erklärte, die Aussagen gäben weder Inhalt noch Geist der Diskussion wieder. De Meo sagte laut FT, es tue ihm wirklich leid.",
+        "Laut Handelsblatt fiel die Kering-Aktie nach den Worten. Der Vorfall erschwere die Trendwende bei der kriselnden Kernmarke Gucci."
+      ],
+      "einordnung": "",
+      "zahl": {
+        "wert": "100.000 Euro",
+        "label": "Betrag, den laut Handelsblatt-Titel manche Kunden ausgeben können"
+      },
+      "quellen": [
+        {
+          "name": "BBC",
+          "titel": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Spiegel",
+          "titel": "Luca de Meo: Gucci-Konzernchef zieht über seine besten Kunden her",
+          "link": "https://www.spiegel.de/wirtschaft/luca-de-meo-gucci-konzernchef-zieht-ueber-seine-besten-kunden-her-a-bbacbf14-7315-4498-bcdb-92969fabb47a#ref=rss"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Gucci: „Verrückte, die 100.000 Euro ausgeben können“ – Kering-Aktie fällt nach abfälligen Worten des Chefs",
+          "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/gucci-kering-aktie-faellt-nach-abfaelligen-aeusserungen-des-konzernchefs/100281062.html"
+        },
+        {
+          "name": "FT",
+          "titel": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
+          "link": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1"
+        }
+      ],
+      "bestaetigt": 4,
       "feed_fehler": {}
     },
     {
       "id": "tierwelt",
       "name": "Tierwelt",
-      "fakt": true,
-      "titel": "Krähen vergessen kein Gesicht",
-      "kurz": "Krähen können sich menschliche Gesichter über Jahre merken und warnen sogar Artgenossen vor Menschen, die ihnen etwas getan haben.",
-      "punkte": [],
+      "titel": "Karakale kehren in Saudi-Arabiens Wüste zurück",
+      "kurz": "Zwei Wüstenluchse sind in einem Reservat in Nordwestsaudiarabien wieder ausgewildert worden. Seit den 1990er-Jahren war dort keiner mehr nachgewiesen worden.",
+      "punkte": [
+        "Es handelt sich um zwei Arabische Karakale, eine mittelgrosse Wildkatzenart.",
+        "Sie sind das erste Raubtier, das im Programm ReWild Arabia zurückgebracht wird.",
+        "Das Programm will gesunde Bestände von 23 grossen Wildtierarten auf Landschaftsebene wiederherstellen."
+      ],
       "einordnung": "",
-      "zahl": null,
+      "zahl": {
+        "wert": "23",
+        "label": "grosse Wildtierarten, deren Bestände ReWild Arabia wiederherstellen will"
+      },
       "quellen": [
         {
-          "name": "Wikipedia",
-          "titel": "Krähen",
-          "link": "https://de.wikipedia.org/w/index.php?search=Kr%C3%A4hen"
+          "name": "Good News Network",
+          "titel": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+          "link": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/"
         }
       ],
-      "bestaetigt": 0,
+      "bestaetigt": 1,
       "feed_fehler": {}
     },
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Hächler fährt in Bormio aufs Podest",
-      "kurz": "Raphael Haaser gewinnt den Super-G in Bormio. Dahinter stehen drei Schweizer auf dem Podest: Stefan Rogentin wird Zweiter, Lenz Hächler und Marco Odermatt teilen sich Platz drei.",
+      "titel": "Beau Greaves schreibt Darts-Geschichte",
+      "kurz": "Die 22-jährige Engländerin Beau Greaves ist als erste Frau in den Achtelfinal der Darts-WM der PDC eingezogen. Sie wirft so gut, dass sie auf der Frauen-Tour nicht mehr starten darf.",
       "punkte": [
-        "Der 23-jährige Zuger Lenz Hächler fährt zum ersten Mal auf ein Weltcup-Podest.",
-        "Er schreibt dazu: «Ein Traum wird wahr».",
-        "Seine Startnummer wäscht er danach in der Badewanne."
+        "Greaves warf mit elf Jahren zum ersten Mal im Pub Pfeile. Damals verstummten die Anwesenden.",
+        "Laut BBC inspiriert sie mit ihrem Lauf junge Mädchen und Buben.",
+        "Die BBC schreibt, es scheine sich etwas zu drehen."
       ],
-      "einordnung": "Für Schweizer Fans war es ein guter Tag im Speed-Zirkus: Das Team stellt drei Podestplätze. Mit Hächler taucht zudem ein junger Name ganz vorne auf.",
+      "einordnung": "",
       "zahl": {
-        "wert": "drei",
-        "label": "Schweizer auf dem Podest im Super-G von Bormio"
+        "wert": "22",
+        "label": "Jahre alt ist Beau Greaves"
       },
       "quellen": [
         {
           "name": "NZZ",
-          "titel": "Super-G in Bormio: Der Zuger Lenz Hächler fährt erstmals aufs Weltcup-Podest",
-          "link": "https://www.nzz.ch/sport/super-g-in-bormio-lenz-haechler-faehrt-erstmals-aufs-weltcup-podest-ld.10103737"
+          "titel": "Als erste Frau im WM-Achtelfinal: Die Engländerin Beau Greaves mischt die männerlastige Darts-Szene auf",
+          "link": "https://www.nzz.ch/sport/weitere-sportarten/darts-wm-die-britin-beau-graves-kam-so-weit-wie-keine-frau-vor-ihr-ld.10104465"
         },
         {
-          "name": "Tages-Anzeiger",
-          "titel": "Nach seinem Coup: «Ein Traum wird wahr», schreibt Lenz Hächler und wäscht seine Startnummer in der Badewanne",
-          "link": "https://www.tagesanzeiger.ch/lenz-haechler-platz-3-im-super-g-von-bormio-mit-odermatt-680234908209"
-        },
-        {
-          "name": "SRF",
-          "titel": "Super-G in Bormio – Haaser feiert den Sieg – aber drei Schweizer sind auf dem Podest",
-          "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/super-g-in-bormio-haaser-feiert-den-sieg-aber-drei-schweizer-sind-auf-dem-podest"
+          "name": "BBC",
+          "titel": "'It seems to be turning' - trailblazer Greaves inspiring both boys and girls",
+          "link": "https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "bestaetigt": 3,
+      "bestaetigt": 2,
       "feed_fehler": {}
     }
   ]

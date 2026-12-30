@@ -197,12 +197,39 @@
  },
  {
   "tag": "2026-12-30",
-  "thema": "sport",
-  "titel": "Hächler fährt in Bormio aufs Podest",
+  "thema": "wirtschaft_ch",
+  "titel": "Cyberangriff auf Mobiliar: 700'000 Kunden betroffen",
   "links": [
-   "https://www.nzz.ch/sport/super-g-in-bormio-lenz-haechler-faehrt-erstmals-aufs-weltcup-podest-ld.10103737",
-   "https://www.tagesanzeiger.ch/lenz-haechler-platz-3-im-super-g-von-bormio-mit-odermatt-680234908209",
-   "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/super-g-in-bormio-haaser-feiert-den-sieg-aber-drei-schweizer-sind-auf-dem-podest"
+   "https://www.cash.ch/news/top-news/mobiliar-knapp-700000-kunden-von-cyberattacke-betroffen-995538",
+   "https://www.tagesanzeiger.ch/30-dezember-2026-das-wichtigste-des-tages-888687757652"
+  ]
+ },
+ {
+  "tag": "2026-12-30",
+  "thema": "wirtschaft_global",
+  "titel": "Kering-Chef entschuldigt sich für Kundenaussagen",
+  "links": [
+   "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+   "https://www.spiegel.de/wirtschaft/luca-de-meo-gucci-konzernchef-zieht-ueber-seine-besten-kunden-her-a-bbacbf14-7315-4498-bcdb-92969fabb47a#ref=rss",
+   "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/gucci-kering-aktie-faellt-nach-abfaelligen-aeusserungen-des-konzernchefs/100281062.html",
+   "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1"
+  ]
+ },
+ {
+  "tag": "2026-12-30",
+  "thema": "tierwelt",
+  "titel": "Karakale kehren in Saudi-Arabiens Wüste zurück",
+  "links": [
+   "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/"
+  ]
+ },
+ {
+  "tag": "2026-12-30",
+  "thema": "sport",
+  "titel": "Beau Greaves schreibt Darts-Geschichte",
+  "links": [
+   "https://www.nzz.ch/sport/weitere-sportarten/darts-wm-die-britin-beau-graves-kam-so-weit-wie-keine-frau-vor-ihr-ld.10104465",
+   "https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo?at_medium=RSS&at_campaign=rss"
   ]
  }
 ]
