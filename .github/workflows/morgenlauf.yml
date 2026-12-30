@@ -30,7 +30,7 @@ jobs:
         id: frisch
         run: |
           if [ "${{ github.event_name }}" = "schedule" ] && [ -f web/data/themen.json ] && \
-             grep -q "\"stand\": \"$(date -u +%F)T0[4-9]" web/data/themen.json; then
+             grep -Eq "\"stand\": \"$(date -u +%F)T(0[3-9]|1[0-9]|2[0-3])" web/data/themen.json; then
             echo "skip=true" >> "$GITHUB_OUTPUT"; echo "Heute schon gelaufen."
           fi
       - name: Verkehr holen

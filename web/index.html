@@ -77,48 +77,30 @@
   .quelle small { display: block; margin-top: 3px; font: 400 15px/1.4 var(--serif); color: var(--text); }
   .quelle:hover b { color: var(--akzent); }
 
-  /* Wetter Buttikon, live von Open-Meteo (gratis, ohne Key) */
-  const ICON = {
-    sonne: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
-    wolke: '<path d="M7 18h10a4 4 0 0 0 0-8 6 6 0 0 0-11.6 1.5A3.3 3.3 0 0 0 7 18z"/>',
-    regen: '<path d="M7 15h10a4 4 0 0 0 0-8 6 6 0 0 0-11.6 1.5A3.3 3.3 0 0 0 7 15z"/><path d="M9 18l-1 3M13 18l-1 3M17 18l-1 3"/>',
-    schnee: '<path d="M7 15h10a4 4 0 0 0 0-8 6 6 0 0 0-11.6 1.5A3.3 3.3 0 0 0 7 15z"/><path d="M9 19h.01M13 20h.01M17 19h.01M11 22h.01M15 22h.01"/>',
-    nebel: '<path d="M4 9h16M3 13h18M5 17h14"/>',
-    gewitter: '<path d="M7 14h10a4 4 0 0 0 0-8 6 6 0 0 0-11.6 1.5A3.3 3.3 0 0 0 7 14z"/><path d="M12 15l-2 4h3l-2 4"/>',
-  };
-  function wmo(c) {
-    if (c === 0) return ["sonne", "Klar"];
-    if (c <= 2) return ["sonne", "Leicht bewölkt"];
-    if (c === 3) return ["wolke", "Bedeckt"];
-    if (c === 45 || c === 48) return ["nebel", "Nebel"];
-    if (c >= 51 && c <= 57) return ["regen", "Nieselregen"];
-    if ((c >= 61 && c <= 67) || (c >= 80 && c <= 82)) return ["regen", "Regen"];
-    if ((c >= 71 && c <= 77) || c === 85 || c === 86) return ["schnee", "Schnee"];
-    if (c >= 95) return ["gewitter", "Gewitter"];
-    return ["wolke", "Bewölkt"];
-  }
-  fetch("https://api.open-meteo.com/v1/forecast?latitude=47.19&longitude=8.98" +
-        "&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code" +
-        "&timezone=Europe%2FZurich&forecast_days=1")
-    .then(r => r.json()).then(w => {
-      const [ic, txt] = wmo(w.current.weather_code);
-      const box = document.getElementById("wetter");
-      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-      svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("aria-hidden", "true"); svg.innerHTML = ICON[ic];
-      const regen = w.daily.precipitation_probability_max[0];
-      box.append(svg, el("span", "temp", Math.round(w.current.temperature_2m) + "°"), el("span", "", txt),
-        el("span", "sep", "|"),
-        el("span", "", `${Math.round(w.daily.temperature_2m_min[0])}° bis ${Math.round(w.daily.temperature_2m_max[0])}°` +
-          (regen != null ? `, Regen ${regen}%` : "")));
-      box.setAttribute("aria-label", `Wetter Buttikon: ${Math.round(w.current.temperature_2m)} Grad, ${txt}`);
-    }).catch(() => {});
-
-  /* Verkehr */
-  .item { padding: 14px 0; border-top: 1px solid var(--linie); }
+  /* Unterwegs */
+  .weg { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 64px; padding: 12px 0;
+         border-top: 1px solid var(--linie); text-decoration: none; color: var(--tinte); }
+  .wege { margin-top: 16px; }
+  .weg svg { width: 24px; height: 24px; flex: none; stroke: var(--akzent); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .weg b { display: block; font: 400 20px/1.2 var(--serif-display); }
+  .weg small { display: block; margin-top: 3px; font: 500 12px/1.3 var(--sans); color: var(--leise); }
+  .weg .ziel { margin-left: auto; text-align: right; font: 600 11px/1.2 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--akzent); }
+  .neubau { margin-top: 8px; padding-top: 16px; border-top: 2px solid var(--akzent); }
+  .neubau .lbl { font: 600 11px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--akzent); }
+  .item { padding: 12px 0; }
+  .item + .item { border-top: 1px solid var(--linie); }
   .item b { display: block; font: 400 18px/1.3 var(--serif-display); }
   .item p { margin: 4px 0 0; font: 400 15px/1.45 var(--serif); color: var(--text); }
-  .item small { display: block; margin-top: 6px; font: 500 11px/1.3 var(--sans); letter-spacing: .04em; color: var(--leise); }
-  .neu { display: inline-block; margin-bottom: 6px; font: 600 10px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--akzent); }
+  form label { display: block; margin-bottom: 14px; font: 600 12px/1.3 var(--sans); color: var(--text); }
+  form input { display: block; width: 100%; margin-top: 6px; padding: 11px 12px; border: 1px solid var(--leise); border-radius: 0;
+               background: var(--papier-hell); color: var(--tinte); font: 400 16px/1.3 var(--sans); }
+  form fieldset { margin: 0 0 8px; padding: 0; border: 0; }
+  form legend { margin-bottom: 10px; padding: 0; font: 400 20px/1.2 var(--serif-display); }
+  form .hinweis { margin: 0 0 16px; font: 400 13px/1.45 var(--sans); color: var(--leise); }
+  form .fehler { margin: 0 0 12px; font: 600 13px/1.4 var(--sans); color: var(--akzent); }
+  .sichern { width: 100%; padding: 14px; border: 0; background: var(--akzent); color: var(--papier-hell); cursor: pointer;
+             font: 600 13px/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; }
+  :focus-visible { outline: 2px solid var(--akzent); outline-offset: 2px; }
 
   .ende { margin: 36px 0 0; text-align: center; font: italic 16px/1.5 var(--serif); color: var(--leise); }
   .ende::before { content: "❧"; display: block; margin-bottom: 10px; font-style: normal; color: var(--akzent); }
@@ -139,12 +121,32 @@
   <article class="meldung leer" id="t-tierwelt" data-rubrik="Tierwelt"><div class="rubrik">Tierwelt</div><h2>Noch keine Meldung</h2></article>
   <article class="meldung leer" id="t-sport" data-rubrik="Sport"><div class="rubrik">Sport</div><h2>Noch keine Meldung</h2></article>
 
-  <article class="meldung" id="verkehr">
-    <div class="rubrik"><span>Verkehr · Buttikon – Zürich</span><span class="neben" id="v-stand"></span></div>
-    <h2 id="v-titel">Lade Verkehr …</h2>
-    <p class="dek" id="v-text"></p>
-    <div class="zeile"><span class="quellen" id="v-quellen">ASTRA · Kanton Zürich</span><button class="mehr" id="v-mehr" type="button" aria-expanded="false">Alle Meldungen</button></div>
-    <div class="detail" id="v-liste"></div>
+  <article class="meldung" id="unterwegs">
+    <div class="rubrik"><span>Unterwegs</span></div>
+    <h2 id="u-titel">Wie geht's heute los?</h2>
+    <p class="dek" id="u-text"></p>
+    <div class="wege" id="wege"></div>
+    <div class="neubau" id="neubau" hidden><span class="lbl">Neue grosse Baustellen</span><div id="neubau-liste"></div></div>
+    <div class="zeile"><span class="quellen" id="u-quelle"></span><button class="mehr" id="u-btn" type="button" aria-expanded="false">Einrichten</button></div>
+    <div class="detail" id="u-form">
+      <form id="wege-form" novalidate>
+        <p class="hinweis">Bleibt nur auf diesem Handy gespeichert. Autofahrten starten immer dort, wo Du gerade bist.</p>
+        <fieldset><legend>Auto</legend>
+          <label>Ziel (Adresse)<input name="ziel" autocomplete="off"></label>
+          <label>Name Route A<input name="aName" placeholder="z.B. Autobahn" autocomplete="off"></label>
+          <label>Route A führt über<input name="aVia" placeholder="Ort, mehrere mit ; trennen" autocomplete="off"></label>
+          <label>Name Route B<input name="bName" placeholder="z.B. Seestrasse" autocomplete="off"></label>
+          <label>Route B führt über<input name="bVia" placeholder="Ort, mehrere mit ; trennen" autocomplete="off"></label>
+        </fieldset>
+        <fieldset><legend>Bahn und Bus</legend>
+          <label>Name<input name="oName" placeholder="z.B. Zur Arbeit" autocomplete="off"></label>
+          <label>Von (Haltestelle)<input name="oVon" autocomplete="off"></label>
+          <label>Nach (Haltestelle)<input name="oNach" autocomplete="off"></label>
+        </fieldset>
+        <p class="fehler" id="u-fehler" role="alert" hidden></p>
+        <button class="sichern" type="submit">Speichern</button>
+      </form>
+    </div>
   </article>
 
   <p class="ende">Das war's für heute.<br>Morgen früh gibt's die nächsten fünf.</p>
@@ -152,7 +154,7 @@
 <script>
   const fmt = new Intl.DateTimeFormat("de-CH", { weekday: "long", day: "numeric", month: "long" });
   document.getElementById("datum").textContent = fmt.format(new Date());
-  const d = (s) => s ? new Date(s).toLocaleDateString("de-CH", { day: "numeric", month: "short" }) : "";
+  const d = (s) => s ? new Date(s).toLocaleDateString("de-CH", { day: "numeric", month: "short", year: "numeric" }) : "";
   const zeit = (s) => new Date(s).toLocaleTimeString("de-CH", { hour: "2-digit", minute: "2-digit" });
 
   function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
@@ -201,33 +203,95 @@
       box.setAttribute("aria-label", `Wetter Buttikon: ${Math.round(w.current.temperature_2m)} Grad, ${txt}`);
     }).catch(() => {});
 
-  /* Verkehr */
+  /* Unterwegs: Knoepfe zu Google Maps und SBB. Adressen liegen nur im Speicher dieses Handys. */
+  const AUTO = '<path d="M4 16v-3l2-5a2 2 0 0 1 2-1h8a2 2 0 0 1 2 1l2 5v3zM4 13h16M6 16v2M18 16v2"/>';
+  const BAHN = '<rect x="6" y="3" width="12" height="14" rx="3"/><path d="M6 11h12M9 14h.01M15 14h.01M8 21l2-4M16 21l-2-4"/>';
+  const wegeForm = document.getElementById("wege-form"), uBtn = document.getElementById("u-btn"), uForm = document.getElementById("u-form");
+  let wege = {};
+  try { wege = JSON.parse(localStorage.getItem("wege") || "{}"); } catch (e) {}
+
+  const teile = (s) => (s || "").split(";").map(x => x.trim()).filter(Boolean).slice(0, 3);
+  function mapsLink(ziel, via) {
+    let u = "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=" + encodeURIComponent(ziel);
+    if (teile(via).length) u += "&waypoints=" + encodeURIComponent(teile(via).join("|"));
+    return u;
+  }
+  function sbbLink(von, nach) {
+    const stop = (h) => ({ value: String(h.id), type: "ID", label: h.name });
+    return "https://www.sbb.ch/de?stops=" + encodeURIComponent(JSON.stringify([stop(von), stop(nach)]));
+  }
+  function weg(icon, name, info, ziel, href) {
+    const a = el("a", "weg"); a.href = href; a.target = "_blank"; a.rel = "noopener";
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("aria-hidden", "true"); svg.innerHTML = icon;
+    const t = el("span"); t.append(el("b", "", name), el("small", "", info));
+    a.append(svg, t, el("span", "ziel", ziel));
+    return a;
+  }
+  function wegeZeigen() {
+    const box = document.getElementById("wege"); box.replaceChildren();
+    const via = (s) => teile(s).length ? "über " + teile(s).join(", ") : "schnellste Route";
+    if (wege.ziel) {
+      box.append(weg(AUTO, wege.aName || "Route A", via(wege.aVia), "Maps", mapsLink(wege.ziel, wege.aVia)));
+      if (wege.bName || wege.bVia) box.append(weg(AUTO, wege.bName || "Route B", via(wege.bVia), "Maps", mapsLink(wege.ziel, wege.bVia)));
+    }
+    if (wege.von && wege.nach) box.append(weg(BAHN, wege.oName || "Mit dem ÖV", wege.von.name + " – " + wege.nach.name, "SBB", sbbLink(wege.von, wege.nach)));
+    const da = box.children.length > 0;
+    document.getElementById("u-text").textContent = da ? "Antippen, und Du siehst Fahrzeit, Stau und Verspätungen."
+      : "Einmal Ziel und Haltestellen eintragen, dann hast Du hier Deine Wege.";
+    uBtn.textContent = da ? "Ändern" : "Einrichten";
+  }
+  function formZeigen(auf) {
+    uForm.classList.toggle("offen", auf); uBtn.setAttribute("aria-expanded", String(auf));
+    if (!auf) return wegeZeigen();
+    uBtn.textContent = "Schliessen";
+    for (const f of wegeForm.querySelectorAll("input"))
+      f.value = f.name === "oVon" ? (wege.von || {}).name || "" : f.name === "oNach" ? (wege.nach || {}).name || "" : wege[f.name] || "";
+  }
+  uBtn.addEventListener("click", () => formZeigen(!uForm.classList.contains("offen")));
+
+  /* Haltestelle zu SBB-Nummer aufloesen (transport.opendata.ch, gratis, ohne Key) */
+  async function haltestelle(text, alt) {
+    if (!text) return null;
+    if (alt && alt.name === text) return alt;
+    const r = await fetch("https://transport.opendata.ch/v1/locations?type=station&query=" + encodeURIComponent(text));
+    if (!r.ok) throw new Error("Die Haltestellen-Suche antwortet gerade nicht. Versuch es später nochmals.");
+    const s = (await r.json()).stations.find(x => x.id);
+    if (!s) throw new Error(`Haltestelle «${text}» nicht gefunden.`);
+    return { id: s.id, name: s.name };
+  }
+  wegeForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const fehler = document.getElementById("u-fehler"), f = Object.fromEntries(new FormData(wegeForm));
+    for (const k in f) f[k] = f[k].trim();
+    fehler.hidden = true;
+    try {
+      const [von, nach] = await Promise.all([haltestelle(f.oVon, wege.von), haltestelle(f.oNach, wege.nach)]);
+      if (!von !== !nach) throw new Error("Für die Bahn braucht es Von und Nach.");
+      wege = { ziel: f.ziel, aName: f.aName, aVia: f.aVia, bName: f.bName, bVia: f.bVia, oName: f.oName, von, nach };
+      localStorage.setItem("wege", JSON.stringify(wege));
+      formZeigen(false);
+    } catch (err) {
+      fehler.textContent = err instanceof TypeError ? "Keine Verbindung zur Haltestellen-Suche." : err.message;
+      fehler.hidden = false;
+    }
+  });
+  wegeZeigen();
+
+  /* Neue grosse Baustellen: nur sichtbar, wenn es welche gibt */
   fetch("data/verkehr.json", { cache: "no-store" }).then(r => r.json()).then(v => {
-    const z = v.zaehler, aktiv = v.meldungen.filter(m => !m.neu);
-    document.getElementById("v-stand").textContent = "Stand " + zeit(v.stand);
-    document.getElementById("v-titel").textContent =
-      (z.staus ? (z.staus === 1 ? "Achtung, ein Stau. " : `Achtung, ${z.staus} Staus. `) : "") +
-      (aktiv.length === 0 ? "Freie Fahrt" :
-       aktiv.length === 1 ? "Eine Baustelle auf der Strecke" : aktiv.length + " Baustellen auf der Strecke");
-    document.getElementById("v-text").textContent = aktiv.slice(0, 2).map(m => m.ort).join(", ") +
-      (z.neu ? `. ${z.neu} neu in den nächsten Tagen.` : "");
-    const liste = document.getElementById("v-liste");
-    v.meldungen.forEach(m => {
+    const neu = v.meldungen.filter(m => "gesperrt" in m);
+    if (!neu.length) return;
+    const liste = document.getElementById("neubau-liste");
+    neu.forEach(m => {
       const it = el("div", "item");
-      if (m.neu) it.append(el("span", "neu", "Ab " + d(m.von)));
-      it.append(el("b", "", m.ort || "Ohne Ortsangabe"));
-      if (m.was) it.append(el("p", "", m.was));
-      if (m.verkehr) it.append(el("p", "", m.verkehr));
-      it.append(el("small", "", [m.bis ? "bis " + d(m.bis) : "", m.quelle].filter(Boolean).join(" · ")));
+      it.append(el("b", "", m.ort), el("p", "", [m.was, m.verkehr].filter(Boolean).join(", ")),
+        el("p", "", "Ab " + d(m.von) + (m.bis ? " bis " + d(m.bis) : "")));
       liste.append(it);
     });
-    const aus = Object.entries(v.quellen).filter(([, q]) => q.ok === false).map(([k]) => k.toUpperCase());
-    if (aus.length) document.getElementById("v-quellen").textContent += " (ausgefallen: " + aus.join(", ") + ")";
-  }).catch(() => {
-    document.getElementById("v-titel").textContent = "Heute keine Verkehrsdaten";
-    document.getElementById("v-text").textContent = "Der Morgenlauf hat nichts geliefert.";
-  });
-  aufklappen(document.getElementById("v-mehr"), document.getElementById("v-liste"), "Alle Meldungen", "Weniger");
+    document.getElementById("neubau").hidden = false;
+    document.getElementById("u-quelle").textContent = "ASTRA / Viasuisse";
+  }).catch(() => {});
 
   /* Themen */
   function meldung(t) {
@@ -248,7 +312,7 @@
     if (t.punkte && t.punkte.length) { const ul = el("ul"); t.punkte.forEach(p => ul.append(el("li", "", p))); det.append(ul); }
     if (t.einordnung) { const e = el("div", "einord"); e.append(el("span", "lbl", "Was heisst das?"), el("p", "", t.einordnung)); det.append(e); }
     det.append(el("span", "check", t.fakt ? "Heute keine passende gute Meldung, darum ein Fakt"
-      : (t.bestaetigt >= 2 ? `Von ${t.bestaetigt} Quellen bestätigt` : "Nur 1 Quelle")));
+      : (t.bestaetigt >= 2 ? `Von ${t.bestaetigt} Quellen bestätigt` : "Aus einer Quelle")));
     t.quellen.forEach(q => {
       if (!/^https?:\/\//.test(q.link)) return;
       const a = el("a", "quelle"); a.href = q.link; a.target = "_blank"; a.rel = "noopener";

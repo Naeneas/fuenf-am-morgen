@@ -24,7 +24,8 @@ UA = {"User-Agent": "Mozilla/5.0 (fuenf-am-morgen; privat)"}
 
 MODELL_AUSWAHL = "claude-haiku-5-5"
 MODELL_TEXT = "claude-sonnet-5-5"
-MAX_KANDIDATEN = 60
+MAX_KANDIDATEN = 80
+VERLAUF_TAGE = 7  # so lange kommt dieselbe Geschichte nicht nochmals
 
 THEMEN = {
     "wirtschaft_ch": {
@@ -36,12 +37,16 @@ THEMEN = {
             "SRF Schweiz": "https://www.srf.ch/news/bnf/rss/1890",
             "NZZ Schweiz": "https://www.nzz.ch/schweiz.rss",
             "Tages-Anzeiger": "https://www.tagesanzeiger.ch/rss.html",
+            "Tages-Anzeiger Wirtschaft": "https://partner-feeds.publishing.tamedia.ch/rss/tagesanzeiger/wirtschaft",
+            "cash": "https://www.cash.ch/feeds/latest/news",
+            "Blick": "https://www.blick.ch/wirtschaft/rss.xml",
         },
         "auswahl": (
             "Thema: Wirtschaft Schweiz. Wähle die Meldung, die für einen Haushalt in der "
             "Schweiz am relevantesten ist (Konjunktur, Arbeitsmarkt, Preise, Zinsen, Franken, "
             "grosse Schweizer Firmen, Handel). Negative Meldungen sind erlaubt, aber keine "
-            "Skandal- oder Boulevardgeschichten. Keine Politik ohne klaren Wirtschaftsbezug."
+            "Skandal- oder Boulevardgeschichten, kein Börsen-Tagesrauschen. Keine Politik ohne klaren "
+            "Wirtschaftsbezug. Die Meldung muss direkt die Schweiz betreffen, reine Weltwirtschaft gehört NICHT hierher."
         ),
         "ton": "sachlich, auch bei schlechten Nachrichten ruhig und ohne Drama",
     },
@@ -68,10 +73,13 @@ THEMEN = {
         "stunden": 96,
         "positiv": True,
         "fakten": "tiere",
+        "min_quellen": 1,  # bei Tieren reicht eine gute Quelle
         "feeds": {
             "Mongabay": "https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&topic=wildlife",
             "BBC": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
             "Spiegel": "https://www.spiegel.de/wissenschaft/index.rss",
+            "Good News Network": "https://www.goodnewsnetwork.org/category/news/animals/feed/",
+            "Phys.org": "https://phys.org/rss-feed/biology-news/plants-animals/",
         },
         "auswahl": (
             "Thema: Tierwelt. Wähle eine POSITIVE oder faszinierende Meldung über Tiere: "
@@ -102,7 +110,8 @@ THEMEN = {
 }
 
 # Teil-Feeds desselben Mediums zaehlen als EINE Quelle
-QUELLE_NAME = {"SRF Schweiz": "SRF", "SRF Sport": "SRF", "NZZ Schweiz": "NZZ", "BBC Sport": "BBC"}
+QUELLE_NAME = {"SRF Schweiz": "SRF", "SRF Sport": "SRF", "NZZ Schweiz": "NZZ",
+                "Tages-Anzeiger Wirtschaft": "Tages-Anzeiger", "BBC Sport": "BBC"}
 
 SCHREIBSTIL = (
     "Schreib auf Deutsch in Schweizer Rechtschreibung (ss statt ß), locker aber nicht flapsig, "
@@ -189,14 +198,16 @@ class Claude:
         u = res.get("usage", {})
         self.verbrauch.append({"modell": modell, "in": u.get("input_tokens", 0), "out": u.get("output_tokens", 0)})
         text = "".join(b.get("text", "") for b in res.get("content", []) if b.get("type") == "text")
-        m = re.search(r"\{.*\}", text, re.S)
-        if not m:
+        start = text.find("{")
+        if start < 0:
             typen = [b.get("type") for b in res.get("content", [])]
             raise ValueError(f"Keine JSON-Antwort (stop={res.get('stop_reason')}, blocks={typen}): {text[:200]}")
-        return json.loads(m.group(0))
+        # nur das erste JSON-Objekt lesen, Text danach ignorieren
+        return json.JSONDecoder().raw_decode(text[start:])[0]
 
 
-def thema_bauen(claude, tid, cfg, jetzt):
+def thema_bauen(claude, tid, cfg, jetzt, schon=()):
+    """schon: Meldungen der letzten Tage und die heutigen anderer Themen."""
     seit = jetzt - timedelta(hours=cfg.get("stunden", 30))
     kandidaten, fehler = [], {}
     for quelle, url in cfg["feeds"].items():
@@ -206,7 +217,7 @@ def thema_bauen(claude, tid, cfg, jetzt):
             fehler[quelle] = str(e)[:150]
 
     # doppelte Links/Titel raus, ohne KI
-    seen, uniq = set(), []
+    seen, uniq = {l.split("?")[0] for s in schon for l in s["links"]}, []
     for k in kandidaten:
         key = k["link"].split("?")[0]
         if key not in seen and k["titel"].lower() not in seen:
@@ -227,18 +238,22 @@ def thema_bauen(claude, tid, cfg, jetzt):
             return fakt(tid, cfg, jetzt)
         raise RuntimeError(f"keine Artikel gefunden {fehler}")
 
+    hatten_wir = "".join(f"- {s['titel']}\n" for s in schon)
+    if hatten_wir:
+        hatten_wir = ("Diese Geschichten hatten wir schon. Nimm sie NICHT nochmals, auch nicht aus "
+                      f"einem anderen Blickwinkel:\n{hatten_wir}\n")
     liste = "\n".join(f"[{i}] {k['quelle']} | {k['titel']} | {k['teaser'][:200]}" for i, k in enumerate(kandidaten))
     wahl = claude.ask(
         MODELL_AUSWAHL,
         "Du bist eine sorgfältige Nachrichtenredaktion für eine ruhige Morgen-App mit genau einer Meldung pro Thema.",
-        f"{cfg['auswahl']}\n\n"
+        f"{cfg['auswahl']}\n\n{hatten_wir}"
         "Bilde Gruppen von Artikeln, die über GENAU dasselbe Ereignis berichten (nicht nur dasselbe Thema). "
         "Gib die bis zu 6 besten Gruppen zurück, die die Bedingungen erfüllen, sortiert nach Relevanz, die beste zuerst. "
         "Eine Gruppe darf auch nur einen Artikel haben.\n\n"
         f"Artikel:\n{liste}\n\n"
         'Antworte nur mit JSON: {"gruppen": [[4, 9, 12], [2], [7, 15]]}'
         + (' Wenn KEIN Artikel passt: {"gruppen": []}' if cfg.get("positiv") else ""),
-        max_tokens=1500,
+        max_tokens=5000,
     )
     gruppen = []
     for g in wahl.get("gruppen", []):
@@ -251,8 +266,8 @@ def thema_bauen(claude, tid, cfg, jetzt):
         if eindeutig:
             gruppen.append(eindeutig)
 
-    # Regel: mindestens zwei unabhaengige Medien
-    bestaetigt = [g for g in gruppen if len(g) >= 2]
+    # Regel: mindestens zwei unabhaengige Medien (Tierwelt: eins reicht)
+    bestaetigt = [g for g in gruppen if len(g) >= cfg.get("min_quellen", 2)]
     if not bestaetigt:
         if cfg.get("fakten"):
             return fakt(tid, cfg, jetzt)
@@ -295,7 +310,7 @@ def zusammenfassen(claude, tid, cfg, artikel, fehler):
         '"gleiches_ereignis": true}\n'
         '"gleiches_ereignis": false, wenn die Artikel NICHT über dasselbe konkrete Ereignis berichten.\n'
         'Bei "zahl" nur eine Kennzahl, die wörtlich in den Texten steht, sonst beide Felder leer.',
-        max_tokens=3000,
+        max_tokens=5000,
     )
     if m.get("gleiches_ereignis") is False:
         return None
@@ -326,6 +341,15 @@ def fakt(tid, cfg, jetzt):
     }
 
 
+def verlauf_laden(heute):
+    """Meldungen der letzten Tage. Heutige zaehlen nicht, damit ein zweiter Lauf
+    am selben Tag dieselbe Meldung wieder bringen darf."""
+    p = DATA / "verlauf.json"
+    alle = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+    ab = (heute - timedelta(days=VERLAUF_TAGE)).isoformat()
+    return [v for v in alle if ab <= v["tag"] < heute.isoformat()]
+
+
 def main():
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key:
@@ -334,9 +358,15 @@ def main():
     jetzt = datetime.now(timezone.utc)
     claude = Claude(key)
     themen, protokoll = [], {}
+    heute = jetzt.date()
+    verlauf = verlauf_laden(heute)
     for tid, cfg in THEMEN.items():
         try:
-            themen.append(thema_bauen(claude, tid, cfg, jetzt))
+            t = thema_bauen(claude, tid, cfg, jetzt, verlauf)
+            themen.append(t)
+            if not t.get("leer") and not t.get("fakt"):
+                verlauf.append({"tag": heute.isoformat(), "thema": tid, "titel": t["titel"],
+                                "links": [q["link"] for q in t["quellen"]]})
             protokoll[tid] = "ok"
         except Exception as e:
             protokoll[tid] = f"fehler: {str(e)[:200]}"
@@ -345,6 +375,8 @@ def main():
         (DATA / "themen.json").write_text(json.dumps(
             {"stand": jetzt.isoformat(timespec="minutes"), "themen": themen},
             ensure_ascii=False, indent=2), encoding="utf-8")
+
+    (DATA / "verlauf.json").write_text(json.dumps(verlauf, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # Token-Protokoll: ein Eintrag pro Lauf, letzte 60 Laeufe behalten
     log_path = DATA / "tokens.json"

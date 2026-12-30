@@ -1,52 +1,25 @@
-"""Verkehr fuer die Strecke Buttikon - Lachen - A3 - Zuerich.
+"""Neue grosse Baustellen auf Schweizer Nationalstrassen.
 
-Holt Baustellen von offiziellen Quellen und schreibt web/data/verkehr.json.
-Quellen:
-  - Kanton Zuerich: Baustellen Kantonsstrassen (OGD WFS, GeoJSON)
-  - ASTRA (Nationalstrassen): via opentransportdata.swiss, braucht OTD_API_KEY (folgt)
-  - Kanton Schwyz: noch offen (keine bekannte Schnittstelle)
+Holt die Verkehrsmeldungen des ASTRA via opentransportdata.swiss (braucht OTD_API_KEY)
+und schreibt web/data/verkehr.json. Uebrig bleibt nur, was neu UND gross ist.
+Den Stau auf dem Arbeitsweg zeigen die Routen-Knoepfe in der App (Google Maps).
 """
 import json
 import os
 import re
 import sys
-import urllib.parse
 import urllib.request
-from datetime import date, datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / "web" / "data" / "verkehr.json"
-
-# Grober Korridor in LV95 (EPSG:2056): Zuerich bis Buttikon, linkes Seeufer
-BBOX = (2676000, 1218000, 2716000, 1252000)
-
-# Gemeinden auf eurer Strecke (linkes Seeufer + A3). Einfach ergaenzen/streichen.
-STRECKE_GEMEINDEN = [
-    "Zürich", "Kilchberg", "Rüschlikon", "Adliswil", "Thalwil",
-    "Oberrieden", "Horgen", "Wädenswil", "Richterswil",
-]
-
-ZH_WFS = "https://maps.zh.ch/wfs/OGDZHWFS"
 UA = {"User-Agent": "fuenf-am-morgen/0.1 (privat)"}
-VORSCHAU_TAGE = 7
 
-
-def get(url, timeout=30):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
-
-
-def zh_layer_name():
-    """Layername aus GetCapabilities suchen statt fest verdrahten."""
-    caps = get(f"{ZH_WFS}?Service=WFS&Request=GetCapabilities").decode("utf-8", "replace")
-    names = re.findall(r"<(?:wfs:)?Name>([^<]+)</(?:wfs:)?Name>", caps)
-    hits = [n for n in names if "baustell" in n.lower() and "str" in n.lower()]
-    if not hits:
-        hits = [n for n in names if "baustell" in n.lower()]
-    if not hits:
-        raise RuntimeError("Kein Baustellen-Layer im ZH-WFS gefunden")
-    return hits[0]
+# Stellschrauben
+NEU_SEIT_TAGEN = 1      # hat gestern oder heute begonnen ...
+VORSCHAU_TAGE = 7       # ... oder beginnt in den naechsten 7 Tagen
+MIN_KM = 3.0            # ab dieser Laenge gilt eine Baustelle als gross
+MAX_MELDUNGEN = 3
 
 
 def parse_date(s):
@@ -60,48 +33,21 @@ def parse_date(s):
     return None
 
 
-def relevant(beginn, ende, heute):
-    """Laeuft heute oder startet in den naechsten Tagen."""
-    if ende and ende < heute:
+def ist_neu(beginn, ende, heute):
+    if not beginn or (ende and ende < heute):
         return False
-    if beginn and beginn > heute + timedelta(days=VORSCHAU_TAGE):
-        return False
-    return True
+    return heute - timedelta(days=NEU_SEIT_TAGEN) <= beginn <= heute + timedelta(days=VORSCHAU_TAGE)
 
 
-def zh_baustellen(heute):
-    layer = zh_layer_name()
-    params = {
-        "Service": "WFS",
-        "Version": "2.0.0",
-        "Request": "GetFeature",
-        "TypeNames": layer,
-        "outputFormat": "application/json; subtype=geojson",
-        "bbox": ",".join(str(v) for v in BBOX) + ",urn:ogc:def:crs:EPSG::2056",
-    }
-    data = json.loads(get(f"{ZH_WFS}?{urllib.parse.urlencode(params)}"))
-    out = []
-    for f in data.get("features", []):
-        p = {k.lower(): v for k, v in (f.get("properties") or {}).items()}
-        beginn = parse_date(p.get("datum_baubeginn"))
-        ende = parse_date(p.get("datum_bauende"))
-        if not relevant(beginn, ende, heute):
-            continue
-        gemeinden = ",".join(str(p.get(k) or "") for k in ("gemeindename", "weiteregemeinden"))
-        namen = [n.strip().lower() for n in re.split(r"[,;/]", gemeinden) if n.strip()]
-        if not any(n.startswith(g.lower()) for n in namen for g in STRECKE_GEMEINDEN):
-            continue
-        out.append({
-            "typ": "baustelle",
-            "ort": ", ".join(x for x in [p.get("strassenname"), p.get("gemeindename")] if x),
-            "was": p.get("beschreibung") or "",
-            "verkehr": p.get("verkehrsfuehrung") or "",
-            "von": beginn.isoformat() if beginn else None,
-            "bis": ende.isoformat() if ende else None,
-            "neu": bool(beginn and beginn > heute),
-            "quelle": "Kanton Zürich",
-        })
-    return out, layer
+def laenge(was):
+    m = re.search(r"([\d.]+) km", was)
+    return float(m.group(1)) if m else 0.0
+
+
+def ist_gesperrt(text):
+    """Ganze Strasse zu. Ein gesperrter Fahr- oder Pannenstreifen zaehlt nicht."""
+    t = re.sub(r"\w*streifen\s+gesperrt", "", text.lower())
+    return "gesperrt" in t or "vollsperrung" in t
 
 
 ASTRA_URL = "https://api.opentransportdata.swiss/TDP/Soap_Datex2/TrafficSituations/Pull"
@@ -117,30 +63,19 @@ ASTRA_BODY = """<?xml version="1.0" encoding="utf-8"?>
 DX = "{http://datex2.eu/schema/2/2_0}"
 XSI_TYPE = "{http://www.w3.org/2001/XMLSchema-instance}type"
 
-# Orte entlang A3 / Zuerichsee links, Buttikon bis Zuerich. Ergaenzen nach Bedarf.
-ASTRA_ORTE = [
-    "Reichenburg", "Lachen", "Altendorf", "Pfäffikon SZ", "Pfäffikon",
-    "Wollerau", "Richterswil", "Wädenswil", "Horgen", "Thalwil", "Adliswil",
-    "Wollishofen", "Brunau", "Zürich-Süd", "Seedamm",
-]
-ASTRA_TYPEN = {
-    "Roadworks": "baustelle", "ConstructionWorks": "baustelle", "MaintenanceWorks": "baustelle",
-    "RoadOrCarriagewayOrLaneManagement": "sperrung", "ReroutingManagement": "sperrung",
-    "AbnormalTraffic": "stau", "Accident": "unfall",
-}
-
-
 def astra_text(text):
     """'Freigegeben: A3 Zürich -> Chur zwischen Anschluss X und Anschluss Y Sachlage: ... Verkehrsführung: ...'
     -> ('A3 X – Y', 'Baustelle, 1.0 km', 'auf einen Fahrstreifen verengt')"""
     t = re.sub(r"^\w+:\s*", "", text.strip())
+    st = re.search(r"\bA\d+[a-z]?\b", t)
+    strasse = st.group(0) if st else ""
     m = re.search(r"zwischen (.+?) und (.+?)(?= Sachlage:|$)", t)
     strip = lambda x: re.sub(r"^(Anschluss|Autobahndreieck|Autobahnkreuz|Verzweigung|Verzweigung)\s+", "", x.strip())
     if m:
         a, b = strip(strip(m.group(1))), strip(strip(m.group(2)))
-        ort = f"A3 {min(a, b)} – {max(a, b)}"
+        ort = f"{strasse} {min(a, b)} – {max(a, b)}".strip()
     else:
-        ort = "A3"
+        ort = strasse
     sach = re.search(r"Sachlage:\s*(.+?)(?= Verkehrsführung:|$)", t)
     fuehr = re.search(r"Verkehrsführung:\s*(.+)$", t)
     was = sach.group(1).replace("Verkehrsbehinderung ", "").replace("Länge [km]", "").strip(" ,") if sach else t[:200]
@@ -153,7 +88,7 @@ def astra_text(text):
 def astra_meldungen(heute):
     key = os.environ.get("OTD_API_KEY")
     if not key:
-        return [], "übersprungen: OTD_API_KEY fehlt"
+        raise RuntimeError("OTD_API_KEY fehlt")
     import xml.etree.ElementTree as ET
     req = urllib.request.Request(ASTRA_URL, data=ASTRA_BODY.encode("utf-8"), method="POST", headers={
         **UA,
@@ -172,7 +107,7 @@ def astra_meldungen(heute):
     except ET.ParseError as e:
         raise RuntimeError(f"{e}; Antwort beginnt mit {raw[:120]!r}")
 
-    out, total, a3 = [], 0, 0
+    out, total, baustellen, neue = [], 0, 0, 0
     for sit in root.iter(f"{DX}situation"):
         total += 1
         for rec in sit.findall(f"{DX}situationRecord"):
@@ -184,71 +119,49 @@ def astra_meldungen(heute):
                 if v.text and v.text.strip():
                     texte.setdefault(v.get("lang", "xx")[:2], v.text.strip())
             text = texte.get("de") or next(iter(texte.values()), "")
-            if "A3" not in text:
+            if "baustelle" not in text.lower():
                 continue
-            a3 += 1
-            if not any(o.lower() in text.lower() for o in ASTRA_ORTE):
-                continue
+            baustellen += 1
             spec = f"{DX}validity/{DX}validityTimeSpecification/"
             beginn = parse_date(rec.findtext(spec + f"{DX}overallStartTime"))
             ende = parse_date(rec.findtext(spec + f"{DX}overallEndTime"))
-            if not relevant(beginn, ende, heute):
+            if not ist_neu(beginn, ende, heute):
                 continue
-            typ = ASTRA_TYPEN.get(rec.get(XSI_TYPE, "").split(":")[-1], "meldung")
-            if "baustelle" in text.lower():
-                typ = "baustelle"
-            elif "stau" in text.lower():
-                typ = "stau"
+            neue += 1
             ort, was, verkehr = astra_text(text)
+            km = laenge(was)
+            zu = ist_gesperrt(text)
+            if not ort or not (zu or km >= MIN_KM):
+                continue
             out.append({
-                "typ": typ,
-                "ort": ort,
-                "was": was,
-                "verkehr": verkehr,
-                "von": beginn.isoformat() if beginn else None,
-                "bis": ende.isoformat() if ende else None,
-                "neu": bool(beginn and beginn > heute),
+                "ort": ort, "was": was, "verkehr": verkehr, "km": km, "gesperrt": zu,
+                "von": beginn.isoformat(), "bis": ende.isoformat() if ende else None,
                 "quelle": "ASTRA / Viasuisse",
             })
-    # gleiche Abschnitte nur einmal (oft je Richtung/Spur eine Meldung)
+    # gleiche Abschnitte nur einmal (oft je Richtung/Spur eine Meldung), Sperrungen und lange zuerst
+    out.sort(key=lambda m: (not m["gesperrt"], -m["km"]))
     seen, uniq = set(), []
     for m in out:
-        key = (m["ort"], m["typ"])
-        if key not in seen:
-            seen.add(key); uniq.append(m)
-    return uniq, f"{total} Meldungen CH, {a3} auf der A3, {len(uniq)} auf eurer Strecke"
+        if m["ort"] not in seen:
+            seen.add(m["ort"]); uniq.append(m)
+    info = f"{total} Meldungen CH, {baustellen} Baustellen, {neue} neu, {len(uniq)} davon gross"
+    return uniq[:MAX_MELDUNGEN], info
 
 
 def main():
     heute = datetime.now(timezone.utc).astimezone().date()
-    meldungen, protokoll = [], {}
-
-    for name, fn in (("zh", zh_baustellen), ("astra", astra_meldungen)):
-        try:
-            items, info = fn(heute)
-            meldungen += items
-            uebersprungen = info.startswith("übersprungen") or info.startswith("noch nicht")
-            protokoll[name] = {"ok": None if uebersprungen else True, "anzahl": len(items), "info": info}
-        except Exception as e:  # eine Quelle darf ausfallen, der Rest laeuft weiter
-            protokoll[name] = {"ok": False, "fehler": str(e)[:300]}
-
-    meldungen.sort(key=lambda m: (m["neu"], m["von"] or ""))
-    result = {
+    try:
+        meldungen, info = astra_meldungen(heute)
+        quelle = {"ok": True, "info": info}
+    except Exception as e:
+        meldungen, quelle = [], {"ok": False, "fehler": str(e)[:300]}
+    OUT.write_text(json.dumps({
         "stand": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-        "strecke": "Buttikon – Lachen – A3 – Zürich",
-        "zaehler": {
-            "baustellen": sum(1 for m in meldungen if m["typ"] == "baustelle" and not m["neu"]),
-            "sperrungen": sum(1 for m in meldungen if m["typ"] == "sperrung" and not m["neu"]),
-            "staus": sum(1 for m in meldungen if m["typ"] in ("stau", "unfall")),
-            "neu": sum(1 for m in meldungen if m["neu"]),
-        },
         "meldungen": meldungen,
-        "quellen": protokoll,
-    }
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(json.dumps(protokoll, ensure_ascii=False))
-    if not any(v.get("ok") is True for v in protokoll.values()):
+        "quellen": {"astra": quelle},
+    }, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(json.dumps(quelle, ensure_ascii=False))
+    if not quelle["ok"]:
         sys.exit(1)
 
 
