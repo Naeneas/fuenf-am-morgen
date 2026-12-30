@@ -1,22 +1,9 @@
 {
-  "stand": "2026-12-30T11:43+00:00",
+  "stand": "2026-12-30T12:14+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "leer": true,
-      "titel": "Heute nichts doppelt Bestätigtes",
-      "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
-      "punkte": [],
-      "einordnung": "",
-      "zahl": null,
-      "quellen": [],
-      "bestaetigt": 0,
-      "feed_fehler": {}
-    },
-    {
-      "id": "wirtschaft_global",
-      "name": "Wirtschaft global",
       "leer": true,
       "titel": "Heute nichts doppelt Bestätigtes",
       "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
@@ -50,16 +37,16 @@
       "id": "sport",
       "name": "Sport",
       "titel": "Hächler fährt in Bormio aufs Podest",
-      "kurz": "Der Zuger Lenz Hächler wird im Super-G von Bormio Dritter, zum ersten Mal im Weltcup. Den Sieg holt sich der Österreicher Raphael Haaser.",
+      "kurz": "Raphael Haaser gewinnt den Super-G in Bormio. Dahinter stehen drei Schweizer auf dem Podest: Stefan Rogentin wird Zweiter, Lenz Hächler und Marco Odermatt teilen sich Platz drei.",
       "punkte": [
-        "Haaser gewinnt vor Stefan Rogentin. Hächler teilt sich Platz drei mit Marco Odermatt.",
-        "Drei Schweizer stehen auf dem Podest.",
-        "Hächler schreibt «Ein Traum wird wahr» und wäscht seine Startnummer in der Badewanne. Die Champagnerdusche im Zielraum hatte Folgen."
+        "Der 23-jährige Zuger Lenz Hächler fährt zum ersten Mal auf ein Weltcup-Podest.",
+        "Er schreibt dazu: «Ein Traum wird wahr».",
+        "Seine Startnummer wäscht er danach in der Badewanne."
       ],
-      "einordnung": "Das Schweizer Team überzeugt in Bormio mit drei Podestplätzen. Mit dem 23-jährigen Hächler kommt dazu ein junger Fahrer neu in die Weltcup-Spitze.",
+      "einordnung": "Für Schweizer Fans war es ein guter Tag im Speed-Zirkus: Das Team stellt drei Podestplätze. Mit Hächler taucht zudem ein junger Name ganz vorne auf.",
       "zahl": {
-        "wert": "23",
-        "label": "Jahre alt ist Lenz Hächler"
+        "wert": "drei",
+        "label": "Schweizer auf dem Podest im Super-G von Bormio"
       },
       "quellen": [
         {
