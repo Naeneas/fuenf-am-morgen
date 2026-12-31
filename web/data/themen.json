@@ -1,98 +1,85 @@
 {
-  "stand": "2026-12-30T17:58+00:00",
+  "stand": "2026-12-31T12:05+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Cyberangriff auf Mobiliar: 700'000 Kunden betroffen",
-      "kurz": "Bei einem Cyberangriff auf den Versicherer Mobiliar Anfang Dezember sind Daten von rund 700'000 Kunden offengelegt worden. Der Tages-Anzeiger spricht von entwendeten Kundendaten.",
+      "titel": "Parmelin übernimmt Verantwortung für Zollverhandlungen",
+      "kurz": "Bundespräsident Guy Parmelin übernimmt die Verantwortung für die Zollverhandlungen mit den USA. Das tut er nach Kritik der Geschäftsprüfungskommission des Ständerats.",
       "punkte": [
-        "Der Angriff fand Anfang Dezember statt.",
-        "Betroffen sind knapp 700'000 Kunden.",
-        "Welche Daten genau betroffen sind, steht in den Texten nicht."
+        "Auslöser war die Kritik der Geschäftsprüfungskommission des Ständerats.",
+        "Im letzten Interview als Bundespräsident dankt Parmelin Staatssekretärin Helene Budliger und den Unternehmern, die im Zollstreit unterstützt haben.",
+        "Die Polarisierung bereitet ihm Sorgen."
       ],
       "einordnung": "",
-      "zahl": {
-        "wert": "700'000",
-        "label": "Mobiliar-Kunden von der Cyberattacke betroffen"
-      },
+      "zahl": null,
       "quellen": [
         {
           "name": "cash",
-          "titel": "Mobiliar: Knapp 700'000 Kunden von Cyberattacke betroffen",
-          "link": "https://www.cash.ch/news/top-news/mobiliar-knapp-700000-kunden-von-cyberattacke-betroffen-995538"
+          "titel": "Parmelin übernimmt die Verantwortung für die Zollverhandlungen",
+          "link": "https://www.cash.ch/news/top-news/parmelin-ubernimmt-die-verantwortung-fur-die-zollverhandlungen-995623"
         },
         {
-          "name": "Tages-Anzeiger",
-          "titel": "30. Dezember 2026: Das Wichtigste des Tages",
-          "link": "https://www.tagesanzeiger.ch/30-dezember-2026-das-wichtigste-des-tages-888687757652"
+          "name": "NZZ",
+          "titel": "INTERVIEW - Guy Parmelin: «Ich übernehme die Verantwortung für die Zollverhandlungen»",
+          "link": "https://www.nzz.ch/schweiz/guy-parmelin-ich-uebernehme-die-verantwortung-fuer-die-zollverhandlungen-ld.10095687"
         }
       ],
       "bestaetigt": 2,
-      "feed_fehler": {
-        "Blick": "HTTP Error 403: Forbidden"
-      }
+      "feed_fehler": {}
     },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "Kering-Chef entschuldigt sich für Kundenaussagen",
-      "kurz": "Luca de Meo, Chef des Gucci-Mutterkonzerns Kering, hat sich entschuldigt. In einem Video einer internen Versammlung hatte er die besten Kunden der Marke abfällig beschrieben.",
+      "titel": "USA verbieten chinesische Autos auf ihrem Markt",
+      "kurz": "Präsident Trump hat ein Gesetz unterzeichnet, das chinesische Autos vom US-Markt ausschliesst. Laut Handelsblatt gilt das Verbot mindestens bis 2042.",
       "punkte": [
-        "Laut BBC und FT verglich er Grosskunden mit Kühen, die man melkt. Die FT nennt ausserdem die Wörter «Verrückte» für Kunden und «depressiv» für Mitarbeitende.",
-        "Kering erklärte, die Aussagen gäben weder Inhalt noch Geist der Diskussion wieder. De Meo sagte laut FT, es tue ihm wirklich leid.",
-        "Laut Handelsblatt fiel die Kering-Aktie nach den Worten. Der Vorfall erschwere die Trendwende bei der kriselnden Kernmarke Gucci."
+        "Begründet wird der Schritt mit Sorgen um die nationale Sicherheit und um Arbeitsplätze.",
+        "US-Autobauer hatten für das Verbot geworben.",
+        "Peking kritisiert den Schritt scharf."
       ],
       "einordnung": "",
       "zahl": {
-        "wert": "100.000 Euro",
-        "label": "Betrag, den laut Handelsblatt-Titel manche Kunden ausgeben können"
+        "wert": "2042",
+        "label": "Jahr, bis mindestens zu dem das Verbot gelten soll"
       },
       "quellen": [
         {
           "name": "BBC",
-          "titel": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-          "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+          "titel": "Trump signs legislation to ban Chinese cars from US market",
+          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Spiegel",
-          "titel": "Luca de Meo: Gucci-Konzernchef zieht über seine besten Kunden her",
-          "link": "https://www.spiegel.de/wirtschaft/luca-de-meo-gucci-konzernchef-zieht-ueber-seine-besten-kunden-her-a-bbacbf14-7315-4498-bcdb-92969fabb47a#ref=rss"
+          "titel": "Donald Trump unterzeichnet Gesetz zum Verbot chinesischer Autos auf dem US-Markt",
+          "link": "https://www.spiegel.de/wirtschaft/donald-trump-unterzeichnet-gesetz-zum-verbot-chinesischer-autos-auf-dem-us-markt-a-17c24ac1-ec0d-4dc0-9293-4814392fc8db#ref=rss"
         },
         {
           "name": "Handelsblatt",
-          "titel": "Gucci: „Verrückte, die 100.000 Euro ausgeben können“ – Kering-Aktie fällt nach abfälligen Worten des Chefs",
-          "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/gucci-kering-aktie-faellt-nach-abfaelligen-aeusserungen-des-konzernchefs/100281062.html"
-        },
-        {
-          "name": "FT",
-          "titel": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
-          "link": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1"
+          "titel": "Handelsstreit: USA verbieten chinesische Autos bis 2042",
+          "link": "https://www.handelsblatt.com/politik/international/us-handel-usa-verbieten-chinesische-autos-bis-2042/100281245.html"
         }
       ],
-      "bestaetigt": 4,
+      "bestaetigt": 3,
       "feed_fehler": {}
     },
     {
       "id": "tierwelt",
       "name": "Tierwelt",
-      "titel": "Karakale kehren in Saudi-Arabiens Wüste zurück",
-      "kurz": "Zwei Wüstenluchse sind in einem Reservat in Nordwestsaudiarabien wieder ausgewildert worden. Seit den 1990er-Jahren war dort keiner mehr nachgewiesen worden.",
+      "titel": "WWF-Liste: Kakapo erholt sich, Aal gefährdet",
+      "kurz": "Der WWF hat seine Artenliste 2026 mit Gewinnern und Verlierern veröffentlicht. Dem Kakapo geht es besser, beim Aal ist die Lage dramatisch.",
       "punkte": [
-        "Es handelt sich um zwei Arabische Karakale, eine mittelgrosse Wildkatzenart.",
-        "Sie sind das erste Raubtier, das im Programm ReWild Arabia zurückgebracht wird.",
-        "Das Programm will gesunde Bestände von 23 grossen Wildtierarten auf Landschaftsebene wiederherstellen."
+        "Weltweit schwindet die Artenvielfalt rasant, einzelne Arten erholen sich aber.",
+        "Der Kakapo gehört zu den Arten, deren Bestand sich erholt.",
+        "Der Aal ist stark gefährdet, die Lage gilt als dramatisch."
       ],
       "einordnung": "",
-      "zahl": {
-        "wert": "23",
-        "label": "grosse Wildtierarten, deren Bestände ReWild Arabia wiederherstellen will"
-      },
+      "zahl": null,
       "quellen": [
         {
-          "name": "Good News Network",
-          "titel": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
-          "link": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/"
+          "name": "Spiegel",
+          "titel": "WWF-Artenliste zu Gewinnern und Verlierern 2026: Der Kakapo erholt sich. Für den Aal ist die Lage dramatisch",
+          "link": "https://www.spiegel.de/wissenschaft/natur/wwf-artenliste-zu-gewinnern-und-verlierern-2026-der-kakapo-erholt-sich-fuer-den-aal-ist-die-lage-dramatisch-a-61b8355e-a504-47c6-8a91-faa1bfc3bd19#ref=rss"
         }
       ],
       "bestaetigt": 1,
@@ -101,28 +88,28 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Beau Greaves schreibt Darts-Geschichte",
-      "kurz": "Die 22-jährige Engländerin Beau Greaves ist als erste Frau in den Achtelfinal der Darts-WM der PDC eingezogen. Sie wirft so gut, dass sie auf der Frauen-Tour nicht mehr starten darf.",
+      "titel": "Musetti gewinnt Six Kings Slam",
+      "kurz": "Der Italiener Lorenzo Musetti hat in Riad den Six Kings Slam gewonnen und dabei Novak Djokovic besiegt. Das Turnier ist ein Schauturnier mit viel Preisgeld.",
       "punkte": [
-        "Greaves warf mit elf Jahren zum ersten Mal im Pub Pfeile. Damals verstummten die Anwesenden.",
-        "Laut BBC inspiriert sie mit ihrem Lauf junge Mädchen und Buben.",
-        "Die BBC schreibt, es scheine sich etwas zu drehen."
+        "Musetti schlägt den erfahrenen Novak Djokovic und gewinnt das Turnier in Riad.",
+        "Der Six Kings Slam ist ein Schauturnier (Exhibition).",
+        "Preisgeld: laut BBC 5,7 Millionen Pfund, laut SRF sechs Millionen Dollar."
       ],
       "einordnung": "",
       "zahl": {
-        "wert": "22",
-        "label": "Jahre alt ist Beau Greaves"
+        "wert": "5,7 Mio. Pfund",
+        "label": "Preisgeld für Musetti laut BBC"
       },
       "quellen": [
         {
-          "name": "NZZ",
-          "titel": "Als erste Frau im WM-Achtelfinal: Die Engländerin Beau Greaves mischt die männerlastige Darts-Szene auf",
-          "link": "https://www.nzz.ch/sport/weitere-sportarten/darts-wm-die-britin-beau-graves-kam-so-weit-wie-keine-frau-vor-ihr-ld.10104465"
+          "name": "BBC",
+          "titel": "Musetti beats Djokovic for £5.7m Six Kings win",
+          "link": "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "BBC",
-          "titel": "'It seems to be turning' - trailblazer Greaves inspiring both boys and girls",
-          "link": "https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo?at_medium=RSS&at_campaign=rss"
+          "name": "SRF",
+          "titel": "News aus dem Tennis – «Six Kings Slam»: Sechs Millionen Dollar für Lorenzo Musetti",
+          "link": "https://www.srf.ch/sport/tennis/tennis-allgemein/news-aus-dem-tennis-six-kings-slam-sechs-millionen-dollar-fuer-lorenzo-musetti"
         }
       ],
       "bestaetigt": 2,

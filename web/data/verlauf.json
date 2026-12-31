@@ -1,43 +1,5 @@
 [
  {
-  "tag": "2026-12-23",
-  "thema": "sport",
-  "titel": "Rast Zweite im Nachtslalom von Courchevel",
-  "links": [
-   "https://www.nzz.ch/sport/lara-colturi-gewinnt-den-nachtslalom-von-courchevel-die-schweizerin-camille-rast-erreicht-den-zweiten-platz-ld.10099972",
-   "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/frauen-slalom-in-courchevel-rast-bei-colturis-gala-auftritt-zweite-bestresultat-fuer-egloff"
-  ]
- },
- {
-  "tag": "2026-12-23",
-  "thema": "wirtschaft_global",
-  "titel": "Streit um US-Chipkontrollen verschärft sich",
-  "links": [
-   "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-   "https://www.nzz.ch/wirtschaft/die-usa-ueberschreiten-eine-rote-linie-europaeer-empoeren-sich-ueber-amerikanische-chipkontrollen-mit-gegenmassnahmen-will-die-eu-aber-noch-zuwarten-ld.10099713",
-   "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html"
-  ]
- },
- {
-  "tag": "2026-12-23",
-  "thema": "sport",
-  "titel": "Rast wird Zweite im Nachtslalom",
-  "links": [
-   "https://www.nzz.ch/sport/lara-colturi-gewinnt-den-nachtslalom-von-courchevel-die-schweizerin-camille-rast-erreicht-den-zweiten-platz-ld.10099972",
-   "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/frauen-slalom-in-courchevel-rast-bei-colturis-gala-auftritt-zweite-bestresultat-fuer-egloff"
-  ]
- },
- {
-  "tag": "2026-12-23",
-  "thema": "wirtschaft_global",
-  "titel": "Neue US-Chipkontrollen sorgen für Streit",
-  "links": [
-   "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-   "https://www.nzz.ch/wirtschaft/die-usa-ueberschreiten-eine-rote-linie-europaeer-empoeren-sich-ueber-amerikanische-chipkontrollen-mit-gegenmassnahmen-will-die-eu-aber-noch-zuwarten-ld.10099713",
-   "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html"
-  ]
- },
- {
   "tag": "2026-12-24",
   "thema": "sport",
   "titel": "Tanguy Nef bestätigt mit erneutem Podest",
@@ -230,6 +192,42 @@
   "links": [
    "https://www.nzz.ch/sport/weitere-sportarten/darts-wm-die-britin-beau-graves-kam-so-weit-wie-keine-frau-vor-ihr-ld.10104465",
    "https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo?at_medium=RSS&at_campaign=rss"
+  ]
+ },
+ {
+  "tag": "2026-12-31",
+  "thema": "wirtschaft_ch",
+  "titel": "Parmelin übernimmt Verantwortung für Zollverhandlungen",
+  "links": [
+   "https://www.cash.ch/news/top-news/parmelin-ubernimmt-die-verantwortung-fur-die-zollverhandlungen-995623",
+   "https://www.nzz.ch/schweiz/guy-parmelin-ich-uebernehme-die-verantwortung-fuer-die-zollverhandlungen-ld.10095687"
+  ]
+ },
+ {
+  "tag": "2026-12-31",
+  "thema": "wirtschaft_global",
+  "titel": "USA verbieten chinesische Autos auf ihrem Markt",
+  "links": [
+   "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "https://www.spiegel.de/wirtschaft/donald-trump-unterzeichnet-gesetz-zum-verbot-chinesischer-autos-auf-dem-us-markt-a-17c24ac1-ec0d-4dc0-9293-4814392fc8db#ref=rss",
+   "https://www.handelsblatt.com/politik/international/us-handel-usa-verbieten-chinesische-autos-bis-2042/100281245.html"
+  ]
+ },
+ {
+  "tag": "2026-12-31",
+  "thema": "tierwelt",
+  "titel": "WWF-Liste: Kakapo erholt sich, Aal gefährdet",
+  "links": [
+   "https://www.spiegel.de/wissenschaft/natur/wwf-artenliste-zu-gewinnern-und-verlierern-2026-der-kakapo-erholt-sich-fuer-den-aal-ist-die-lage-dramatisch-a-61b8355e-a504-47c6-8a91-faa1bfc3bd19#ref=rss"
+  ]
+ },
+ {
+  "tag": "2026-12-31",
+  "thema": "sport",
+  "titel": "Musetti gewinnt Six Kings Slam",
+  "links": [
+   "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss",
+   "https://www.srf.ch/sport/tennis/tennis-allgemein/news-aus-dem-tennis-six-kings-slam-sechs-millionen-dollar-fuer-lorenzo-musetti"
   ]
  }
 ]
