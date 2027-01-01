@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-31T12:05+00:00",
+  "stand": "2027-01-01T12:29+00:00",
   "meldungen": [
     {
       "ort": "A3 Murg – Weesen",
@@ -15,7 +15,7 @@
   "quellen": {
     "astra": {
       "ok": true,
-      "info": "263 Meldungen CH, 197 Baustellen, 2 neu, 1 davon gross"
+      "info": "252 Meldungen CH, 197 Baustellen, 1 neu, 1 davon gross"
     }
   }
 }

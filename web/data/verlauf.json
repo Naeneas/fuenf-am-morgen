@@ -1,14 +1,5 @@
 [
  {
-  "tag": "2026-12-24",
-  "thema": "sport",
-  "titel": "Tanguy Nef bestätigt mit erneutem Podest",
-  "links": [
-   "https://www.nzz.ch/sport/ski/tanguy-nef-faehrt-beim-nachtslalom-von-madonna-di-campiglio-aufs-podest-meillard-scheidet-aus-ld.10100723",
-   "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/genfer-beschenkt-sich-selbst-nef-es-gab-nur-einen-gang-fuer-den-2-lauf"
-  ]
- },
- {
   "tag": "2026-12-25",
   "thema": "wirtschaft_global",
   "titel": "Imperial Brands steht vor Übernahme",
@@ -228,6 +219,33 @@
   "links": [
    "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss",
    "https://www.srf.ch/sport/tennis/tennis-allgemein/news-aus-dem-tennis-six-kings-slam-sechs-millionen-dollar-fuer-lorenzo-musetti"
+  ]
+ },
+ {
+  "tag": "2027-01-01",
+  "thema": "wirtschaft_global",
+  "titel": "USA erhöhen Autozölle auf Kanada",
+  "links": [
+   "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+   "https://www.handelsblatt.com/politik/international/zoelle-trump-erhoeht-zoelle-auf-autos-aus-kanada-auf-35-prozent/100281296.html"
+  ]
+ },
+ {
+  "tag": "2027-01-01",
+  "thema": "tierwelt",
+  "titel": "Wildkatzen vermehren sich wieder in England",
+  "links": [
+   "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss"
+  ]
+ },
+ {
+  "tag": "2027-01-01",
+  "thema": "sport",
+  "titel": "US-Studenten gewinnen den Spengler Cup",
+  "links": [
+   "https://www.nzz.ch/sport/eishockey/die-us-collegiate-selects-gewinnen-den-spengler-cup-sie-verkoerpern-die-essenz-dieses-schauturniers-perfekt-ld.10105229",
+   "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-final-trotz-viermaligem-rueckstand-die-us-boys-zaubern-sich-zum-titel"
   ]
  }
 ]

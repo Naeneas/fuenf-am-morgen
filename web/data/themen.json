@@ -1,63 +1,49 @@
 {
-  "stand": "2026-12-31T12:05+00:00",
+  "stand": "2027-01-01T12:29+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "titel": "Parmelin übernimmt Verantwortung für Zollverhandlungen",
-      "kurz": "Bundespräsident Guy Parmelin übernimmt die Verantwortung für die Zollverhandlungen mit den USA. Das tut er nach Kritik der Geschäftsprüfungskommission des Ständerats.",
-      "punkte": [
-        "Auslöser war die Kritik der Geschäftsprüfungskommission des Ständerats.",
-        "Im letzten Interview als Bundespräsident dankt Parmelin Staatssekretärin Helene Budliger und den Unternehmern, die im Zollstreit unterstützt haben.",
-        "Die Polarisierung bereitet ihm Sorgen."
-      ],
+      "leer": true,
+      "titel": "Heute nichts doppelt Bestätigtes",
+      "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
+      "punkte": [],
       "einordnung": "",
       "zahl": null,
-      "quellen": [
-        {
-          "name": "cash",
-          "titel": "Parmelin übernimmt die Verantwortung für die Zollverhandlungen",
-          "link": "https://www.cash.ch/news/top-news/parmelin-ubernimmt-die-verantwortung-fur-die-zollverhandlungen-995623"
-        },
-        {
-          "name": "NZZ",
-          "titel": "INTERVIEW - Guy Parmelin: «Ich übernehme die Verantwortung für die Zollverhandlungen»",
-          "link": "https://www.nzz.ch/schweiz/guy-parmelin-ich-uebernehme-die-verantwortung-fuer-die-zollverhandlungen-ld.10095687"
-        }
-      ],
-      "bestaetigt": 2,
+      "quellen": [],
+      "bestaetigt": 0,
       "feed_fehler": {}
     },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "USA verbieten chinesische Autos auf ihrem Markt",
-      "kurz": "Präsident Trump hat ein Gesetz unterzeichnet, das chinesische Autos vom US-Markt ausschliesst. Laut Handelsblatt gilt das Verbot mindestens bis 2042.",
+      "titel": "USA erhöhen Autozölle auf Kanada",
+      "kurz": "US-Präsident Trump erhöht die Zölle auf Autos aus Kanada auf 35 Prozent. Der Zoll soll auch für wichtige Autoteile gelten.",
       "punkte": [
-        "Begründet wird der Schritt mit Sorgen um die nationale Sicherheit und um Arbeitsplätze.",
-        "US-Autobauer hatten für das Verbot geworben.",
-        "Peking kritisiert den Schritt scharf."
+        "Der Handelsstreit mit Kanada wird damit kurz vor Jahresende neu entfacht.",
+        "Mark Carney kritisiert die Entscheidung.",
+        "Fachleute sehen die Gefahr, dass die Autoindustrie in Nordamerika gestört wird."
       ],
       "einordnung": "",
       "zahl": {
-        "wert": "2042",
-        "label": "Jahr, bis mindestens zu dem das Verbot gelten soll"
+        "wert": "35 Prozent",
+        "label": "neuer US-Zoll auf Autos aus Kanada"
       },
       "quellen": [
         {
           "name": "BBC",
-          "titel": "Trump signs legislation to ban Chinese cars from US market",
-          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+          "titel": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Spiegel",
-          "titel": "Donald Trump unterzeichnet Gesetz zum Verbot chinesischer Autos auf dem US-Markt",
-          "link": "https://www.spiegel.de/wirtschaft/donald-trump-unterzeichnet-gesetz-zum-verbot-chinesischer-autos-auf-dem-us-markt-a-17c24ac1-ec0d-4dc0-9293-4814392fc8db#ref=rss"
+          "name": "FT",
+          "titel": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+          "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
         },
         {
           "name": "Handelsblatt",
-          "titel": "Handelsstreit: USA verbieten chinesische Autos bis 2042",
-          "link": "https://www.handelsblatt.com/politik/international/us-handel-usa-verbieten-chinesische-autos-bis-2042/100281245.html"
+          "titel": "Zölle: Trump erhöht Zölle auf Autos aus Kanada auf 35 Prozent",
+          "link": "https://www.handelsblatt.com/politik/international/zoelle-trump-erhoeht-zoelle-auf-autos-aus-kanada-auf-35-prozent/100281296.html"
         }
       ],
       "bestaetigt": 3,
@@ -66,20 +52,23 @@
     {
       "id": "tierwelt",
       "name": "Tierwelt",
-      "titel": "WWF-Liste: Kakapo erholt sich, Aal gefährdet",
-      "kurz": "Der WWF hat seine Artenliste 2026 mit Gewinnern und Verlierern veröffentlicht. Dem Kakapo geht es besser, beim Aal ist die Lage dramatisch.",
+      "titel": "Wildkatzen vermehren sich wieder in England",
+      "kurz": "In England haben sich Wildkatzen erstmals seit rund hundert Jahren wieder in freier Natur fortgepflanzt. Die stark gefährdete Art war 2025 in Somerset ausgewildert worden.",
       "punkte": [
-        "Weltweit schwindet die Artenvielfalt rasant, einzelne Arten erholen sich aber.",
-        "Der Kakapo gehört zu den Arten, deren Bestand sich erholt.",
-        "Der Aal ist stark gefährdet, die Lage gilt als dramatisch."
+        "Die Wildkatze gilt als stark gefährdet.",
+        "Die Tiere wurden 2025 in Somerset ausgewildert.",
+        "Nachwuchs gab es in England seit einem Jahrhundert nicht mehr."
       ],
       "einordnung": "",
-      "zahl": null,
+      "zahl": {
+        "wert": "100",
+        "label": "Jahre ohne Wildkatzen-Nachwuchs in England"
+      },
       "quellen": [
         {
-          "name": "Spiegel",
-          "titel": "WWF-Artenliste zu Gewinnern und Verlierern 2026: Der Kakapo erholt sich. Für den Aal ist die Lage dramatisch",
-          "link": "https://www.spiegel.de/wissenschaft/natur/wwf-artenliste-zu-gewinnern-und-verlierern-2026-der-kakapo-erholt-sich-fuer-den-aal-ist-die-lage-dramatisch-a-61b8355e-a504-47c6-8a91-faa1bfc3bd19#ref=rss"
+          "name": "BBC",
+          "titel": "Wildcats breed in England for first time in a century",
+          "link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "bestaetigt": 1,
@@ -88,28 +77,28 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "Musetti gewinnt Six Kings Slam",
-      "kurz": "Der Italiener Lorenzo Musetti hat in Riad den Six Kings Slam gewonnen und dabei Novak Djokovic besiegt. Das Turnier ist ein Schauturnier mit viel Preisgeld.",
+      "titel": "US-Studenten gewinnen den Spengler Cup",
+      "kurz": "Die US Collegiate Selects gewinnen den 98. Spengler Cup in Davos. Im Final schlagen sie Favorit Frölunda mit 5:4, obwohl sie viermal in Rückstand lagen.",
       "punkte": [
-        "Musetti schlägt den erfahrenen Novak Djokovic und gewinnt das Turnier in Riad.",
-        "Der Six Kings Slam ist ein Schauturnier (Exhibition).",
-        "Preisgeld: laut BBC 5,7 Millionen Pfund, laut SRF sechs Millionen Dollar."
+        "Die Universitätsauswahl liegt im Final viermal zurück und dreht die Partie trotzdem.",
+        "Frölunda war der Favorit und unterliegt knapp.",
+        "Die NZZ sieht im Feuerwerkshockey der jungen Spieler die Essenz des Traditionsturniers."
       ],
-      "einordnung": "",
+      "einordnung": "Das Turnier in Davos hat zum 98. Mal stattgefunden. Mit dem Sieg eines Studententeams bleibt der Spengler Cup ein Turnier, bei dem auch der Aussenseiter gewinnen kann.",
       "zahl": {
-        "wert": "5,7 Mio. Pfund",
-        "label": "Preisgeld für Musetti laut BBC"
+        "wert": "5:4",
+        "label": "Endstand im Final gegen Frölunda"
       },
       "quellen": [
         {
-          "name": "BBC",
-          "titel": "Musetti beats Djokovic for £5.7m Six Kings win",
-          "link": "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss"
+          "name": "NZZ",
+          "titel": "Die US Collegiate Selects gewinnen den Spengler-Cup – sie verkörpern die Essenz dieses Schauturniers perfekt",
+          "link": "https://www.nzz.ch/sport/eishockey/die-us-collegiate-selects-gewinnen-den-spengler-cup-sie-verkoerpern-die-essenz-dieses-schauturniers-perfekt-ld.10105229"
         },
         {
           "name": "SRF",
-          "titel": "News aus dem Tennis – «Six Kings Slam»: Sechs Millionen Dollar für Lorenzo Musetti",
-          "link": "https://www.srf.ch/sport/tennis/tennis-allgemein/news-aus-dem-tennis-six-kings-slam-sechs-millionen-dollar-fuer-lorenzo-musetti"
+          "titel": "Spengler Cup: Final – Trotz viermaligem Rückstand: Die «US Boys» zaubern sich zum Titel",
+          "link": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-final-trotz-viermaligem-rueckstand-die-us-boys-zaubern-sich-zum-titel"
         }
       ],
       "bestaetigt": 2,
