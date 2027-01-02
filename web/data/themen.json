@@ -1,74 +1,83 @@
 {
-  "stand": "2027-01-01T12:29+00:00",
+  "stand": "2027-01-02T11:15+00:00",
   "themen": [
     {
       "id": "wirtschaft_ch",
       "name": "Wirtschaft Schweiz",
-      "leer": true,
-      "titel": "Heute nichts doppelt Bestätigtes",
-      "kurz": "Keine Meldung wurde von zwei unabhängigen Quellen bestätigt. Darum lassen wir das Thema heute aus.",
-      "punkte": [],
+      "titel": "Kühne+Nagel meldet Cyberangriff",
+      "kurz": "Der Schweizer Logistikkonzern Kühne+Nagel ist Opfer eines Cyberangriffs geworden. Dabei haben Dritte unbefugt auf Daten zugegriffen.",
+      "punkte": [
+        "Das Unternehmen teilte den Vorfall am Neujahrstag mit.",
+        "Unbefugte Dritte haben auf Daten zugegriffen.",
+        "Welche Daten betroffen sind, wird noch abgeklärt."
+      ],
       "einordnung": "",
       "zahl": null,
-      "quellen": [],
-      "bestaetigt": 0,
+      "quellen": [
+        {
+          "name": "SRF",
+          "titel": "Cyberangriffe und Datenlecks – Logistikkonzern Kühne+Nagel meldet Cyberangriff",
+          "link": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-logistikkonzern-kuehne-nagel-meldet-cyberangriff"
+        },
+        {
+          "name": "cash",
+          "titel": "Kühne+Nagel von Cyberangriff betroffen",
+          "link": "https://www.cash.ch/news/top-news/kuhnenagel-von-cyberangriff-betroffen-995758"
+        }
+      ],
+      "bestaetigt": 2,
       "feed_fehler": {}
     },
     {
       "id": "wirtschaft_global",
       "name": "Wirtschaft global",
-      "titel": "USA erhöhen Autozölle auf Kanada",
-      "kurz": "US-Präsident Trump erhöht die Zölle auf Autos aus Kanada auf 35 Prozent. Der Zoll soll auch für wichtige Autoteile gelten.",
+      "titel": "Spritpreise steigen nach Ende des Tankrabatts",
+      "kurz": "Mit dem Ende des Tankrabatts sind Benzin und Diesel über Nacht um knapp 17 Cent pro Liter teurer geworden. Der Tankstellen-Interessenverband wirft den Mineralölkonzernen Abzocke vor.",
       "punkte": [
-        "Der Handelsstreit mit Kanada wird damit kurz vor Jahresende neu entfacht.",
-        "Mark Carney kritisiert die Entscheidung.",
-        "Fachleute sehen die Gefahr, dass die Autoindustrie in Nordamerika gestört wird."
+        "Der Tankrabatt endete um Mitternacht zum Jahreswechsel.",
+        "Laut ADAC stiegen die Preise um etwa 17 Cent pro Liter.",
+        "Am 6. Januar greift ein Preisdeckel. Seine Wirkung ist laut Handelsblatt offen."
       ],
       "einordnung": "",
       "zahl": {
-        "wert": "35 Prozent",
-        "label": "neuer US-Zoll auf Autos aus Kanada"
+        "wert": "17 Cent",
+        "label": "Preisanstieg pro Liter Benzin und Diesel"
       },
       "quellen": [
         {
-          "name": "BBC",
-          "titel": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "FT",
-          "titel": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-          "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
+          "name": "Spiegel",
+          "titel": "Benzin und Diesel: Ende des Tankrabatts lässt Preise über Nacht steigen",
+          "link": "https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8#ref=rss"
         },
         {
           "name": "Handelsblatt",
-          "titel": "Zölle: Trump erhöht Zölle auf Autos aus Kanada auf 35 Prozent",
-          "link": "https://www.handelsblatt.com/politik/international/zoelle-trump-erhoeht-zoelle-auf-autos-aus-kanada-auf-35-prozent/100281296.html"
+          "titel": "Ende des Tankrabatts: Spritpreise steigen am Morgen um knapp 17 Cent",
+          "link": "https://www.handelsblatt.com/politik/deutschland/adac-spritpreise-steigen-am-morgen-um-knapp-17-cent/100281378.html"
         }
       ],
-      "bestaetigt": 3,
+      "bestaetigt": 2,
       "feed_fehler": {}
     },
     {
       "id": "tierwelt",
       "name": "Tierwelt",
-      "titel": "Wildkatzen vermehren sich wieder in England",
-      "kurz": "In England haben sich Wildkatzen erstmals seit rund hundert Jahren wieder in freier Natur fortgepflanzt. Die stark gefährdete Art war 2025 in Somerset ausgewildert worden.",
+      "titel": "Riesige Rochen-Kinderstuben in der Tiefsee",
+      "kurz": "Forschende haben vor der Küste von British Columbia zwei grosse Kinderstuben von Rochen in der Tiefsee entdeckt. Sie liegen auf den Unterwasserbergen Ts'íidaa und Endeavour.",
       "punkte": [
-        "Die Wildkatze gilt als stark gefährdet.",
-        "Die Tiere wurden 2025 in Somerset ausgewildert.",
-        "Nachwuchs gab es in England seit einem Jahrhundert nicht mehr."
+        "Entdeckt hat sie das Team des NorthEast Pacific Deep-sea Exploration Project (NEPDEP).",
+        "Laut Schätzung liegen an jedem Standort über 2 Millionen Eikapseln des Pazifischen Weissen Rochens und des Arktischen Rochens.",
+        "Es sind damit die mit Abstand grössten bekannten Tiefsee-Kinderstuben dieser Art."
       ],
       "einordnung": "",
       "zahl": {
-        "wert": "100",
-        "label": "Jahre ohne Wildkatzen-Nachwuchs in England"
+        "wert": "über 2 Millionen",
+        "label": "geschätzte Eikapseln pro Standort"
       },
       "quellen": [
         {
-          "name": "BBC",
-          "titel": "Wildcats breed in England for first time in a century",
-          "link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss"
+          "name": "Mongabay",
+          "titel": "Millions of skate eggs reveal remarkable deep-sea nurseries off western Canada",
+          "link": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/"
         }
       ],
       "bestaetigt": 1,
@@ -77,31 +86,36 @@
     {
       "id": "sport",
       "name": "Sport",
-      "titel": "US-Studenten gewinnen den Spengler Cup",
-      "kurz": "Die US Collegiate Selects gewinnen den 98. Spengler Cup in Davos. Im Final schlagen sie Favorit Frölunda mit 5:4, obwohl sie viermal in Rückstand lagen.",
+      "titel": "Deschwanden gewinnt Neujahrsspringen in Garmisch",
+      "kurz": "Der Schweizer Gregor Deschwanden gewinnt das Neujahrsspringen in Garmisch-Partenkirchen. Wegen Windes wurde nach dem ersten Durchgang abgebrochen.",
       "punkte": [
-        "Die Universitätsauswahl liegt im Final viermal zurück und dreht die Partie trotzdem.",
-        "Frölunda war der Favorit und unterliegt knapp.",
-        "Die NZZ sieht im Feuerwerkshockey der jungen Spieler die Essenz des Traditionsturniers."
+        "Für Deschwanden ist es der zweite Weltcupsieg seiner Karriere.",
+        "Das Springen in Garmisch-Partenkirchen ging nur über einen Durchgang.",
+        "In der Tourneewertung liegt er nach zwei Springen auf Rang 2."
       ],
-      "einordnung": "Das Turnier in Davos hat zum 98. Mal stattgefunden. Mit dem Sieg eines Studententeams bleibt der Spengler Cup ein Turnier, bei dem auch der Aussenseiter gewinnen kann.",
+      "einordnung": "Ein Schweizer liegt bei der Vierschanzentournee nach zwei Springen auf Rang 2. Für Deschwanden ist es erst der zweite Weltcupsieg. Die Tournee geht weiter, mehr dazu geben die Texte nicht her.",
       "zahl": {
-        "wert": "5:4",
-        "label": "Endstand im Final gegen Frölunda"
+        "wert": "Rang 2",
+        "label": "Deschwanden in der Tourneewertung nach zwei Springen"
       },
       "quellen": [
         {
           "name": "NZZ",
-          "titel": "Die US Collegiate Selects gewinnen den Spengler-Cup – sie verkörpern die Essenz dieses Schauturniers perfekt",
-          "link": "https://www.nzz.ch/sport/eishockey/die-us-collegiate-selects-gewinnen-den-spengler-cup-sie-verkoerpern-die-essenz-dieses-schauturniers-perfekt-ld.10105229"
+          "titel": "Gregor Deschwanden fliegt mit einem Sprung zum Neujahrssieg",
+          "link": "https://www.nzz.ch/sport/gregor-deschwanden-fliegt-mit-einem-sprung-zum-neujahrssieg-ld.10105856"
         },
         {
           "name": "SRF",
-          "titel": "Spengler Cup: Final – Trotz viermaligem Rückstand: Die «US Boys» zaubern sich zum Titel",
-          "link": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-final-trotz-viermaligem-rueckstand-die-us-boys-zaubern-sich-zum-titel"
+          "titel": "Abbruch nach 1. Durchgang – Vom Winde verweht: Deschwanden siegt beim Neujahrsspringen",
+          "link": "https://www.srf.ch/sport/mehr-sport/skispringen/abbruch-nach-1-durchgang-vom-winde-verweht-deschwanden-siegt-beim-neujahrsspringen"
+        },
+        {
+          "name": "Tages-Anzeiger",
+          "titel": "Sieg an der Vierschanzentournee: Abbruch wegen Wind: Gregor Deschwanden gewinnt Neujahrsspringen",
+          "link": "https://www.tagesanzeiger.ch/deschwanden-gewinnt-neujahrsspringen-in-garmisch-593144047330"
         }
       ],
-      "bestaetigt": 2,
+      "bestaetigt": 3,
       "feed_fehler": {}
     }
   ]

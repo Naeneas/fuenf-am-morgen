@@ -1,6 +1,16 @@
 {
-  "stand": "2027-01-01T12:29+00:00",
+  "stand": "2027-01-02T11:15+00:00",
   "meldungen": [
+    {
+      "ort": "A2",
+      "was": "Baustelle, 9.5 km",
+      "verkehr": "Verkehr wird über die Gegenfahrbahn geleitet",
+      "km": 9.5,
+      "gesperrt": false,
+      "von": "2027-01-01",
+      "bis": null,
+      "quelle": "ASTRA / Viasuisse"
+    },
     {
       "ort": "A3 Murg – Weesen",
       "was": "Baustelle, 7.0 km",
@@ -15,7 +25,7 @@
   "quellen": {
     "astra": {
       "ok": true,
-      "info": "252 Meldungen CH, 197 Baustellen, 1 neu, 1 davon gross"
+      "info": "293 Meldungen CH, 199 Baustellen, 3 neu, 2 davon gross"
     }
   }
 }

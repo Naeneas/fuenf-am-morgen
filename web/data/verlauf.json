@@ -1,34 +1,5 @@
 [
  {
-  "tag": "2026-12-25",
-  "thema": "wirtschaft_global",
-  "titel": "Imperial Brands steht vor Übernahme",
-  "links": [
-   "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-   "https://www.spiegel.de/wirtschaft/unternehmen/tabakindustrie-marlboro-konzern-will-gauloises-mutter-kaufen-a-773942fa-91cd-44a8-b21b-fc482196ec46#ref=rss",
-   "https://www.handelsblatt.com/unternehmen/industrie/tabakbranche-fuenfte-offerte-fuer-gauloises-mega-deal-rueckt-naeher/100280169.html"
-  ]
- },
- {
-  "tag": "2026-12-25",
-  "thema": "wirtschaft_ch",
-  "titel": "USA und China verlängern Zollpause",
-  "links": [
-   "https://www.srf.ch/news/international/handelsfrieden-auf-zeit-china-und-usa-verlaengern-zollpause",
-   "https://www.nzz.ch/wirtschaft/trump-und-zoelle-aktuelle-news-und-hintergruende-ld.1869433"
-  ]
- },
- {
-  "tag": "2026-12-25",
-  "thema": "wirtschaft_global",
-  "titel": "Trump will KI-Chip-Gesetz unterzeichnen",
-  "links": [
-   "https://www.spiegel.de/wirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-a-e6a9fa74-b795-43f6-ab8f-3dffe3045c30#ref=rss",
-   "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-   "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html"
-  ]
- },
- {
   "tag": "2026-12-26",
   "thema": "sport",
   "titel": "Langnau Tigers: Vom Beinahe-Konkurs zum Vorbild",
@@ -246,6 +217,42 @@
   "links": [
    "https://www.nzz.ch/sport/eishockey/die-us-collegiate-selects-gewinnen-den-spengler-cup-sie-verkoerpern-die-essenz-dieses-schauturniers-perfekt-ld.10105229",
    "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-final-trotz-viermaligem-rueckstand-die-us-boys-zaubern-sich-zum-titel"
+  ]
+ },
+ {
+  "tag": "2027-01-02",
+  "thema": "wirtschaft_ch",
+  "titel": "Kühne+Nagel meldet Cyberangriff",
+  "links": [
+   "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-logistikkonzern-kuehne-nagel-meldet-cyberangriff",
+   "https://www.cash.ch/news/top-news/kuhnenagel-von-cyberangriff-betroffen-995758"
+  ]
+ },
+ {
+  "tag": "2027-01-02",
+  "thema": "wirtschaft_global",
+  "titel": "Spritpreise steigen nach Ende des Tankrabatts",
+  "links": [
+   "https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8#ref=rss",
+   "https://www.handelsblatt.com/politik/deutschland/adac-spritpreise-steigen-am-morgen-um-knapp-17-cent/100281378.html"
+  ]
+ },
+ {
+  "tag": "2027-01-02",
+  "thema": "tierwelt",
+  "titel": "Riesige Rochen-Kinderstuben in der Tiefsee",
+  "links": [
+   "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/"
+  ]
+ },
+ {
+  "tag": "2027-01-02",
+  "thema": "sport",
+  "titel": "Deschwanden gewinnt Neujahrsspringen in Garmisch",
+  "links": [
+   "https://www.nzz.ch/sport/gregor-deschwanden-fliegt-mit-einem-sprung-zum-neujahrssieg-ld.10105856",
+   "https://www.srf.ch/sport/mehr-sport/skispringen/abbruch-nach-1-durchgang-vom-winde-verweht-deschwanden-siegt-beim-neujahrsspringen",
+   "https://www.tagesanzeiger.ch/deschwanden-gewinnt-neujahrsspringen-in-garmisch-593144047330"
   ]
  }
 ]
